@@ -1,0 +1,289 @@
+{
+  "counts": {
+    "dwc_real_trainable_frameworks": 81,
+    "dwc_real_trainable_total": 82,
+    "faithful_sota_claims": 0,
+    "pending_no_public_code_rows": 12,
+    "planned_trainable_frameworks": 82,
+    "public_dataset_families": 8,
+    "public_source_rows": 77
+  },
+  "current_blockers": [
+    "R3DPACompat needs a fresh DWC/PPU real-data trainability row",
+    "Waymo RFS/export artifact is required before Waymo benchmark comparability",
+    "Bench2Drive CARLA closed-loop score is required before Bench2Drive benchmark comparability",
+    "Faithful SOTA claims require upstream recipe, checkpoint/config mapping, license note, and official metrics"
+  ],
+  "format": "starvla_drive_review_artifact_index_v1",
+  "non_claims": [
+    "82/82 public fixture trainability is not by itself DWC real-data evidence",
+    "Cloning a repo into third_party is not faithful reproduction",
+    "A finite training loss is not an official metric or SOTA claim",
+    "P2 AV2/KITTI-360 pretraining rows are not trajectory-action readiness"
+  ],
+  "review_artifacts": [
+    {
+      "generator": "python3 -m starVLA.tools.export_review_artifact_index",
+      "path": "docs/starvla_drive_review_artifact_index.json",
+      "required_for_review": true,
+      "role": "machine-readable index for CI, PR handoff, and release audits"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_review_artifact_index",
+      "path": "docs/starvla_drive_review_artifact_index.md",
+      "required_for_review": true,
+      "role": "human-readable index for reviewers"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_review_package",
+      "path": "docs/starvla_drive_review_package_summary.json",
+      "required_for_review": true,
+      "role": "machine-readable one-command review package summary"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_review_package",
+      "path": "docs/starvla_drive_review_package_summary.md",
+      "required_for_review": true,
+      "role": "human-readable one-command review package summary"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_review_acceptance_matrix --output docs/starvla_drive_review_acceptance_matrix.md",
+      "path": "docs/starvla_drive_review_acceptance_matrix.md",
+      "required_for_review": true,
+      "role": "objective-level acceptance matrix"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_review_handoff --output docs/starvla_drive_review_handoff.md",
+      "path": "docs/starvla_drive_review_handoff.md",
+      "required_for_review": true,
+      "role": "one-page approval handoff"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_review_master_plan --output docs/starvla_drive_review_plan.md",
+      "path": "docs/starvla_drive_review_plan.md",
+      "required_for_review": true,
+      "role": "reviewer-facing master plan"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_review_brief --output docs/starvla_drive_review_brief.md",
+      "path": "docs/starvla_drive_review_brief.md",
+      "required_for_review": true,
+      "role": "concise current evidence state"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_review_checklist --output-json docs/starvla_drive_review_checklist.json --output-md docs/starvla_drive_review_checklist.md",
+      "path": "docs/starvla_drive_review_checklist.json",
+      "required_for_review": true,
+      "role": "machine-readable human review checklist"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_review_checklist --output-json docs/starvla_drive_review_checklist.json --output-md docs/starvla_drive_review_checklist.md",
+      "path": "docs/starvla_drive_review_checklist.md",
+      "required_for_review": true,
+      "role": "human review checklist with approval items and non-claim boundaries"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_current_review_state --output-json docs/starvla_drive_current_review_state.json --output-md docs/starvla_drive_current_review_state.md",
+      "path": "docs/starvla_drive_current_review_state.json",
+      "required_for_review": true,
+      "role": "machine-readable current review state generated from plan sources"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_current_review_state --output-json docs/starvla_drive_current_review_state.json --output-md docs/starvla_drive_current_review_state.md",
+      "path": "docs/starvla_drive_current_review_state.md",
+      "required_for_review": true,
+      "role": "human-readable current review state and stale-count guard"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.audit_review_plan_completeness --output-json docs/starvla_drive_plan_completeness.json --output-md docs/starvla_drive_plan_completeness.md",
+      "path": "docs/starvla_drive_plan_completeness.json",
+      "required_for_review": true,
+      "role": "machine-readable planning completeness gate"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.audit_review_plan_completeness --output-json docs/starvla_drive_plan_completeness.json --output-md docs/starvla_drive_plan_completeness.md",
+      "path": "docs/starvla_drive_plan_completeness.md",
+      "required_for_review": true,
+      "role": "human-readable planning completeness gate"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.audit_drive_goal_readiness --review-state docs/starvla_drive_current_review_state.json --output docs/starvla_drive_goal_readiness.json",
+      "path": "docs/starvla_drive_goal_readiness.json",
+      "required_for_review": true,
+      "role": "machine-readable active-goal readiness audit"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_review_package",
+      "path": "docs/starvla_drive_goal_readiness.md",
+      "required_for_review": true,
+      "role": "human-readable active-goal readiness audit"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_review_plan --format markdown --output docs/starvla_drive_review_packet.md",
+      "path": "docs/starvla_drive_review_packet.md",
+      "required_for_review": true,
+      "role": "full generated dataset, algorithm, gate, evidence, and traceability packet"
+    },
+    {
+      "generator": "edited by reviewer, then checked by python3 -m starVLA.tools.validate_review_plan --require-lock",
+      "path": "docs/starvla_drive_review_decisions.md",
+      "required_for_review": true,
+      "role": "review lock values and reviewer notes"
+    },
+    {
+      "generator": "maintained as the human-review execution plan before broad DWC/PPU implementation continues",
+      "path": "docs/superpowers/plans/2026-05-26-starvla-drive-full-trainability-and-algorithms.md",
+      "required_for_review": true,
+      "role": "task-by-task full trainability, algorithm promotion, and horizontal evaluation plan"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_execution_runbook --recommended-preview --output docs/starvla_drive_execution_runbook.md",
+      "path": "docs/starvla_drive_execution_runbook.md",
+      "required_for_review": true,
+      "role": "recommended execution preview"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_execution_runbook --decisions docs/starvla_drive_review_decisions.md --output docs/starvla_drive_locked_execution_runbook.md",
+      "path": "docs/starvla_drive_locked_execution_runbook.md",
+      "required_for_review": false,
+      "role": "post-lock execution snapshot"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_training_launch_matrix --output docs/starvla_drive_training_launch_matrix.md",
+      "path": "docs/starvla_drive_training_launch_matrix.md",
+      "required_for_review": true,
+      "role": "dataset/framework launch matrix"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.audit_external_vla_sources --require-clones --output-json docs/third_party_vla_sources.json --output-md docs/third_party_vla_sources.md",
+      "path": "docs/third_party_vla_sources.md",
+      "required_for_review": true,
+      "role": "upstream public source audit"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.audit_external_vla_sources --require-clones --check-remote --remote-timeout 5 --output-json docs/third_party_vla_source_freshness.json --output-md docs/third_party_vla_source_freshness.md",
+      "path": "docs/third_party_vla_source_freshness.json",
+      "required_for_review": false,
+      "role": "optional network-backed remote HEAD freshness audit for third_party clones"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.audit_external_vla_sources --require-clones --check-remote --remote-timeout 5 --output-json docs/third_party_vla_source_freshness.json --output-md docs/third_party_vla_source_freshness.md",
+      "path": "docs/third_party_vla_source_freshness.md",
+      "required_for_review": false,
+      "role": "human-readable remote freshness status for latest public-source sweeps"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_latest_source_discovery --output-json docs/latest_autodrive_vla_source_discovery.json --output-md docs/latest_autodrive_vla_source_discovery.md",
+      "path": "docs/latest_autodrive_vla_source_discovery.json",
+      "required_for_review": true,
+      "role": "machine-readable latest company/university source discovery audit"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_latest_source_discovery --output-json docs/latest_autodrive_vla_source_discovery.json --output-md docs/latest_autodrive_vla_source_discovery.md",
+      "path": "docs/latest_autodrive_vla_source_discovery.md",
+      "required_for_review": true,
+      "role": "human-readable latest company/university source discovery audit"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.audit_upstream_reproduction_readiness --output-json docs/upstream_reproduction_readiness.json --output-md docs/upstream_reproduction_readiness.md",
+      "path": "docs/upstream_reproduction_readiness.md",
+      "required_for_review": true,
+      "role": "faithful-reproduction readiness audit"
+    },
+    {
+      "generator": "maintained from DWC/PPU validation artifacts; no private paths in committed defaults",
+      "path": "docs/dwc_ppu_validation.md",
+      "required_for_review": true,
+      "role": "DWC/PPU evidence and blocker runbook"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.probe_dwc_known_candidate_roots --public-safe --av2-root \"$DWC_AV2_ROOT\" --av2-root \"$DWC_AV2_SEARCH_ROOT\" --kitti360-root \"$DWC_KITTI360_ROOT\" --kitti360-root \"$DWC_KITTI360_SEARCH_ROOT\" --output-json docs/dwc_known_candidate_structure_probe.json --output-md docs/dwc_known_candidate_structure_probe.md",
+      "path": "docs/dwc_known_candidate_structure_probe.json",
+      "required_for_review": true,
+      "role": "public-safe structure probe for known AV2/KITTI-360 DWC candidate roots"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.probe_dwc_known_candidate_roots --public-safe --av2-root \"$DWC_AV2_ROOT\" --av2-root \"$DWC_AV2_SEARCH_ROOT\" --kitti360-root \"$DWC_KITTI360_ROOT\" --kitti360-root \"$DWC_KITTI360_SEARCH_ROOT\" --output-json docs/dwc_known_candidate_structure_probe.json --output-md docs/dwc_known_candidate_structure_probe.md",
+      "path": "docs/dwc_known_candidate_structure_probe.md",
+      "required_for_review": true,
+      "role": "human-readable confirmation that known DWC candidates are not standard raw layouts"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_p2_dataset_remediation_plan --dwc-audit \"$STARVLA_DWC_WORKDIR/audits/dwc_gate_inputs_p2_latest.json\" --public-safe --output-json docs/p2_dataset_remediation_plan.json --output-md docs/p2_dataset_remediation_plan.md",
+      "path": "docs/p2_dataset_remediation_plan.json",
+      "required_for_review": true,
+      "role": "public-safe AV2/KITTI-360 raw-root remediation evidence from the latest DWC audit"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.export_p2_dataset_remediation_plan --dwc-audit \"$STARVLA_DWC_WORKDIR/audits/dwc_gate_inputs_p2_latest.json\" --public-safe --output-json docs/p2_dataset_remediation_plan.json --output-md docs/p2_dataset_remediation_plan.md",
+      "path": "docs/p2_dataset_remediation_plan.md",
+      "required_for_review": true,
+      "role": "human-readable P2 raw-root blocker and next-step plan"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.run_latest_public_source_dwc_gate --device auto --output outputs/starvla_drive/trainability/latest_public_source_dwc_gate.json --navsim-manifest \"$STARVLA_DWC_NAVSIM_MANIFEST\" --navsim-root \"$STARVLA_DWC_NAVSIM_ROOT\" --nuscenes-manifest \"$STARVLA_DWC_NUSCENES_MANIFEST\" --nuscenes-root \"$STARVLA_DWC_NUSCENES_ROOT\" --bench2drive-manifest \"$STARVLA_DWC_BENCH2DRIVE_MANIFEST\" --bench2drive-root \"$STARVLA_DWC_BENCH2DRIVE_ROOT\" --nuplan-manifest \"$STARVLA_DWC_NUPLAN_MANIFEST\" --nuplan-root \"$STARVLA_DWC_NUPLAN_ROOT\" --kitti360-manifest \"$STARVLA_DWC_KITTI360_MANIFEST\" --kitti360-root \"$STARVLA_DWC_KITTI360_ROOT\"",
+      "path": "outputs/starvla_drive/trainability/latest_public_source_dwc_gate.json",
+      "required_for_review": false,
+      "role": "strict DWC/PPU trainability artifact for the newest public-source framework rows"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.resolve_dwc_launch_environment --trainability-artifact \"$STARVLA_LATEST_PUBLIC_SOURCE_DWC_GATE\" --output-json outputs/starvla_drive/dwc_launch_environment.json --output-sh outputs/starvla_drive/dwc_launch_environment.sh",
+      "path": "outputs/starvla_drive/dwc_launch_environment.json",
+      "required_for_review": false,
+      "role": "resolved DWC launch environment JSON after real trainability artifacts exist"
+    },
+    {
+      "generator": "python3 -m starVLA.tools.resolve_dwc_launch_environment --trainability-artifact \"$STARVLA_LATEST_PUBLIC_SOURCE_DWC_GATE\" --output-json outputs/starvla_drive/dwc_launch_environment.json --output-sh outputs/starvla_drive/dwc_launch_environment.sh",
+      "path": "outputs/starvla_drive/dwc_launch_environment.sh",
+      "required_for_review": false,
+      "role": "copyable DWC launch exports and trainability commands"
+    }
+  ],
+  "review_status": {
+    "implementation_locked": true,
+    "invalid_lock_values": {},
+    "lock_values": {
+      "emerging_2026_algorithm_scope": "tracked_backlog",
+      "first_heavy_direct_vla_backbone": "qwen",
+      "official_metric_order": "navsim_first",
+      "opendrivevla_autovla_scope": "opendrive_first_auto_backlog",
+      "p2_py123d_scope": "fixture_only",
+      "post_nuscenes_dwc_gate_order": "waymo_first"
+    },
+    "missing_lock_keys": [],
+    "next_action": "start_locked_implementation",
+    "review_ready": true,
+    "unfilled_lock_keys": []
+  },
+  "source_modules": [
+    "starVLA/dataset_plan.py",
+    "starVLA/dwc_gate_plan.py",
+    "starVLA/gate_execution_plan.py",
+    "starVLA/native_layout_plan.py",
+    "starVLA/reproduction_plan.py",
+    "starVLA/algorithm_coverage_plan.py",
+    "starVLA/algorithm_execution_plan.py",
+    "starVLA/evidence_plan.py",
+    "starVLA/external_vla_sources.py",
+    "starVLA/latest_source_discovery_plan.py",
+    "starVLA/roadmap_plan.py",
+    "starVLA/traceability_plan.py",
+    "starVLA/tools/export_latest_source_discovery.py",
+    "starVLA/tools/export_review_package.py",
+    "starVLA/tools/run_latest_public_source_dwc_gate.py"
+  ],
+  "source_only_rows": [
+    "OpenTau",
+    "DriveFine",
+    "DriveDreamer-Policy"
+  ],
+  "validation_commands": [
+    "python3 -m starVLA.tools.export_review_package",
+    "python3 -m starVLA.tools.review_status",
+    "python3 -m starVLA.tools.resolve_implementation_plan",
+    "python3 -m starVLA.tools.audit_drive_goal_readiness",
+    "KMP_DUPLICATE_LIB_OK=TRUE python3 -m starVLA.tools.run_latest_public_source_dwc_gate --allow-public-fixtures --device cpu --output outputs/review_evidence/latest_public_source_fixture_gate.json",
+    "python3 -m starVLA.tools.validate_review_plan --require-lock",
+    "KMP_DUPLICATE_LIB_OK=TRUE python3 -m unittest discover tests"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "blocking_items": [
+    "review_state_all_trainsets:blocked_missing_real_data",
+    "review_state_horizontal_comparison:metric_pending",
+    "review_state_sota_claims_not_ready"
+  ],
+  "counts": {
+    "algorithm_coverage_total": 35,
+    "datasets_total": 9,
+    "dwc_gates_passed_or_probed": 6,
+    "dwc_gates_total": 6,
+    "evidence_contracts_total": 16,
+    "native_wrapper_dirs_present": 0,
+    "p0_p1_datasets": 4,
+    "public_datasets": 8,
+    "public_train_configs": 8,
+    "registered_smoke_frameworks": 82,
+    "reproduction_frameworks_total": 82,
+    "review_state_dataset_launch_blocked": 2,
+    "review_state_dataset_launch_ready": 6,
+    "review_state_real_trainable_frameworks": 81,
+    "review_state_sota_claim_ready_frameworks": 0
+  },
+  "implementation_locked": true,
+  "next_action": "start_locked_implementation",
+  "objective": "native autonomous-driving VLA/WMA framework; all planned trainsets trainable; current key autonomous-driving VLA algorithms planned for implementation; user review before lock",
+  "overall_status": "evidence_blocked_missing_real_data",
+  "requirements": [
+    {
+      "evidence": [
+        "canonical/adapters/eval/tools native layout planned",
+        "0 wrapper package directories present",
+        "wrapper package grep is part of the verification command set"
+      ],
+      "next_action": "keep no-wrapper and import smoke checks green",
+      "requirement_id": "native-autodrive-framework",
+      "status": "ready_for_review",
+      "user_requirement": "StarVLA should be a native autonomous-driving framework, not a wrapped robot/domain stack."
+    },
+    {
+      "evidence": [
+        "8 public non-private train configs exist",
+        "6/6 DWC gates have passed/probe evidence",
+        "public fixture trainability and strict real/private trainability are reported as separate evidence",
+        "dataset_launch_ready=6",
+        "dataset_launch_blocked=2",
+        "data_root_blocker:R3DPACompat needs a fresh DWC/PPU real-data trainability row"
+      ],
+      "next_action": "resolve blocked dataset roots or keep those datasets out of trainable-release claims",
+      "requirement_id": "all-trainsets-trainable",
+      "status": "blocked_missing_real_data",
+      "user_requirement": "All planned autonomous-driving training datasets should be trainable through this framework."
+    },
+    {
+      "evidence": [
+        "82 registered smoke/compatibility frameworks are planned",
+        "latest trainability coverage reports every planned reproduction framework trainable",
+        "35 current algorithm families are tracked",
+        "real_trainable_frameworks=81/82",
+        "sota_claim_ready_frameworks=0",
+        "reproduction_claim_blocker:Faithful SOTA claims require upstream recipe, checkpoint/config mapping, license note, and official metrics"
+      ],
+      "next_action": "convert compatibility entries into faithful recipes and attach official metric artifacts",
+      "requirement_id": "key-vla-algorithms",
+      "status": "real_trainability_incomplete",
+      "user_requirement": "Implement current key autonomous-driving VLA/WMA algorithms in the framework."
+    },
+    {
+      "evidence": [
+        "UnifiedEvalRecord normalizes NAVSIM, nuScenes, Waymo E2E, and Bench2Drive smoke rows",
+        "latest DWC reference leaderboard has official NAVSIM ready plus Waymo/Bench2Drive pending rows",
+        "horizontal_comparison_status=metric_pending",
+        "official_metric_comparable_frameworks=0",
+        "schema_ready_metric_pending_frameworks=2",
+        "official_metric_blocker:Waymo RFS/export artifact is required before Waymo benchmark comparability",
+        "official_metric_blocker:Bench2Drive CARLA closed-loop score is required before Bench2Drive benchmark comparability"
+      ],
+      "next_action": "produce Waymo RFS and Bench2Drive closed-loop artifacts before horizontal SOTA claims",
+      "requirement_id": "unified-eval-comparison",
+      "status": "metric_pending",
+      "user_requirement": "Evaluation should support one cross-dataset comparison surface for SOTA training runs."
+    },
+    {
+      "evidence": [
+        "review packet validates with no issues",
+        "implementation lock next action: start_locked_implementation",
+        "16 evidence contracts bind execution steps to artifacts"
+      ],
+      "next_action": "start_locked_implementation",
+      "requirement_id": "reviewable-planning",
+      "status": "ready_for_review",
+      "user_requirement": "Define the full plan first so it can be reviewed before broad implementation continues."
+    },
+    {
+      "evidence": [
+        "6 DWC gates have passed or probe evidence",
+        "full implementation waits for official metric/export artifacts",
+        "review_state_status=review_ready_with_dataset_blockers"
+      ],
+      "next_action": "continue DWC evidence gates from review_state blockers",
+      "requirement_id": "dwc-ppu-validation",
+      "status": "review_ready_with_dataset_blockers",
+      "user_requirement": "Use DWC datasets and PPU to run real integration tests without leaking private environment assumptions."
+    },
+    {
+      "evidence": [
+        "DWC paths stay in env-based runbooks and validator negative tests",
+        "public fixtures/configs are independent of private roots"
+      ],
+      "next_action": "run private-path and generated-artifact checks before commit",
+      "requirement_id": "open-source-hygiene",
+      "status": "ready_for_review",
+      "user_requirement": "Keep the framework simple, public, and suitable for the community."
+    }
+  ],
+  "review_ready": true,
+  "review_state": {
+    "format": "starvla_drive_current_review_state_v1",
+    "remaining_blockers": {},
+    "summary": {}
+  }
+}

@@ -1,0 +1,1 @@
+{"action_dim": 6, "action_horizon": 3, "dataset": "kitti360", "metadata": {"source": "public_fixture", "source_adapter": "py123d_fixture"}, "sample_id": "kitti360-sample-1", "scene_id": "kitti360-scene-1", "sensor_paths": {"front": "images/front.ppm"}, "split": "mini_train", "timestamp_ns": 3000000, "window_path": "windows/kitti360-sample-1.json"}

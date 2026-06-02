@@ -1,0 +1,15 @@
+_target_: starVLA.eval.navsim_agent.StarVLANAVSIMAgent
+
+# Override these from the official NAVSIM evaluation command or environment.
+config_path: ${oc.env:STARVLA_NAVSIM_AGENT_CONFIG,examples/NAVSIM/train_files/pdm_style_smoke.yaml}
+checkpoint_path: ${oc.env:STARVLA_NAVSIM_CHECKPOINT,null}
+
+camera_names:
+  - cam_f0
+action_horizon: 40
+action_dim: 6
+trajectory_interval_s: 0.1
+image_size:
+  - 64
+  - 64
+device: ${oc.env:STARVLA_NAVSIM_DEVICE,cpu}

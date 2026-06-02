@@ -1,0 +1,26 @@
+framework:
+  name: DriveJEPAPlanner
+  action_horizon: 3
+  action_dim: 6
+  context_dim: 16
+  proposal_num: 4
+  ref_num: 2
+  tf_num_head: 4
+  tf_d_ffn: 32
+  trajectory_weight: 1.0
+  score_weight: 0.1
+  mtd_weight: 0.2
+  inter_weight: 0.01
+
+datasets:
+  vla_data:
+    dataset_py: manifest_dataset
+    manifest_path: examples/nuScenes/fixtures/manifest_smoke/manifest.jsonl
+    window_root: examples/nuScenes/fixtures/manifest_smoke
+    image_size: [64, 64]
+    include_state: true
+    per_device_batch_size: 1
+    num_workers: 0
+
+trainer:
+  max_train_steps: 1

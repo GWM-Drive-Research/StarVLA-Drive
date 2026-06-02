@@ -1,0 +1,62 @@
+run_id: starvla_nusc_drive_jepa_full
+run_root_dir: outputs/starvla_drive/nuscenes_full/runs
+seed: 7
+wandb_entity: starvla
+wandb_project: starvla-drive-nuscenes
+is_debug: false
+version_id: "0.21"
+
+framework:
+  name: DriveJEPAPlanner
+  action_horizon: 6
+  action_dim: 6
+  context_dim: 16
+  proposal_num: 4
+  ref_num: 2
+  tf_num_head: 4
+  tf_d_ffn: 32
+  trajectory_weight: 1.0
+  score_weight: 0.1
+  mtd_weight: 0.2
+  inter_weight: 0.01
+
+datasets:
+  vla_data:
+    dataset_py: manifest_dataset
+    data_mix: nuscenes_train
+    manifest_path: examples/nuScenes/fixtures/manifest_smoke/manifest.jsonl
+    window_root: examples/nuScenes/fixtures/manifest_smoke
+    image_root: examples/nuScenes/fixtures/manifest_smoke
+    camera_names: [cam_front]
+    image_size: [64, 64]
+    include_state: true
+    per_device_batch_size: 64
+    num_workers: 8
+    pin_memory: true
+    persistent_workers: true
+    prefetch_factor: 2
+    shuffle: true
+
+trainer:
+  max_train_steps: 50000
+  num_warmup_steps: 1000
+  save_interval: 5000
+  eval_interval: 1000
+  learning_rate:
+    base: 1.0e-03
+  lr_scheduler_type: cosine_with_min_lr
+  scheduler_specific_kwargs:
+    min_lr: 1.0e-05
+  freeze_modules: ''
+  loss_scale:
+    vla: 1.0
+    vlm: 0.0
+  logging_frequency: 20
+  gradient_clipping: 1.0
+  gradient_accumulation_steps: 1
+  optimizer:
+    name: AdamW
+    betas: [0.9, 0.95]
+    eps: 1.0e-08
+    weight_decay: 1.0e-08
+  save_format: pt

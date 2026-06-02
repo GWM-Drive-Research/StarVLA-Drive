@@ -1,0 +1,1 @@
+{"action_dim": 6, "action_horizon": 3, "dataset": "pandaset", "metadata": {"source": "public_fixture", "source_adapter": "py123d_fixture"}, "sample_id": "pandaset-sample-1", "scene_id": "pandaset-scene-1", "sensor_paths": {"front": "images/front.ppm"}, "split": "mini_train", "timestamp_ns": 4000000, "window_path": "windows/pandaset-sample-1.json"}

@@ -1,0 +1,41 @@
+{
+  "cameras": [
+    {
+      "image_path": "images/front.ppm",
+      "metadata": {"camera_model": "cam_f0"},
+      "name": "front",
+      "timestamp_ns": 2000000
+    }
+  ],
+  "dataset": "nuplan",
+  "ego": {
+    "acceleration_mps2": -0.2,
+    "frame": "world",
+    "pose_xy_yaw": [10.0, 5.0, 0.1],
+    "timestamp_ns": 2000000,
+    "velocity_mps": 5.0,
+    "yaw_rate_rps": 0.02
+  },
+  "ego_history_xy_yaw": [[-2.4, -0.1, 0.08], [-1.2, -0.05, 0.09], [0.0, 0.0, 0.1]],
+  "map_context": {
+    "frame": "ego",
+    "lane_polylines_xy": [[[0.0, -2.0], [5.0, -1.5], [9.0, 0.0]], [[0.0, 2.0], [5.0, 2.0], [9.0, 1.0]]],
+    "route_polyline_xy": [[0.0, 0.0], [4.0, 0.2], [8.0, 1.2]],
+    "speed_limit_mps": 11.2,
+    "traffic_light_states": {"ego_light": "green"}
+  },
+  "metadata": {"source": "public_fixture", "source_adapter": "py123d_fixture", "py123d_dataset": "nuplan"},
+  "navigation_text": "turn slightly left and continue on the route",
+  "sample_id": "nuplan-sample-1",
+  "scene_id": "nuplan-scene-1",
+  "schema_version": "starvla-driving-window-v1",
+  "split": "mini_train",
+  "target": {
+    "dimensions": ["x", "y", "yaw", "velocity", "acceleration", "valid"],
+    "dt_s": 0.5,
+    "frame": "ego",
+    "mask": [true, true, true],
+    "values": [[2.4, 0.1, 0.04, 4.9, -0.2, 1.0], [4.8, 0.4, 0.08, 4.8, -0.1, 1.0], [7.0, 0.9, 0.12, 4.7, 0.0, 1.0]]
+  },
+  "timestamp_ns": 2000000
+}

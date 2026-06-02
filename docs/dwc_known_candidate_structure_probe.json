@@ -1,0 +1,173 @@
+{
+  "claim_boundary": "This probe only checks whether known candidate roots expose standard raw layouts. A dataset still needs canonical manifest conversion and run_trainability_smoke before it can count as trajectory-action trainability evidence.",
+  "datasets": {
+    "argoverse2": [
+      {
+        "av2_standard_sensor_roots": [],
+        "dataset": "argoverse2",
+        "exists": true,
+        "kitti360_partial_roots": [],
+        "kitti360_standard_roots": [],
+        "path": "<argoverse2-candidate-1>",
+        "path_redacted": true,
+        "sample_entries": [],
+        "trajectory_action_ready": false
+      },
+      {
+        "av2_standard_sensor_roots": [],
+        "dataset": "argoverse2",
+        "exists": true,
+        "kitti360_partial_roots": [],
+        "kitti360_standard_roots": [],
+        "path": "<argoverse2-candidate-2>",
+        "path_redacted": true,
+        "sample_entries": [
+          "argoverse"
+        ],
+        "trajectory_action_ready": false
+      }
+    ],
+    "kitti360": [
+      {
+        "av2_standard_sensor_roots": [],
+        "dataset": "kitti360",
+        "exists": true,
+        "kitti360_partial_roots": [],
+        "kitti360_standard_roots": [],
+        "path": "<kitti360-candidate-1>",
+        "path_redacted": true,
+        "sample_entries": [],
+        "trajectory_action_ready": false
+      },
+      {
+        "av2_standard_sensor_roots": [],
+        "dataset": "kitti360",
+        "exists": true,
+        "kitti360_partial_roots": [],
+        "kitti360_standard_roots": [],
+        "path": "<kitti360-candidate-2>",
+        "path_redacted": true,
+        "sample_entries": [
+          "_test"
+        ],
+        "trajectory_action_ready": false
+      },
+      {
+        "av2_standard_sensor_roots": [],
+        "dataset": "kitti360",
+        "exists": true,
+        "kitti360_partial_roots": [],
+        "kitti360_standard_roots": [],
+        "path": "<kitti360-candidate-3>",
+        "path_redacted": true,
+        "sample_entries": [
+          "SSCBench-KITTI360",
+          "kitti360_chunk_mini_val_set_suite",
+          "kitti360_sample",
+          "kitti_360_subset_chunk_gs_preprocessed"
+        ],
+        "trajectory_action_ready": false
+      },
+      {
+        "av2_standard_sensor_roots": [],
+        "dataset": "kitti360",
+        "exists": true,
+        "kitti360_partial_roots": [],
+        "kitti360_standard_roots": [],
+        "path": "<kitti360-candidate-4>",
+        "path_redacted": true,
+        "sample_entries": [],
+        "trajectory_action_ready": false
+      }
+    ]
+  },
+  "format": "starvla_dwc_known_candidate_structure_probe_v1",
+  "max_depth": 4,
+  "public_safe": true,
+  "rows": [
+    {
+      "av2_standard_sensor_roots": [],
+      "dataset": "argoverse2",
+      "exists": true,
+      "kitti360_partial_roots": [],
+      "kitti360_standard_roots": [],
+      "path": "<argoverse2-candidate-1>",
+      "path_redacted": true,
+      "sample_entries": [],
+      "trajectory_action_ready": false
+    },
+    {
+      "av2_standard_sensor_roots": [],
+      "dataset": "argoverse2",
+      "exists": true,
+      "kitti360_partial_roots": [],
+      "kitti360_standard_roots": [],
+      "path": "<argoverse2-candidate-2>",
+      "path_redacted": true,
+      "sample_entries": [
+        "argoverse"
+      ],
+      "trajectory_action_ready": false
+    },
+    {
+      "av2_standard_sensor_roots": [],
+      "dataset": "kitti360",
+      "exists": true,
+      "kitti360_partial_roots": [],
+      "kitti360_standard_roots": [],
+      "path": "<kitti360-candidate-1>",
+      "path_redacted": true,
+      "sample_entries": [],
+      "trajectory_action_ready": false
+    },
+    {
+      "av2_standard_sensor_roots": [],
+      "dataset": "kitti360",
+      "exists": true,
+      "kitti360_partial_roots": [],
+      "kitti360_standard_roots": [],
+      "path": "<kitti360-candidate-2>",
+      "path_redacted": true,
+      "sample_entries": [
+        "_test"
+      ],
+      "trajectory_action_ready": false
+    },
+    {
+      "av2_standard_sensor_roots": [],
+      "dataset": "kitti360",
+      "exists": true,
+      "kitti360_partial_roots": [],
+      "kitti360_standard_roots": [],
+      "path": "<kitti360-candidate-3>",
+      "path_redacted": true,
+      "sample_entries": [
+        "SSCBench-KITTI360",
+        "kitti360_chunk_mini_val_set_suite",
+        "kitti360_sample",
+        "kitti_360_subset_chunk_gs_preprocessed"
+      ],
+      "trajectory_action_ready": false
+    },
+    {
+      "av2_standard_sensor_roots": [],
+      "dataset": "kitti360",
+      "exists": true,
+      "kitti360_partial_roots": [],
+      "kitti360_standard_roots": [],
+      "path": "<kitti360-candidate-4>",
+      "path_redacted": true,
+      "sample_entries": [],
+      "trajectory_action_ready": false
+    }
+  ],
+  "summary": {
+    "av2_standard_sensor_roots": 0,
+    "blocked_reason": "known_candidates_not_standard_raw_layout",
+    "candidate_roots": 6,
+    "existing_roots": 6,
+    "kitti360_partial_roots": 0,
+    "kitti360_standard_roots": 0,
+    "trajectory_action_ready_roots": 0
+  }
+}

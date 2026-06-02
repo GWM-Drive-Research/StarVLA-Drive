@@ -1,0 +1,100 @@
+{
+  "counts": {
+    "dwc_real_trainable_frameworks": 81,
+    "dwc_real_trainable_total": 82,
+    "dwc_trajectory_blocked_datasets": 2,
+    "dwc_trajectory_ready_datasets": 6,
+    "faithful_sota_claims": 0,
+    "planned_frameworks": 82,
+    "public_dataset_fixture_families": 8,
+    "ready_algorithm_rows": 82
+  },
+  "criteria": [
+    {
+      "description": "Review entrypoints include the task-by-task full trainability plan.",
+      "evidence": [
+        "docs/superpowers/plans/2026-05-26-starvla-drive-full-trainability-and-algorithms.md",
+        "docs/starvla_drive_review_handoff.md",
+        "docs/starvla_drive_review_plan.md",
+        "docs/starvla_drive_review_checklist.md",
+        "docs/starvla_drive_review_artifact_index.md"
+      ],
+      "id": "review_entrypoints",
+      "status": "pass"
+    },
+    {
+      "description": "Every public dataset row has a trainability case, status, metric gate, and explicit blocker state.",
+      "evidence": [
+        "dataset_rows=8",
+        "dwc_ready=6",
+        "dwc_blocked=2"
+      ],
+      "id": "dataset_gate_plan",
+      "status": "pass"
+    },
+    {
+      "description": "Every planned framework row is assigned to an algorithm execution step and a launch config.",
+      "evidence": [
+        "planned_frameworks=82",
+        "ready_algorithm_rows=82",
+        "missing_execution_frameworks=none"
+      ],
+      "id": "algorithm_execution_plan",
+      "status": "pass"
+    },
+    {
+      "description": "Official metric blockers are visible before horizontal SOTA comparison.",
+      "evidence": [
+        "Waymo RFS/export artifact blocker",
+        "Bench2Drive CARLA closed-loop score blocker",
+        "audit_dwc_sota_readiness command in training launch matrix"
+      ],
+      "id": "unified_eval_plan",
+      "status": "pass"
+    },
+    {
+      "description": "Planning separates public fixture trainability, DWC trainability, official metrics, and faithful SOTA.",
+      "evidence": [
+        "faithful_sota_claims=0",
+        "finite loss is not an official metric",
+        "faithful SOTA requires upstream artifacts"
+      ],
+      "id": "claim_boundary",
+      "status": "pass"
+    },
+    {
+      "description": "Review packet exposes deterministic validation commands.",
+      "evidence": [
+        "python3 -m starVLA.tools.export_review_package",
+        "python3 -m starVLA.tools.review_status",
+        "python3 -m starVLA.tools.resolve_implementation_plan",
+        "python3 -m starVLA.tools.audit_drive_goal_readiness",
+        "KMP_DUPLICATE_LIB_OK=TRUE python3 -m starVLA.tools.run_latest_public_source_dwc_gate --allow-public-fixtures --device cpu --output outputs/review_evidence/latest_public_source_fixture_gate.json",
+        "python3 -m starVLA.tools.validate_review_plan --require-lock",
+        "KMP_DUPLICATE_LIB_OK=TRUE python3 -m unittest discover tests"
+      ],
+      "id": "verification_commands",
+      "status": "pass"
+    }
+  ],
+  "format": "starvla_drive_review_plan_completeness_v1",
+  "non_claims": [
+    "This is a planning-complete review gate, not an implementation-complete claim.",
+    "DWC finite-loss trainability is not an official benchmark result.",
+    "Faithful SOTA reproduction still requires upstream recipes, checkpoints/configs, licenses, and metrics."
+  ],
+  "remaining_execution_blockers": [
+    "R3DPACompat needs a fresh DWC/PPU real-data trainability row",
+    "Waymo RFS/export artifact is required before Waymo benchmark comparability",
+    "Bench2Drive CARLA closed-loop score is required before Bench2Drive benchmark comparability",
+    "Faithful SOTA claims require upstream recipe, checkpoint/config mapping, license note, and official metrics"
+  ],
+  "review_entrypoints": [
+    "docs/starvla_drive_review_handoff.md",
+    "docs/superpowers/plans/2026-05-26-starvla-drive-full-trainability-and-algorithms.md",
+    "docs/starvla_drive_review_checklist.md",
+    "docs/starvla_drive_review_artifact_index.md",
+    "docs/starvla_drive_current_review_state.md"
+  ],
+  "status": "review_ready"
+}

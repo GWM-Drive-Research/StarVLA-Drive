@@ -1,0 +1,30 @@
+{
+  "adapter": "navsim",
+  "claim_boundary": "A dossier row is planning evidence, not a SOTA claim. Promote a row only after the same framework/config has strict real-data training evidence, a dataset official metric artifact, a reviewed upstream recipe, a license note, and approved or locked claim review.",
+  "claim_level": "smoke_or_compatibility",
+  "commands": {
+    "dwc_train": "python3 -m starVLA.training.train_starvla --config_yaml examples/NAVSIM/train_files/alpamayo_reasoning_compat_smoke.yaml --run_id=${STARVLA_RUN_ID:-starvla_drive_alpamayoreasoningcompat} --run_root_dir=${STARVLA_RUN_ROOT:-outputs/train} --seed=42 --wandb_entity=${WANDB_ENTITY:-starvla} --wandb_project=${WANDB_PROJECT:-starvla-drive} --is_debug=false --version_id=0.21 --datasets.vla_data.manifest_path=\"$STARVLA_DWC_NAVSIM_MANIFEST\" --datasets.vla_data.window_root=\"$STARVLA_DWC_NAVSIM_WINDOW_ROOT\" --datasets.vla_data.image_root=\"$STARVLA_DWC_NAVSIM_WINDOW_ROOT\"",
+    "dwc_trainability": "KMP_DUPLICATE_LIB_OK=TRUE python3 -m starVLA.tools.run_trainability_smoke --case navsim_fixture --device cuda_if_available --output ${STARVLA_OUTPUT_ROOT:-outputs/starvla_drive}/trainability/alpamayoreasoningcompat_dwc.json --framework AlpamayoReasoningCompat --navsim-manifest \"$STARVLA_DWC_NAVSIM_MANIFEST\" --navsim-root \"$STARVLA_DWC_NAVSIM_WINDOW_ROOT\"",
+    "official_metric": "pending_official_metric_command",
+    "public_train": "python3 -m starVLA.training.train_starvla --config_yaml examples/NAVSIM/train_files/alpamayo_reasoning_compat_smoke.yaml --run_id=${STARVLA_RUN_ID:-starvla_drive_public_smoke} --run_root_dir=${STARVLA_RUN_ROOT:-outputs/train} --seed=42 --wandb_entity=${WANDB_ENTITY:-starvla} --wandb_project=${WANDB_PROJECT:-starvla-drive} --is_debug=false --version_id=0.21",
+    "public_trainability": "KMP_DUPLICATE_LIB_OK=TRUE python3 -m starVLA.tools.run_trainability_smoke --case navsim_fixture --device cuda_if_available --output ${STARVLA_OUTPUT_ROOT:-outputs/starvla_drive}/trainability/alpamayoreasoningcompat.json --framework AlpamayoReasoningCompat"
+  },
+  "config_mapping": "examples/NAVSIM/train_files/alpamayo_reasoning_compat_smoke.yaml",
+  "dataset": "NAVSIM/OpenScene",
+  "expected_artifacts": {
+    "checkpoint_or_training_recipe": "docs/reproductions/alpamayoreasoningcompat.recipe.json",
+    "license_note": "pending_license_review",
+    "official_metric_artifact": "${STARVLA_OUTPUT_ROOT:-outputs/starvla_drive}/official_metrics/alpamayoreasoningcompat.json"
+  },
+  "format": "starvla_reproduction_training_recipe_template_v1",
+  "framework": "AlpamayoReasoningCompat",
+  "manifest_path": "examples/NAVSIM/fixtures/manifest_smoke/manifest.jsonl",
+  "next_evidence": [
+    "add prompt/reasoning data bridge",
+    "define trajectory explanation evaluation"
+  ],
+  "status": "planned",
+  "upstream_reference_url": "https://research.nvidia.com/labs/avg/",
+  "upstream_revision": "pending_upstream_revision",
+  "window_root": "examples/NAVSIM/fixtures/manifest_smoke"
+}

@@ -1,0 +1,30 @@
+{
+  "adapter": "kitti360",
+  "claim_boundary": "A dossier row is planning evidence, not a SOTA claim. Promote a row only after the same framework/config has strict real-data training evidence, a dataset official metric artifact, a reviewed upstream recipe, a license note, and approved or locked claim review.",
+  "claim_level": "smoke_or_compatibility",
+  "commands": {
+    "dwc_train": "python3 -m starVLA.training.train_starvla --config_yaml examples/KITTI360/train_files/r3dpa_compat_smoke.yaml --run_id=${STARVLA_RUN_ID:-starvla_drive_r3dpacompat} --run_root_dir=${STARVLA_RUN_ROOT:-outputs/train} --seed=42 --wandb_entity=${WANDB_ENTITY:-starvla} --wandb_project=${WANDB_PROJECT:-starvla-drive} --is_debug=false --version_id=0.21 --datasets.vla_data.manifest_path=\"$STARVLA_DWC_KITTI360_MANIFEST\" --datasets.vla_data.window_root=\"$STARVLA_DWC_KITTI360_WINDOW_ROOT\" --datasets.vla_data.image_root=\"$STARVLA_DWC_KITTI360_WINDOW_ROOT\"",
+    "dwc_trainability": "KMP_DUPLICATE_LIB_OK=TRUE python3 -m starVLA.tools.run_trainability_smoke --include-p2 --case kitti360_fixture --device cuda_if_available --output ${STARVLA_OUTPUT_ROOT:-outputs/starvla_drive}/trainability/r3dpacompat_dwc.json --framework R3DPACompat --kitti360-manifest \"$STARVLA_DWC_KITTI360_MANIFEST\" --kitti360-root \"$STARVLA_DWC_KITTI360_WINDOW_ROOT\"",
+    "official_metric": "pending_official_metric_command",
+    "public_train": "python3 -m starVLA.training.train_starvla --config_yaml examples/KITTI360/train_files/r3dpa_compat_smoke.yaml --run_id=${STARVLA_RUN_ID:-starvla_drive_public_smoke} --run_root_dir=${STARVLA_RUN_ROOT:-outputs/train} --seed=42 --wandb_entity=${WANDB_ENTITY:-starvla} --wandb_project=${WANDB_PROJECT:-starvla-drive} --is_debug=false --version_id=0.21",
+    "public_trainability": "KMP_DUPLICATE_LIB_OK=TRUE python3 -m starVLA.tools.run_trainability_smoke --include-p2 --case kitti360_fixture --device cuda_if_available --output ${STARVLA_OUTPUT_ROOT:-outputs/starvla_drive}/trainability/r3dpacompat.json --framework R3DPACompat"
+  },
+  "config_mapping": "examples/KITTI360/train_files/r3dpa_compat_smoke.yaml",
+  "dataset": "KITTI-360",
+  "expected_artifacts": {
+    "checkpoint_or_training_recipe": "docs/reproductions/r3dpacompat.recipe.json",
+    "license_note": "pending_license_review",
+    "official_metric_artifact": "${STARVLA_OUTPUT_ROOT:-outputs/starvla_drive}/official_metrics/r3dpacompat.json"
+  },
+  "format": "starvla_reproduction_training_recipe_template_v1",
+  "framework": "R3DPACompat",
+  "manifest_path": "examples/KITTI360/fixtures/manifest_smoke/manifest.jsonl",
+  "next_evidence": [
+    "map LiDAR/range-image generation targets into optional canonical world labels",
+    "do not count KITTI-360 as trajectory-action DWC ready until standard raw roots are confirmed"
+  ],
+  "status": "planned",
+  "upstream_reference_url": "https://github.com/valeoai/R3DPA",
+  "upstream_revision": "pending_upstream_revision",
+  "window_root": "examples/KITTI360/fixtures/manifest_smoke"
+}

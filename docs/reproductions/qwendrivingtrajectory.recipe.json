@@ -1,0 +1,30 @@
+{
+  "adapter": "nuscenes",
+  "claim_boundary": "A dossier row is planning evidence, not a SOTA claim. Promote a row only after the same framework/config has strict real-data training evidence, a dataset official metric artifact, a reviewed upstream recipe, a license note, and approved or locked claim review.",
+  "claim_level": "smoke_or_compatibility",
+  "commands": {
+    "dwc_train": "python3 -m starVLA.training.train_starvla --config_yaml examples/nuScenes/train_files/qwen_driving_trajectory_smoke.yaml --run_id=${STARVLA_RUN_ID:-starvla_drive_qwendrivingtrajectory} --run_root_dir=${STARVLA_RUN_ROOT:-outputs/train} --seed=42 --wandb_entity=${WANDB_ENTITY:-starvla} --wandb_project=${WANDB_PROJECT:-starvla-drive} --is_debug=false --version_id=0.21 --datasets.vla_data.manifest_path=\"$STARVLA_DWC_NUSCENES_MANIFEST\" --datasets.vla_data.window_root=\"$STARVLA_DWC_NUSCENES_WINDOW_ROOT\" --datasets.vla_data.image_root=\"$STARVLA_DWC_NUSCENES_WINDOW_ROOT\"",
+    "dwc_trainability": "KMP_DUPLICATE_LIB_OK=TRUE python3 -m starVLA.tools.run_trainability_smoke --case nuscenes_fixture --device cuda_if_available --output ${STARVLA_OUTPUT_ROOT:-outputs/starvla_drive}/trainability/qwendrivingtrajectory_dwc.json --framework QwenDrivingTrajectory --nuscenes-manifest \"$STARVLA_DWC_NUSCENES_MANIFEST\" --nuscenes-root \"$STARVLA_DWC_NUSCENES_WINDOW_ROOT\"",
+    "official_metric": "pending_official_metric_command",
+    "public_train": "python3 -m starVLA.training.train_starvla --config_yaml examples/nuScenes/train_files/qwen_driving_trajectory_smoke.yaml --run_id=${STARVLA_RUN_ID:-starvla_drive_public_smoke} --run_root_dir=${STARVLA_RUN_ROOT:-outputs/train} --seed=42 --wandb_entity=${WANDB_ENTITY:-starvla} --wandb_project=${WANDB_PROJECT:-starvla-drive} --is_debug=false --version_id=0.21",
+    "public_trainability": "KMP_DUPLICATE_LIB_OK=TRUE python3 -m starVLA.tools.run_trainability_smoke --case nuscenes_fixture --device cuda_if_available --output ${STARVLA_OUTPUT_ROOT:-outputs/starvla_drive}/trainability/qwendrivingtrajectory.json --framework QwenDrivingTrajectory"
+  },
+  "config_mapping": "examples/nuScenes/train_files/qwen_driving_trajectory_smoke.yaml",
+  "dataset": "nuScenes mini",
+  "expected_artifacts": {
+    "checkpoint_or_training_recipe": "docs/reproductions/qwendrivingtrajectory.recipe.json",
+    "license_note": "pending_license_review",
+    "official_metric_artifact": "${STARVLA_OUTPUT_ROOT:-outputs/starvla_drive}/official_metrics/qwendrivingtrajectory.json"
+  },
+  "format": "starvla_reproduction_training_recipe_template_v1",
+  "framework": "QwenDrivingTrajectory",
+  "manifest_path": "examples/nuScenes/fixtures/manifest_smoke/manifest.jsonl",
+  "next_evidence": [
+    "add Qwen/Gemma/CosmosReason checkpoint recipe",
+    "prove import/build without private checkpoints"
+  ],
+  "status": "planned",
+  "upstream_reference_url": "https://drivevla.github.io/",
+  "upstream_revision": "pending_upstream_revision",
+  "window_root": "examples/nuScenes/fixtures/manifest_smoke"
+}

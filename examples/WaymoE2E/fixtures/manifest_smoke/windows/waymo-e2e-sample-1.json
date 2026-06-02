@@ -1,0 +1,38 @@
+{
+  "cameras": [
+    {
+      "image_path": "images/front.ppm",
+      "metadata": {},
+      "name": "front",
+      "timestamp_ns": 1000000
+    }
+  ],
+  "dataset": "waymo_e2e",
+  "ego": {
+    "acceleration_mps2": 0.0,
+    "frame": "world",
+    "pose_xy_yaw": [0.0, 0.0, 0.0],
+    "timestamp_ns": 1000000,
+    "velocity_mps": 2.0,
+    "yaw_rate_rps": 0.0
+  },
+  "map_context": {
+    "frame": "ego",
+    "route_polyline_xy": [[0.0, 0.0], [10.0, 0.0]],
+    "traffic_light_states": {}
+  },
+  "metadata": {"source": "public_fixture"},
+  "navigation_text": "follow the route",
+  "sample_id": "waymo-e2e-sample-1",
+  "scene_id": "waymo-e2e-scene-1",
+  "schema_version": "starvla-driving-window-v1",
+  "split": "mini_train",
+  "target": {
+    "dimensions": ["x", "y", "yaw", "velocity", "acceleration", "valid"],
+    "dt_s": 0.5,
+    "frame": "ego",
+    "mask": [true, true, true],
+    "values": [[1.0, 0.0, 0.0, 2.0, 0.0, 1.0], [2.0, 0.1, 0.0, 2.0, 0.0, 1.0], [3.0, 0.2, 0.0, 2.0, 0.0, 1.0]]
+  },
+  "timestamp_ns": 1000000
+}

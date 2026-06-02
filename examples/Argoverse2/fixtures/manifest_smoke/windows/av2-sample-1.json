@@ -1,0 +1,47 @@
+{
+  "agents": {
+    "boxes_xy_yaw_lw": [[6.0, 1.5, 0.0, 4.5, 1.8]],
+    "classes": ["vehicle"],
+    "frame": "ego",
+    "track_ids": ["av2-track-1"],
+    "velocities_xy": [[3.0, 0.0]]
+  },
+  "cameras": [
+    {
+      "image_path": "images/front.ppm",
+      "metadata": {"camera_model": "ring_front_center"},
+      "name": "front",
+      "timestamp_ns": 1000000
+    }
+  ],
+  "dataset": "argoverse2",
+  "ego": {
+    "acceleration_mps2": 0.1,
+    "frame": "world",
+    "pose_xy_yaw": [0.0, 0.0, 0.0],
+    "timestamp_ns": 1000000,
+    "velocity_mps": 4.0,
+    "yaw_rate_rps": 0.0
+  },
+  "ego_history_xy_yaw": [[-2.0, 0.0, 0.0], [-1.0, 0.0, 0.0], [0.0, 0.0, 0.0]],
+  "map_context": {
+    "frame": "ego",
+    "lane_polylines_xy": [[[0.0, -1.8], [5.0, -1.8], [10.0, -1.8]], [[0.0, 1.8], [5.0, 1.8], [10.0, 1.8]]],
+    "route_polyline_xy": [[0.0, 0.0], [5.0, 0.0], [10.0, 0.2]],
+    "traffic_light_states": {}
+  },
+  "metadata": {"source": "public_fixture", "source_adapter": "py123d_fixture", "py123d_dataset": "argoverse2"},
+  "navigation_text": "follow the lane centerline",
+  "sample_id": "av2-sample-1",
+  "scene_id": "av2-scene-1",
+  "schema_version": "starvla-driving-window-v1",
+  "split": "mini_train",
+  "target": {
+    "dimensions": ["x", "y", "yaw", "velocity", "acceleration", "valid"],
+    "dt_s": 0.5,
+    "frame": "ego",
+    "mask": [true, true, true],
+    "values": [[2.0, 0.0, 0.0, 4.0, 0.1, 1.0], [4.0, 0.1, 0.02, 4.1, 0.1, 1.0], [6.0, 0.2, 0.03, 4.1, 0.0, 1.0]]
+  },
+  "timestamp_ns": 1000000
+}

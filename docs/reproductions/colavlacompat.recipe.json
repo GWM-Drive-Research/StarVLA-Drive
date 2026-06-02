@@ -1,0 +1,32 @@
+{
+  "adapter": "nuscenes",
+  "claim_boundary": "A dossier row is planning evidence, not a SOTA claim. Promote a row only after the same framework/config has strict real-data training evidence, a dataset official metric artifact, a reviewed upstream recipe, a license note, and approved or locked claim review.",
+  "claim_level": "smoke_or_compatibility",
+  "commands": {
+    "dwc_train": "python3 -m starVLA.training.train_starvla --config_yaml examples/nuScenes/train_files/colavla_compat_smoke.yaml --run_id=${STARVLA_RUN_ID:-starvla_drive_colavlacompat} --run_root_dir=${STARVLA_RUN_ROOT:-outputs/train} --seed=42 --wandb_entity=${WANDB_ENTITY:-starvla} --wandb_project=${WANDB_PROJECT:-starvla-drive} --is_debug=false --version_id=0.21 --datasets.vla_data.manifest_path=\"$STARVLA_DWC_NUSCENES_MANIFEST\" --datasets.vla_data.window_root=\"$STARVLA_DWC_NUSCENES_WINDOW_ROOT\" --datasets.vla_data.image_root=\"$STARVLA_DWC_NUSCENES_WINDOW_ROOT\"",
+    "dwc_trainability": "KMP_DUPLICATE_LIB_OK=TRUE python3 -m starVLA.tools.run_trainability_smoke --case nuscenes_fixture --device cuda_if_available --output ${STARVLA_OUTPUT_ROOT:-outputs/starvla_drive}/trainability/colavlacompat_dwc.json --framework ColaVLACompat --nuscenes-manifest \"$STARVLA_DWC_NUSCENES_MANIFEST\" --nuscenes-root \"$STARVLA_DWC_NUSCENES_WINDOW_ROOT\"",
+    "official_metric": "python3 -m starVLA.tools.submit_upstream_nuscenes_dlc --algorithm colavla_eval --suffix=${STARVLA_COLAVLA_EVAL_SUFFIX:-checkpoint_eval} --workers=${STARVLA_DLC_WORKERS:-1} --worker-gpu=${STARVLA_DLC_GPUS_PER_WORKER:-8} --code-root=${STARVLA_DWC_CODE_ROOT:?set_starvla_code_root} --env-path=${STARVLA_DWC_COLAVLA_ENV:?set_colavla_env} --mmlab-root=${STARVLA_DWC_MMLAB_ROOT:?set_mmlab_root} --nuscenes-root=${STARVLA_DWC_NUSCENES_ROOT:?set_nuscenes_root} --artifact-root=${STARVLA_DWC_COLAVLA_ARTIFACT_ROOT:?set_colavla_artifact_root} --output-root=${STARVLA_DWC_OUTPUT_ROOT:?set_output_root} --colavla-checkpoint-path=${STARVLA_COLAVLA_EVAL_CKPT:?set_eval_checkpoint}",
+    "official_metric_released_checkpoint_sanity": "python3 -m starVLA.tools.submit_upstream_nuscenes_dlc --algorithm colavla_eval --suffix=${STARVLA_COLAVLA_EVAL_SUFFIX:-released_checkpoint_sanity} --workers=${STARVLA_DLC_WORKERS:-1} --worker-gpu=${STARVLA_DLC_GPUS_PER_WORKER:-8} --code-root=${STARVLA_DWC_CODE_ROOT:?set_starvla_code_root} --env-path=${STARVLA_DWC_COLAVLA_ENV:?set_colavla_env} --mmlab-root=${STARVLA_DWC_MMLAB_ROOT:?set_mmlab_root} --nuscenes-root=${STARVLA_DWC_NUSCENES_ROOT:?set_nuscenes_root} --artifact-root=${STARVLA_DWC_COLAVLA_ARTIFACT_ROOT:?set_colavla_artifact_root} --output-root=${STARVLA_DWC_OUTPUT_ROOT:?set_output_root} --colavla-checkpoint-path=${STARVLA_COLAVLA_RELEASED_EVAL_CKPT:?set_released_eval_checkpoint} --colavla-allow-released-eval-checkpoint",
+    "public_train": "python3 -m starVLA.training.train_starvla --config_yaml examples/nuScenes/train_files/colavla_compat_smoke.yaml --run_id=${STARVLA_RUN_ID:-starvla_drive_public_smoke} --run_root_dir=${STARVLA_RUN_ROOT:-outputs/train} --seed=42 --wandb_entity=${WANDB_ENTITY:-starvla} --wandb_project=${WANDB_PROJECT:-starvla-drive} --is_debug=false --version_id=0.21",
+    "public_trainability": "KMP_DUPLICATE_LIB_OK=TRUE python3 -m starVLA.tools.run_trainability_smoke --case nuscenes_fixture --device cuda_if_available --output ${STARVLA_OUTPUT_ROOT:-outputs/starvla_drive}/trainability/colavlacompat.json --framework ColaVLACompat"
+  },
+  "config_mapping": "examples/nuScenes/train_files/colavla_compat_smoke.yaml",
+  "dataset": "nuScenes mini",
+  "expected_artifacts": {
+    "checkpoint_or_training_recipe": "docs/reproductions/colavlacompat.recipe.json",
+    "license_note": "pending_license_review",
+    "official_metric_artifact": "${STARVLA_DWC_OUTPUT_ROOT:?set_output_root}/colavla_nuscenes_eval_upstream_${STARVLA_COLAVLA_EVAL_SUFFIX:-checkpoint_eval}/colavla_metric_summary.json"
+  },
+  "format": "starvla_reproduction_training_recipe_template_v1",
+  "framework": "ColaVLACompat",
+  "manifest_path": "examples/nuScenes/fixtures/manifest_smoke/manifest.jsonl",
+  "next_evidence": [
+    "use released-checkpoint eval only to validate the upstream tools/test.py plus eval_planning_pkl.py L2 path",
+    "require StarVLA-trained checkpoint eval before promoting beyond diagnostic evidence",
+    "run nuScenes official/open-loop metrics before efficiency or robustness claims"
+  ],
+  "status": "upstream_eval_recipe_wired",
+  "upstream_reference_url": "https://github.com/pqh22/ColaVLA",
+  "upstream_revision": "pending_upstream_revision",
+  "window_root": "examples/nuScenes/fixtures/manifest_smoke"
+}

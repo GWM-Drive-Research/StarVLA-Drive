@@ -1,0 +1,39 @@
+{
+  "cameras": [
+    {
+      "image_path": "images/front.ppm",
+      "metadata": {"camera_model": "perspective_front"},
+      "name": "front",
+      "timestamp_ns": 3000000
+    }
+  ],
+  "dataset": "kitti360",
+  "ego": {
+    "acceleration_mps2": 0.0,
+    "frame": "world",
+    "pose_xy_yaw": [0.0, 0.0, 0.0],
+    "timestamp_ns": 3000000,
+    "velocity_mps": 3.0,
+    "yaw_rate_rps": 0.0
+  },
+  "map_context": {
+    "frame": "ego",
+    "route_polyline_xy": [[0.0, 0.0], [3.0, 0.0], [6.0, -0.1]],
+    "traffic_light_states": {}
+  },
+  "metadata": {"source": "public_fixture", "source_adapter": "py123d_fixture", "py123d_dataset": "kitti360"},
+  "navigation_text": "continue straight through the urban street",
+  "sample_id": "kitti360-sample-1",
+  "scene_id": "kitti360-scene-1",
+  "schema_version": "starvla-driving-window-v1",
+  "split": "mini_train",
+  "target": {
+    "dimensions": ["x", "y", "yaw", "velocity", "acceleration", "valid"],
+    "dt_s": 0.5,
+    "frame": "ego",
+    "mask": [true, true, true],
+    "values": [[1.5, 0.0, 0.0, 3.0, 0.0, 1.0], [3.0, 0.0, 0.0, 3.0, 0.0, 1.0], [4.5, -0.05, -0.02, 3.0, 0.0, 1.0]]
+  },
+  "timestamp_ns": 3000000,
+  "world_targets": {"future_bev_available": false, "occupancy_available": false}
+}

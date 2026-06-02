@@ -1,0 +1,109 @@
+{
+  "blocking_evidence": [
+    "R3DPACompat needs a fresh DWC/PPU real-data trainability row",
+    "Waymo RFS/export artifact is required before Waymo benchmark comparability",
+    "Bench2Drive CARLA closed-loop score is required before Bench2Drive benchmark comparability",
+    "Faithful SOTA claims require upstream recipe, checkpoint/config mapping, license note, and official metrics"
+  ],
+  "claim_boundary": [
+    "Public fixture trainability is not DWC real trainability.",
+    "DWC finite-loss trainability is not an official benchmark metric.",
+    "Faithful SOTA claims require upstream recipe, checkpoint/config mapping, license note, and official metrics.",
+    "AV2 and KITTI-360 pretraining-only rows do not count as trajectory-action readiness."
+  ],
+  "counts": {
+    "dwc_real_trainable_frameworks": 81,
+    "dwc_real_trainable_total": 82,
+    "dwc_trajectory_blocked_datasets": 2,
+    "dwc_trajectory_ready_datasets": 6,
+    "faithful_sota_claims": 0,
+    "pending_no_public_code_rows": 12,
+    "planned_frameworks": 82,
+    "public_dataset_fixture_families": 8,
+    "public_source_rows": 77,
+    "ready_algorithm_rows": 82
+  },
+  "dataset_rows": [
+    {
+      "dataset": "NAVSIM/OpenScene",
+      "dataset_status": "public fixture trainable; DWC trainval tiny gate passed; DWC full official NAVSIM score artifact validated",
+      "dwc_trajectory_gate_status": "passed",
+      "metric_gate": "official NAVSIM PDMS/EPDMS artifact",
+      "priority": "P0",
+      "trainability_case_id": "navsim_fixture"
+    },
+    {
+      "dataset": "nuScenes mini",
+      "dataset_status": "public fixture trainable; DWC raw-table tiny gate passed for nuScenes-mini",
+      "dwc_trajectory_gate_status": "passed",
+      "metric_gate": "debug open-loop ADE/FDE only",
+      "priority": "P0",
+      "trainability_case_id": "nuscenes_fixture"
+    },
+    {
+      "dataset": "Waymo E2E/WOD-E2E",
+      "dataset_status": "public fixture trainable; DWC E2EDFrame tiny gate passed; SDK-free submission export ready; official RFS pending",
+      "dwc_trajectory_gate_status": "passed_metric_pending",
+      "metric_gate": "Waymo RFS/challenge export",
+      "priority": "P1",
+      "trainability_case_id": "waymo_e2e_fixture"
+    },
+    {
+      "dataset": "Bench2Drive",
+      "dataset_status": "public fixture trainable; DWC route tiny gate passed; control export validates; CARLA closed-loop score pending",
+      "dwc_trajectory_gate_status": "passed_metric_pending",
+      "metric_gate": "CARLA closed-loop driving score",
+      "priority": "P1",
+      "trainability_case_id": "bench2drive_fixture"
+    },
+    {
+      "dataset": "Argoverse 2",
+      "dataset_status": "public fixture trainable; current DWC audit is missing a standard AV2 sensor root; inspected unstructured shard is image QA/VQA only and marked pretraining-only; trajectory py123d export pending",
+      "dwc_trajectory_gate_status": "blocked_standard_sensor_root_missing",
+      "metric_gate": "open-loop smoke",
+      "priority": "P2",
+      "trainability_case_id": "argoverse2_fixture"
+    },
+    {
+      "dataset": "nuPlan",
+      "dataset_status": "public fixture trainable; DWC nuPlan mini converted-pickle tiny gate passed",
+      "dwc_trajectory_gate_status": "passed",
+      "metric_gate": "open-loop smoke, later NAVSIM-style planner analysis",
+      "priority": "P2",
+      "trainability_case_id": "nuplan_fixture"
+    },
+    {
+      "dataset": "KITTI-360",
+      "dataset_status": "public fixture trainable; DWC fallback root is visible but not confirmed as standard raw KITTI-360 for py123d; real manifest trainability pending",
+      "dwc_trajectory_gate_status": "blocked_standard_raw_root_missing",
+      "metric_gate": "smoke only",
+      "priority": "P2",
+      "trainability_case_id": "kitti360_fixture"
+    },
+    {
+      "dataset": "PandaSet",
+      "dataset_status": "public fixture trainable; DWC PandaSet log 001 builds a py123d-backed canonical manifest and passes CPU/PPU trainability",
+      "dwc_trajectory_gate_status": "base_smoke_passed",
+      "metric_gate": "smoke only",
+      "priority": "P2",
+      "trainability_case_id": "pandaset_fixture"
+    }
+  ],
+  "format": "starvla_drive_current_review_state_v1",
+  "latest_public_source_pending_frameworks": [
+    "R3DPACompat"
+  ],
+  "review_status": {
+    "implementation_locked": true,
+    "issues": [],
+    "next_action": "start_locked_implementation",
+    "review_ready": true
+  },
+  "source_artifacts": {
+    "dwc_validation_runbook": "docs/dwc_ppu_validation.md",
+    "review_artifact_index": "docs/starvla_drive_review_artifact_index.md",
+    "third_party_sources": "docs/third_party_vla_sources.md",
+    "training_launch_matrix": "docs/starvla_drive_training_launch_matrix.md",
+    "upstream_reproduction_readiness": "docs/upstream_reproduction_readiness.md"
+  }
+}

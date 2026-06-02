@@ -1,0 +1,2452 @@
+{
+  "claim_boundary": "A cloned upstream repository is source evidence only. StarVLA compatibility means the method has a canonical-manifest smoke framework; faithful SOTA reproduction still requires upstream recipe conversion plus official benchmark artifacts. Remote freshness checks are advisory unless --require-fresh is enabled; remote_unknown is not proof that a clone is current.",
+  "format": "starvla_external_vla_source_audit_v1",
+  "pending_rows": [
+    {
+      "clone_path": null,
+      "datasets": [
+        "Bench2Drive",
+        "world-model driving benchmarks"
+      ],
+      "framework_name": "VLAWorldCompat",
+      "implementation_status": "starvla_compat_framework_registered_from_paper_contract",
+      "metric_gates": [
+        "Bench2Drive closed-loop",
+        "world prediction"
+      ],
+      "name": "VLA-World",
+      "notes": "Project page exposes no resolvable GitHub URL at audit time; keep as pending, not cloned.",
+      "organization": "Huawei-associated public project page",
+      "source_status": "project_page_no_public_git_repo_found",
+      "upstream_url": "https://vlaworld.github.io/"
+    },
+    {
+      "clone_path": null,
+      "datasets": [
+        "not disclosed"
+      ],
+      "framework_name": null,
+      "implementation_status": "pending_public_code",
+      "metric_gates": [
+        "not disclosed"
+      ],
+      "name": "XPENG VLA 2.0 / X-World",
+      "notes": "Do not clone or claim reproduction until XPENG publishes a public repository.",
+      "organization": "XPENG",
+      "source_status": "technical_report_or_news_no_public_git_repo_found",
+      "upstream_url": "https://www.xpeng.com/"
+    },
+    {
+      "clone_path": null,
+      "datasets": [
+        "NAVSIM"
+      ],
+      "framework_name": null,
+      "implementation_status": "pending_public_code",
+      "metric_gates": [
+        "NAVSIM PDMS"
+      ],
+      "name": "UniDrive-WM",
+      "notes": "Project page did not expose a GitHub URL during the source audit.",
+      "organization": "Bosch/academic project page",
+      "source_status": "project_page_no_public_git_repo_found",
+      "upstream_url": "https://unidrive-wm.github.io/UniDrive-WM/"
+    },
+    {
+      "clone_path": null,
+      "datasets": [
+        "not confirmed"
+      ],
+      "framework_name": null,
+      "implementation_status": "pending_public_code",
+      "metric_gates": [
+        "not confirmed"
+      ],
+      "name": "DiffVLA",
+      "notes": "No public GitHub URL was found during the source audit.",
+      "organization": "Academic project page",
+      "source_status": "project_page_no_public_git_repo_found",
+      "upstream_url": "https://diffvla.github.io/"
+    },
+    {
+      "clone_path": null,
+      "datasets": [
+        "Bench2Drive"
+      ],
+      "framework_name": null,
+      "implementation_status": "pending_public_code",
+      "metric_gates": [
+        "Bench2Drive closed-loop"
+      ],
+      "name": "CriticVLA",
+      "notes": "Tracked from the latest public-source sweep; no resolvable GitHub repository found.",
+      "organization": "Academic project/report",
+      "source_status": "paper_or_project_page_no_public_git_repo_found",
+      "upstream_url": "https://github.com/Thinklab-SJTU/Awesome-LLM4AD"
+    },
+    {
+      "clone_path": null,
+      "datasets": [
+        "NAVSIM"
+      ],
+      "framework_name": null,
+      "implementation_status": "pending_public_code",
+      "metric_gates": [
+        "NAVSIM PDMS/EPDMS"
+      ],
+      "name": "ProDrive",
+      "notes": "World-model proactive planning paper tracked as pending until public code exists.",
+      "organization": "Academic project/report",
+      "source_status": "paper_or_project_page_no_public_git_repo_found",
+      "upstream_url": "https://arxiv.org/abs/2604.25329"
+    },
+    {
+      "clone_path": null,
+      "datasets": [
+        "NAVSIM"
+      ],
+      "framework_name": null,
+      "implementation_status": "pending_public_code",
+      "metric_gates": [
+        "NAVSIM PDMS/EPDMS"
+      ],
+      "name": "SGDrive",
+      "notes": "Scene-to-goal hierarchical VLM planning method has no public Git repository in this sweep.",
+      "organization": "Academic project/report",
+      "source_status": "paper_or_project_page_no_public_git_repo_found",
+      "upstream_url": "https://arxiv.org/abs/2601.05640"
+    },
+    {
+      "clone_path": null,
+      "datasets": [
+        "NAVSIM",
+        "nuScenes"
+      ],
+      "framework_name": "LatentVLACompat",
+      "implementation_status": "starvla_compat_framework_registered_from_paper_contract",
+      "metric_gates": [
+        "NAVSIM PDMS",
+        "nuScenes open-loop"
+      ],
+      "name": "LatentVLA",
+      "notes": "StarVLA keeps a paper-contract skeleton, but no public upstream Git repository was found.",
+      "organization": "Academic project/report",
+      "source_status": "paper_or_project_page_no_public_git_repo_found",
+      "upstream_url": "https://arxiv.org/abs/2601.05611"
+    },
+    {
+      "clone_path": null,
+      "datasets": [
+        "CARLA"
+      ],
+      "framework_name": null,
+      "implementation_status": "pending_public_code",
+      "metric_gates": [
+        "CARLA closed-loop"
+      ],
+      "name": "DriveVLM-RL",
+      "notes": "Project page exists, but its code link resolves to the same page rather than GitHub.",
+      "organization": "University of Wisconsin-Madison / Purdue University",
+      "source_status": "project_page_no_public_git_repo_found",
+      "upstream_url": "https://zilin-huang.github.io/DriveVLM-RL-website/"
+    },
+    {
+      "clone_path": null,
+      "datasets": [
+        "CARLA",
+        "real-vehicle deployment"
+      ],
+      "framework_name": null,
+      "implementation_status": "pending_public_code",
+      "metric_gates": [
+        "CARLA closed-loop",
+        "sim-to-real deployment audit"
+      ],
+      "name": "Sim2Real-AD",
+      "notes": "Project page exists but no public GitHub repository was found in this sweep.",
+      "organization": "University of Wisconsin-Madison / Purdue University",
+      "source_status": "project_page_no_public_git_repo_found",
+      "upstream_url": "https://zilin-huang.github.io/Sim2Real-AD-website/"
+    },
+    {
+      "clone_path": null,
+      "datasets": [
+        "driving world model benchmarks"
+      ],
+      "framework_name": null,
+      "implementation_status": "pending_public_code",
+      "metric_gates": [
+        "generation",
+        "planning"
+      ],
+      "name": "UniDWM",
+      "notes": "The listed GitHub URL returned 404 during clone/API checks; keep pending until a public repo resolves.",
+      "organization": "Academic project/report",
+      "source_status": "github_url_404_no_public_git_repo_found",
+      "upstream_url": "https://github.com/Say2L/UniDWM"
+    },
+    {
+      "clone_path": null,
+      "datasets": [
+        "LiDAR world model benchmarks"
+      ],
+      "framework_name": null,
+      "implementation_status": "pending_public_code",
+      "metric_gates": [
+        "LiDAR world generation"
+      ],
+      "name": "GEM",
+      "notes": "Public README states the code will not be open-sourced in the short term, so it is not cloned as code.",
+      "organization": "Academic project/report",
+      "source_status": "public_readme_no_open_code",
+      "upstream_url": "https://github.com/wuyang98/GEM"
+    }
+  ],
+  "source_rows": [
+    {
+      "clone_path": "third_party/unidrivevla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "Bench2Drive"
+      ],
+      "framework_name": "UniDriveVLACompat",
+      "full_head_revision": "a93c175af893b35dc16618e659eca4d18bb1ec86",
+      "head_revision": "a93c175af893",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "metric_gates": [
+        "nuScenes open-loop",
+        "Bench2Drive closed-loop"
+      ],
+      "mirror_mode": "",
+      "name": "UniDriveVLA",
+      "notes": "Mixture-of-Transformers driving VLA with released training/eval code and weights.",
+      "organization": "Xiaomi Research",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/xiaomi-research/unidrivevla"
+    },
+    {
+      "clone_path": "third_party/onevl",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "ROADWork"
+      ],
+      "framework_name": "OneVLCompat",
+      "full_head_revision": "1d12e09614ce5fab5956e88d793b381d382ca6d0",
+      "head_revision": "1d12e09614ce",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "NAVSIM PDMS",
+        "ROADWork open-loop"
+      ],
+      "mirror_mode": "",
+      "name": "OneVL",
+      "notes": "Latent-CoT driving VLA; StarVLA first maps it to NAVSIM trajectory-action smoke.",
+      "organization": "Xiaomi Research",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/xiaomi-research/onevl"
+    },
+    {
+      "clone_path": "third_party/recogdrive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "Bench2Drive",
+        "DriveLM",
+        "DriveBench"
+      ],
+      "framework_name": "ReCogDriveCompat",
+      "full_head_revision": "8a200077601ef33414469cfbe9fd095e322cccb6",
+      "head_revision": "8a200077601e",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM PDMS",
+        "Bench2Drive closed-loop"
+      ],
+      "mirror_mode": "",
+      "name": "ReCogDrive",
+      "notes": "Cognitive VLA plus diffusion planner; faithful reproduction still needs released recipe conversion.",
+      "organization": "Xiaomi Research",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/xiaomi-research/recogdrive"
+    },
+    {
+      "clone_path": "third_party/minddrive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Bench2Drive",
+        "CARLA"
+      ],
+      "framework_name": "MindDriveCompat",
+      "full_head_revision": "207c167bf7cd4d8aacf1648b5e7a7e5a090d254e",
+      "head_revision": "207c167bf7cd",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "Bench2Drive driving score",
+        "CARLA closed-loop"
+      ],
+      "mirror_mode": "",
+      "name": "MindDrive",
+      "notes": "Online-RL VLA over linguistic decisions and trajectories.",
+      "organization": "Xiaomi MLab",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/xiaomi-mlab/MindDrive"
+    },
+    {
+      "clone_path": "third_party/orion",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Bench2Drive",
+        "CARLA"
+      ],
+      "framework_name": "OrionCompat",
+      "full_head_revision": "b08a9ec5398fe00a49cafb34724e1aacd94fb891",
+      "head_revision": "b08a9ec5398f",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "Bench2Drive driving score",
+        "Bench2Drive success rate"
+      ],
+      "mirror_mode": "",
+      "name": "ORION",
+      "notes": "ICCV 2025 vision-language instructed action generation framework with training and eval code.",
+      "organization": "Xiaomi MLab / HUST",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/xiaomi-mlab/Orion"
+    },
+    {
+      "clone_path": "third_party/xiaomi-drivelaw",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "latent driving world data"
+      ],
+      "framework_name": "DriveLaWCompat",
+      "full_head_revision": "90ee6aa13a967cf86447695857d31e33c90166ec",
+      "head_revision": "90ee6aa13a96",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM PDMS",
+        "future video prediction metrics"
+      ],
+      "mirror_mode": "",
+      "name": "DriveLaW",
+      "notes": "CVPR 2026 latent world model that unifies planning and video generation.",
+      "organization": "Xiaomi Research",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/xiaomi-research/drivelaw"
+    },
+    {
+      "clone_path": "third_party/xiaomi-drivemrp",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuPlan",
+        "DriveMRP-10K"
+      ],
+      "framework_name": "DriveMRPCompat",
+      "full_head_revision": "7eb1e0fe0c5b7e6f4e725ddfd46973eda8b526fc",
+      "head_revision": "7eb1e0fe0c5b",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "motion-risk prediction accuracy",
+        "nuPlan-derived risk smoke"
+      ],
+      "mirror_mode": "",
+      "name": "DriveMRP",
+      "notes": "Motion-risk prediction VLM data and training recipe; StarVLA maps it to reasoning metadata plus trajectory gates.",
+      "organization": "Xiaomi Research",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/xiaomi-research/drivemrp"
+    },
+    {
+      "clone_path": "third_party/xiaomi-worldsplat",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes"
+      ],
+      "framework_name": "WorldSplatCompat",
+      "full_head_revision": "023be9f449fe8abd00926a63c365420e03d53797",
+      "head_revision": "023be9f449fe",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "nuScenes world-generation metrics",
+        "future scene quality"
+      ],
+      "mirror_mode": "",
+      "name": "WorldSplat",
+      "notes": "ICLR 2026 Gaussian-centric 4D scene generation framework for autonomous driving.",
+      "organization": "Xiaomi Research",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/xiaomi-research/worldsplat"
+    },
+    {
+      "clone_path": "third_party/xiaomi-genesis",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "multimodal driving scene generation"
+      ],
+      "framework_name": "GenesisWorldModelCompat",
+      "full_head_revision": "5f8d769a59266b6094f61b1e18d5cb57fb8bd2ae",
+      "head_revision": "5f8d769a5926",
+      "implementation_status": "starvla_compat_framework_registered_from_project_contract",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "nuScenes video/LiDAR generation metrics",
+        "downstream perception utility"
+      ],
+      "mirror_mode": "archive",
+      "name": "Genesis",
+      "notes": "NeurIPS 2025 multimodal driving scene generation project; current upstream release is README/assets only and tracks model, inference, and training code as pending.",
+      "organization": "Xiaomi EV / HUST",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_stub_repo",
+      "upstream_revision": "a06789e6485465dfa6e29be5c2d746d86d23aaa4",
+      "upstream_url": "https://github.com/xiaomi-research/genesis"
+    },
+    {
+      "clone_path": "third_party/xiaomi-dggt",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Waymo",
+        "nuScenes",
+        "Argoverse2"
+      ],
+      "framework_name": "DGGTCompat",
+      "full_head_revision": "6d9b28ca145b8eb9948178edda3d5e8e9cc41e97",
+      "head_revision": "6d9b28ca145b",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "PSNR/SSIM/LPIPS reconstruction metrics",
+        "cross-dataset transfer metrics"
+      ],
+      "mirror_mode": "archive",
+      "name": "DGGT",
+      "notes": "Pose-free feedforward 4D dynamic driving reconstruction with released training and inference code; StarVLA maps it to optional world targets plus canonical trajectory smokes.",
+      "organization": "Xiaomi EV / AIR Tsinghua / HKU / BAAI",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_repo",
+      "upstream_revision": "a3276d2bbe4cbb03bcc117830b1836110a27adeb",
+      "upstream_url": "https://github.com/xiaomi-research/dggt"
+    },
+    {
+      "clone_path": "third_party/drivepi",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "OpenOcc"
+      ],
+      "framework_name": "DrivePICompat",
+      "full_head_revision": "8eb580803444a214af390c114a4dd9136bf3de48",
+      "head_revision": "8eb580803444",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "nuScenes planning L2/collision",
+        "OpenOcc occupancy and occupancy-flow metrics"
+      ],
+      "mirror_mode": "",
+      "name": "DrivePI",
+      "notes": "CVPR 2026 spatial-aware 4D MLLM with released training/eval code for occupancy, occupancy flow, QA, and planning; license file is not present in the current checkout.",
+      "organization": "The University of Hong Kong / Yinwang Intelligent Technology / Tianjin University / HUST",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/happinesslz/DrivePI"
+    },
+    {
+      "clone_path": "third_party/geniedrive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "Occ3D-nuScenes"
+      ],
+      "framework_name": "GenieDriveCompat",
+      "full_head_revision": "da48a529ffbe14136688e9b7a56f5d1061c366c5",
+      "head_revision": "da48a529ffbe",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "4D occupancy forecasting",
+        "occupancy-guided video generation"
+      ],
+      "mirror_mode": "",
+      "name": "GenieDrive",
+      "notes": "CVPR 2026 physics-aware driving world model with released 4D occupancy forecasting, occupancy rasterization, video generation code, weights, and MIT license.",
+      "organization": "The University of Hong Kong / Huawei Noah's Ark Lab / HUST",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/Huster-YZY/GenieDrive"
+    },
+    {
+      "clone_path": "third_party/deepsight",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Bench2Drive"
+      ],
+      "framework_name": "DeepSightCompat",
+      "full_head_revision": "8f95fbc6389230e1b432dea48e57fcde0b246c19",
+      "head_revision": "8f95fbc63892",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "Bench2Drive planning"
+      ],
+      "mirror_mode": "clone",
+      "name": "DeepSight",
+      "notes": "May 2026 VLA planning source tracked as a Bench2Drive-compatible StarVLA skeleton.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "8f95fbc6389230e1b432dea48e57fcde0b246c19",
+      "upstream_url": "https://github.com/hotdogcheesewhite/DeepSight"
+    },
+    {
+      "clone_path": "third_party/gsdrive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes"
+      ],
+      "framework_name": "GSDriveCompat",
+      "full_head_revision": "6ddd0b1e90b52625a1ff5add234ec7d12cbe8e94",
+      "head_revision": "6ddd0b1e90b5",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "nuScenes planning",
+        "3D Gaussian reward/probing metrics"
+      ],
+      "mirror_mode": "clone",
+      "name": "GSDrive",
+      "notes": "CVPR 2026 planning policy improvement with 3D Gaussian splatting reward/probing.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "6ddd0b1e90b52625a1ff5add234ec7d12cbe8e94",
+      "upstream_url": "https://github.com/ZionGo6/GSDrive"
+    },
+    {
+      "clone_path": "third_party/onedrive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "nuScenes"
+      ],
+      "framework_name": "OneDriveCompat",
+      "full_head_revision": "5f732fcf47a1e5b105213d6b60c38d928e6cd0d7",
+      "head_revision": "5f732fcf47a1",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "NAVSIM PDMS",
+        "nuScenes L2/collision"
+      ],
+      "mirror_mode": "clone",
+      "name": "OneDrive",
+      "notes": "April 2026 unified multi-paradigm driving VLA with public code.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "5f732fcf47a1e5b105213d6b60c38d928e6cd0d7",
+      "upstream_url": "https://github.com/Z1zyw/OneDrive"
+    },
+    {
+      "clone_path": "third_party/autodrive-p3",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "NAVSIM"
+      ],
+      "framework_name": "AutoDriveP3Compat",
+      "full_head_revision": "37ea7b87a68a21051b8469054db755be39381849",
+      "head_revision": "37ea7b87a68a",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "nuScenes planning",
+        "NAVSIM PDMS"
+      ],
+      "mirror_mode": "clone",
+      "name": "AutoDrive-P3",
+      "notes": "March 2026 perception, prediction, and planning framework with public code.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "37ea7b87a68a21051b8469054db755be39381849",
+      "upstream_url": "https://github.com/haha-yuki-haha/AutoDrive-P3"
+    },
+    {
+      "clone_path": "third_party/drive-my-way",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Bench2Drive"
+      ],
+      "framework_name": "DriveMyWayCompat",
+      "full_head_revision": "b22cf0302c583a241f1e086bcbc3cee867ca5c8a",
+      "head_revision": "b22cf0302c58",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "Bench2Drive planning"
+      ],
+      "mirror_mode": "clone",
+      "name": "Drive My Way",
+      "notes": "Bench2Drive planning source mapped through canonical route and language/action metadata.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "b22cf0302c583a241f1e086bcbc3cee867ca5c8a",
+      "upstream_url": "https://github.com/tasl-lab/DMW"
+    },
+    {
+      "clone_path": "third_party/dynflowdrive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "NAVSIM"
+      ],
+      "framework_name": "DynFlowDriveCompat",
+      "full_head_revision": "c665dc577a0939543fa7abe64d28eadaec28283c",
+      "head_revision": "c665dc577a09",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "nuScenes planning",
+        "NAVSIM PDMS"
+      ],
+      "mirror_mode": "clone",
+      "name": "DynFlowDrive",
+      "notes": "March 2026 dynamic flow driving planner with public training/eval code.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "c665dc577a0939543fa7abe64d28eadaec28283c",
+      "upstream_url": "https://github.com/xiaolul2/DynFlowDrive"
+    },
+    {
+      "clone_path": "third_party/minddriver",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes"
+      ],
+      "framework_name": "MindDriverCompat",
+      "full_head_revision": "4881b8d15af83b3ac45c44d5b8fbd02a68dca284",
+      "head_revision": "4881b8d15af8",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "nuScenes planning"
+      ],
+      "mirror_mode": "clone",
+      "name": "MindDriver",
+      "notes": "February 2026 nuScenes planning VLM/VLA source with public code.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "4881b8d15af83b3ac45c44d5b8fbd02a68dca284",
+      "upstream_url": "https://github.com/hotdogcheesewhite/MindDriver"
+    },
+    {
+      "clone_path": "third_party/meanfuser",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM"
+      ],
+      "framework_name": "MeanFuserCompat",
+      "full_head_revision": "8de8ba6244834645192e318dcc437d124cfd6872",
+      "head_revision": "8de8ba624483",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM PDMS/EPDMS"
+      ],
+      "mirror_mode": "clone",
+      "name": "MeanFuser",
+      "notes": "February 2026 NAVSIM fusion planner with public code.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "8de8ba6244834645192e318dcc437d124cfd6872",
+      "upstream_url": "https://github.com/wjl2244/MeanFuser"
+    },
+    {
+      "clone_path": "third_party/doscenes-vlm-planning",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "doScenes",
+        "nuScenes"
+      ],
+      "framework_name": "DoScenesVLMPlanningCompat",
+      "full_head_revision": "86c9a5216bcfda12430125f83b45aecd08051aee",
+      "head_revision": "86c9a5216bcf",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "instruction-conditioned planning",
+        "nuScenes open-loop"
+      ],
+      "mirror_mode": "clone",
+      "name": "doScenes-VLM-Planning",
+      "notes": "Instruction-conditioned planning dataset/code over nuScenes-derived scenes.",
+      "organization": "Mi3-Lab",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "86c9a5216bcfda12430125f83b45aecd08051aee",
+      "upstream_url": "https://github.com/Mi3-Lab/doScenes-VLM-Planning"
+    },
+    {
+      "clone_path": "third_party/hermesv2",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "driving world model benchmarks"
+      ],
+      "framework_name": "HermesV2Compat",
+      "full_head_revision": "d339750bcbfed30c63e61b44890167fe2f7e21d3",
+      "head_revision": "d339750bcbfe",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "3D scene understanding",
+        "future geometry prediction"
+      ],
+      "mirror_mode": "archive",
+      "name": "HERMES++",
+      "notes": "Unified driving world model with public code and weights; cloned via archive mirror after git timeout.",
+      "organization": "HUST / Mach Drive / The University of Hong Kong",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_repo",
+      "upstream_revision": "4daf23025f63b30892a4a600a057e183eb0d8bc1",
+      "upstream_url": "https://github.com/H-EmbodVis/HERMESV2"
+    },
+    {
+      "clone_path": "third_party/r3dpa",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "KITTI-360"
+      ],
+      "framework_name": "R3DPACompat",
+      "full_head_revision": "aa08e6df026cd7143bd5c1ad43d32dc858cf53db",
+      "head_revision": "aa08e6df026c",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "KITTI-360 LiDAR scene generation"
+      ],
+      "mirror_mode": "clone",
+      "name": "R3DPA",
+      "notes": "ICRA 2026 LiDAR scene generation source tracked as a P2 WMA/pretraining row.",
+      "organization": "Valeo.ai",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "aa08e6df026cd7143bd5c1ad43d32dc858cf53db",
+      "upstream_url": "https://github.com/valeoai/R3DPA"
+    },
+    {
+      "clone_path": "third_party/simscale",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "nuPlan",
+        "OpenScene"
+      ],
+      "framework_name": "SimScalePlanner",
+      "full_head_revision": "95ffa577740b7a5e3ba91bacec56ab1d7f380697",
+      "head_revision": "95ffa577740b",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM v2 EPDMS",
+        "sim-real co-training ablation"
+      ],
+      "mirror_mode": "",
+      "name": "SimScale",
+      "notes": "CVPR 2026 sim-real co-training framework with released NAVSIM code, data, models, and Apache-2.0 license; StarVLA maps it through the NAVSIM canonical trajectory contract.",
+      "organization": "OpenDriveLab / CASIA / HKU / Xiaomi EV",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/OpenDriveLab/SimScale"
+    },
+    {
+      "clone_path": "third_party/rad",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "3DGS RL environments",
+        "ReconDreamer-RL"
+      ],
+      "framework_name": "RAD2Compat",
+      "full_head_revision": "fa2b52fe3b405c53cc6747120e3e38ebcd15ceac",
+      "head_revision": "fa2b52fe3b40",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "closed-loop reward",
+        "advantage/planning metrics"
+      ],
+      "mirror_mode": "",
+      "name": "RAD-2",
+      "notes": "RAD/RAD-2 reinforcement-learning source with public planning head, action-anchor, and advantage scripts; StarVLA keeps RL metrics separate from supervised trajectory smoke.",
+      "organization": "HUST / Horizon Robotics",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/hustvl/RAD"
+    },
+    {
+      "clone_path": "third_party/dvgt",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "nuScenes",
+        "Waymo",
+        "Argoverse 2",
+        "KITTI"
+      ],
+      "framework_name": "DVGT2Compat",
+      "full_head_revision": "a75fb3cdc727b9f2b5162eb920ed23fabd892a7a",
+      "head_revision": "a75fb3cdc727",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM closed-loop",
+        "nuScenes open-loop",
+        "dense geometry metrics"
+      ],
+      "mirror_mode": "",
+      "name": "DVGT-2",
+      "notes": "DVGT-2 Vision-Geometry-Action code released in 2026 with training/eval surfaces; StarVLA maps its dense geometry context into optional world tokens plus trajectory actions.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/wzzheng/DVGT"
+    },
+    {
+      "clone_path": "third_party/alpamayo",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "PhysicalAI-Autonomous-Vehicles",
+        "Alpamayo release samples"
+      ],
+      "framework_name": "AlpamayoReasoningCompat",
+      "full_head_revision": "1cba38cabffb4b4416dbdd312c868e21ccd57394",
+      "head_revision": "1cba38cabffb",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "trajectory L2/ADE",
+        "reasoning trace audit"
+      ],
+      "mirror_mode": "",
+      "name": "Alpamayo 1",
+      "notes": "Official reasoning-and-action AV VLA release with SFT/RL scripts; gated model/data access and non-commercial weights must stay outside public defaults.",
+      "organization": "NVIDIA",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/NVlabs/alpamayo"
+    },
+    {
+      "clone_path": "third_party/lightvla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "nuScenes",
+        "LIBERO upstream reference"
+      ],
+      "framework_name": "LightVLACompat",
+      "full_head_revision": "a4680fda5ffe73029190ac97328aa34b0e87a45a",
+      "head_revision": "a4680fda5ffe",
+      "implementation_status": "starvla_method_transfer_framework_registered",
+      "license_files": [
+        "LICENSE",
+        "LICENSE_OpenVLA-OFT"
+      ],
+      "metric_gates": [
+        "StarVLA trajectory smoke",
+        "robot VLA success rate upstream"
+      ],
+      "mirror_mode": "",
+      "name": "LightVLA",
+      "notes": "Li Auto ICRA 2026 differentiable visual-token pruning VLA. Upstream is robot/LIBERO; StarVLA maps the pruning mechanism into driving camera-token reduction without claiming driving SOTA.",
+      "organization": "Li Auto AD",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/LiAutoAD/LightVLA"
+    },
+    {
+      "clone_path": "third_party/li-dive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "CODA corner-case scene generation"
+      ],
+      "framework_name": null,
+      "full_head_revision": "a904d38d2331eb87eada81ed734aa21ab1134caf",
+      "head_revision": "a904d38d2331",
+      "implementation_status": "project_page_pending_train_code",
+      "license_files": [],
+      "metric_gates": [
+        "video generation quality",
+        "corner-case scene generation challenge"
+      ],
+      "mirror_mode": "codeload-snapshot-git-transport-timeout",
+      "name": "DIVE",
+      "notes": "DiT-based multiview autonomous-driving video generation project page. The public checkout is website/source evidence only, so it is tracked without a trainable StarVLA framework row.",
+      "organization": "Li Auto AD / HIT Shenzhen / Tsinghua / Westlake / NUS",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_project_page",
+      "upstream_revision": "7327c5404965f3035303c3bcc459753bc9bd7b4d",
+      "upstream_url": "https://github.com/LiAutoAD/DIVE"
+    },
+    {
+      "clone_path": "third_party/statetransformer",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuPlan",
+        "Waymo",
+        "Li Auto private upstream reference"
+      ],
+      "framework_name": "StateTransformerPlanner",
+      "full_head_revision": "51e068b41626e06a010eced715d4399538fb9541",
+      "head_revision": "51e068b41626",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "nuPlan open-loop",
+        "nuPlan closed-loop simulation",
+        "InterPlan score"
+      ],
+      "mirror_mode": "codeload-snapshot-git-transport-timeout",
+      "name": "StateTransformer-2",
+      "notes": "MoE autoregressive motion planner with NuPlan/Waymo preprocessing and simulation code. StarVLA maps it as a non-VLA but important SOTA planning baseline over canonical trajectories.",
+      "organization": "Tsinghua MARS Lab / Li Auto AD",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_repo",
+      "upstream_revision": "b82f9bcf5c9056d0fc5afe9da3350d9bd1c5a9c5",
+      "upstream_url": "https://github.com/Tsinghua-MARS-Lab/StateTransformer"
+    },
+    {
+      "clone_path": "third_party/cowvla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "robot latent-motion reference"
+      ],
+      "framework_name": "CoWVLACompat",
+      "full_head_revision": "3c7e07f883b7fb3a9a45049e8a01118c2e2c7192",
+      "head_revision": "3c7e07f883b7",
+      "implementation_status": "starvla_compat_framework_registered_source_boundary",
+      "license_files": [],
+      "metric_gates": [
+        "StarVLA trajectory smoke",
+        "no driving SOTA metric until a driving recipe exists"
+      ],
+      "mirror_mode": "codeload_archive_after_git_transport_timeout",
+      "name": "CoWVLA",
+      "notes": "Chain-of-World latent-motion VLA with public code and weights. Upstream benchmarks are LIBERO and SimplerEnv rather than autonomous driving, so StarVLA maps only the latent world-motion idea into optional world tokens and keeps driving claims metric-blocked.",
+      "organization": "CVPR 2026 open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_repo",
+      "upstream_revision": "fd3b514a3f56eded14228b700f656892ff00c3e3",
+      "upstream_url": "https://github.com/fx-hit/CoWVLA"
+    },
+    {
+      "clone_path": "third_party/li-drivevlm",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "SUP-AD",
+        "Waymo"
+      ],
+      "framework_name": "LiDriveVLMCompat",
+      "full_head_revision": "f5dcc1891b8420f2abe1dbaa719ed70425ee6793",
+      "head_revision": "f5dcc1891b84",
+      "implementation_status": "starvla_compat_framework_registered_from_project_contract",
+      "license_files": [],
+      "metric_gates": [
+        "nuScenes open-loop",
+        "DriveVLM task metrics"
+      ],
+      "mirror_mode": "",
+      "name": "DriveVLM",
+      "notes": "Project-page/PDF repository for Li Auto DriveVLM; no faithful train script is present in the checkout.",
+      "organization": "Li Auto AD",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_project_page_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/LiAutoAD/DriveVLM"
+    },
+    {
+      "clone_path": "third_party/li-recondreamer",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Waymo"
+      ],
+      "framework_name": "LiReconDreamerCompat",
+      "full_head_revision": "022ef18f242b8418a2f22799105830d6783dc9f9",
+      "head_revision": "022ef18f242b",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "Waymo novel-trajectory rendering metrics"
+      ],
+      "mirror_mode": "",
+      "name": "ReconDreamer",
+      "notes": "Driving reconstruction/world-model reference for closed-loop simulation and novel maneuvers.",
+      "organization": "Li Auto AD",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/LiAutoAD/ReconDreamer"
+    },
+    {
+      "clone_path": "third_party/li-drivedreamer4d",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Waymo"
+      ],
+      "framework_name": "LiDriveDreamer4DCompat",
+      "full_head_revision": "81c37ca31274208bff881f291008ae046216a676",
+      "head_revision": "81c37ca31274",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "Waymo 4D reconstruction/rendering metrics"
+      ],
+      "mirror_mode": "",
+      "name": "DriveDreamer4D",
+      "notes": "4D driving world model and synthetic-data reference for closed-loop simulation.",
+      "organization": "Li Auto AD",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/LiAutoAD/DriveDreamer4D"
+    },
+    {
+      "clone_path": "third_party/drivedreamer-policy",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "world-model policy generation"
+      ],
+      "framework_name": null,
+      "full_head_revision": "6c1609bc6b173ce8b7de1e8129d32d816c558830",
+      "head_revision": "6c1609bc6b17",
+      "implementation_status": "paper_stub_pending_code",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM PDMS/EPDMS"
+      ],
+      "mirror_mode": "",
+      "name": "DriveDreamer-Policy",
+      "notes": "Public repo currently contains README/assets only; keep it cloned as source evidence and do not add trainability claims until executable code is released.",
+      "organization": "Li Auto / academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_stub_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/youngzhou1999/DriveDreamer-Policy"
+    },
+    {
+      "clone_path": "third_party/li-gaussianad",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "3D Gaussian driving features"
+      ],
+      "framework_name": "LiGaussianADCompat",
+      "full_head_revision": "2ae318cbe1cd0ab349d32d3a17b6b3921e0ee2f1",
+      "head_revision": "2ae318cbe1cd",
+      "implementation_status": "starvla_compat_framework_registered_from_paper_contract",
+      "license_files": [],
+      "metric_gates": [
+        "open-loop planning",
+        "Gaussian scene representation quality"
+      ],
+      "mirror_mode": "",
+      "name": "GaussianAD",
+      "notes": "Current checkout is a public stub that says code will be released after company verification.",
+      "organization": "Li Auto AD",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_stub_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/LiAutoAD/GaussianAD"
+    },
+    {
+      "clone_path": "third_party/li-geodrive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Waymo",
+        "trajectory-conditioned world-model data"
+      ],
+      "framework_name": "LiGeoDriveCompat",
+      "full_head_revision": "9254cbac7c45e66a629e5891b92dca599325cfb3",
+      "head_revision": "9254cbac7c45",
+      "implementation_status": "starvla_compat_framework_registered_from_paper_contract",
+      "license_files": [],
+      "metric_gates": [
+        "3D spatial-awareness metrics",
+        "action controllability"
+      ],
+      "mirror_mode": "",
+      "name": "GeoDrive",
+      "notes": "Project repo currently exposes paper/README and tracks inference/checkpoint release as pending.",
+      "organization": "Li Auto AD / Peking University / UC Berkeley",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_stub_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/LiAutoAD/GeoDrive"
+    },
+    {
+      "clone_path": "third_party/evolvedrivevla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes"
+      ],
+      "framework_name": "EvoDriveVLACompat",
+      "full_head_revision": "23d3018f42f424302f4726b53e985757750b4b2a",
+      "head_revision": "23d3018f42f4",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "nuScenes open-loop trajectory evaluation"
+      ],
+      "mirror_mode": "",
+      "name": "EvoDriveVLA",
+      "notes": "XPENG-affiliated collaborative perception-planning distillation VLA.",
+      "organization": "Peking University / XPENG",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/hey-cjj/EvoDriveVLA"
+    },
+    {
+      "clone_path": "third_party/autodrive-r2",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "Waymo"
+      ],
+      "framework_name": "AutoDriveR2Compat",
+      "full_head_revision": "928d951abd317a84c5979f4abd4074205dd10bb1",
+      "head_revision": "928d951abd31",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "nuScenes open-loop",
+        "Waymo waypoint evaluation",
+        "reasoning/self-reflection audit"
+      ],
+      "mirror_mode": "",
+      "name": "AutoDrive-R2",
+      "notes": "ICLR 2026 reasoning and self-reflection VLA for trajectory prediction with SFT and GRPO scripts.",
+      "organization": "AMAP-ML / Alibaba / XJTU",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/AMAP-ML/AutoDrive-R2"
+    },
+    {
+      "clone_path": "third_party/fsdrive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes"
+      ],
+      "framework_name": "FSDriveCompat",
+      "full_head_revision": "7e95702d0bc8a8a6e87a9cad8595d8423a61f1ee",
+      "head_revision": "7e95702d0bc8",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "nuScenes L2",
+        "collision rate",
+        "spatio-temporal CoT visualization"
+      ],
+      "mirror_mode": "",
+      "name": "FSDrive",
+      "notes": "FutureSightDrive spatio-temporal CoT VLA with released nuScenes training/evaluation scripts.",
+      "organization": "XJTU / AMAP / Alibaba DAMO",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/MIV-XJTU/FSDrive"
+    },
+    {
+      "clone_path": "third_party/knowval",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "traffic-law knowledge graph",
+        "candidate driving trajectories"
+      ],
+      "framework_name": "KnowValCompat",
+      "full_head_revision": "c78c1003967fbbf34fb9ab4b252ea5bb9d3d0170",
+      "head_revision": "c78c1003967f",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "knowledge retrieval",
+        "value-model trajectory scoring"
+      ],
+      "mirror_mode": "",
+      "name": "KnowVal",
+      "notes": "Knowledge-augmented value-guided driving system; StarVLA maps it as a value/retrieval planner component rather than a direct trajectory SOTA claim.",
+      "organization": "Peking University VDIG",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/VDIGPKU/KnowVal"
+    },
+    {
+      "clone_path": "third_party/senna",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "Senna-VLM driving QA"
+      ],
+      "framework_name": "SennaCompat",
+      "full_head_revision": "cddce26164ca22a7e745b17f35ec57985108a4ec",
+      "head_revision": "cddce26164ca",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "nuScenes planning",
+        "meta-action planning accuracy"
+      ],
+      "mirror_mode": "",
+      "name": "Senna",
+      "notes": "Large VLM plus end-to-end planning reference with released training/evaluation scripts.",
+      "organization": "HUST / Horizon Robotics",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/hustvl/Senna"
+    },
+    {
+      "clone_path": "third_party/wisead",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Carla",
+        "LingoQA",
+        "DRAMA"
+      ],
+      "framework_name": "WiseADCompat",
+      "full_head_revision": "4e4a8560057ca1105f54b905999986f440453e5a",
+      "head_revision": "4e4a8560057c",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "LingoQA Lingo-Judge",
+        "Carla closed-loop pending"
+      ],
+      "mirror_mode": "",
+      "name": "WiseAD",
+      "notes": "Knowledge-augmented VLM for driving QA and target-waypoint trajectory planning.",
+      "organization": "Nanyang Technological University / Zhejiang University",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/wyddmw/WiseAD"
+    },
+    {
+      "clone_path": "third_party/drive-jepa",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM/OpenScene",
+        "Bench2Drive planned"
+      ],
+      "framework_name": "DriveJEPAPlanner",
+      "full_head_revision": "e21f47410b4d26b61f05f9bd23e169c0390cae2a",
+      "head_revision": "e21f47410b4d",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM PDMS/EPDMS",
+        "Bench2Drive pending"
+      ],
+      "mirror_mode": "",
+      "name": "Drive-JEPA",
+      "notes": "Video JEPA plus multimodal trajectory distillation planner with released NAVSIM code/checkpoints.",
+      "organization": "academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/linhanwang/Drive-JEPA"
+    },
+    {
+      "clone_path": "third_party/opendrivevla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes"
+      ],
+      "framework_name": "OpenDriveVLACompat",
+      "full_head_revision": "10e8095bc618d508cb70cca37b6956ac4db6e9f3",
+      "head_revision": "10e8095bc618",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "nuScenes open-loop"
+      ],
+      "mirror_mode": "",
+      "name": "OpenDriveVLA",
+      "notes": "Inference/checkpoint code is public; training script release remains upstream pending.",
+      "organization": "DriveVLA",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/DriveVLA/OpenDriveVLA"
+    },
+    {
+      "clone_path": "third_party/autovla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuPlan/NAVSIM",
+        "Waymo E2E",
+        "nuScenes",
+        "CARLA"
+      ],
+      "framework_name": "AutoVLACompat",
+      "full_head_revision": "c9c66f330c60bd8524ee1c07c0f2004b7ed0f69b",
+      "head_revision": "c9c66f330c60",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM PDMS",
+        "Waymo RFS",
+        "nuScenes open-loop",
+        "CARLA closed-loop"
+      ],
+      "mirror_mode": "",
+      "name": "AutoVLA",
+      "notes": "Adaptive reasoning and GRPO fine-tuning must stay behind supervised smoke gates.",
+      "organization": "UCLA Mobility Lab",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/ucla-mobility/AutoVLA"
+    },
+    {
+      "clone_path": "third_party/last-vla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM"
+      ],
+      "framework_name": "LaSTVLACompat",
+      "full_head_revision": "20e749bf0988fc106b4b602aa8b7191dd4f1734e",
+      "head_revision": "20e749bf0988",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM PDMS/EPDMS"
+      ],
+      "mirror_mode": "",
+      "name": "LaST-VLA",
+      "notes": "Current upstream README says training/inference/checkpoint release remains pending.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/luo-yc17/LaST-VLA"
+    },
+    {
+      "clone_path": "third_party/uniworldvla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "framework_name": "UniWorldVLACompat",
+      "full_head_revision": "5963229636a1548a04df5862e36c2f074b20b1d7",
+      "head_revision": "5963229636a1",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "NAVSIM PDMS/EPDMS",
+        "world-model generation metrics"
+      ],
+      "mirror_mode": "",
+      "name": "UniWorldVLA",
+      "notes": "Interleaved world modeling VLA with public NAVSIM training/eval surfaces; StarVLA maps its world/action tokens into optional canonical world labels plus trajectory actions.",
+      "organization": "Logos Robotics Group / Li Auto-associated",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/LogosRoboticsGroup/UniWorldVLA"
+    },
+    {
+      "clone_path": "third_party/driveworld-vla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "nuScenes"
+      ],
+      "framework_name": "DriveWorldVLACompat",
+      "full_head_revision": "95c387b50dd636601253b9a65a8fff0062a465b7",
+      "head_revision": "95c387b50dd6",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "NAVSIM PDMS"
+      ],
+      "mirror_mode": "",
+      "name": "DriveWorld-VLA",
+      "notes": "World-token planner with NAVSIM training/evaluation scripts.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/liulin815/DriveWorld-VLA"
+    },
+    {
+      "clone_path": "third_party/coworld-vla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM"
+      ],
+      "framework_name": "CoWorldVLACompat",
+      "full_head_revision": "9405bee4596afba394ea376309d58309daba87b6",
+      "head_revision": "9405bee4596a",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM PDM score"
+      ],
+      "mirror_mode": "",
+      "name": "CoWorld-VLA",
+      "notes": "Inference and NAVSIM PDM evaluation are public; training code remains upstream pending.",
+      "organization": "AFARI Research / UESTC",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/AFARI-Research/CoWorld-VLA"
+    },
+    {
+      "clone_path": "third_party/impromptu-vla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "NAVSIM",
+        "Waymo",
+        "Mapillary SLS"
+      ],
+      "framework_name": "ImpromptuVLACompat",
+      "full_head_revision": "84f0f8516ea78f6dc0325c373fd90b7fdb07d029",
+      "head_revision": "84f0f8516ea7",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "nuScenes open-loop"
+      ],
+      "mirror_mode": "",
+      "name": "Impromptu-VLA",
+      "notes": "Open weights and open data for driving VLA; StarVLA starts from nuScenes canonical smoke.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/ahydchh/Impromptu-VLA"
+    },
+    {
+      "clone_path": "third_party/chainflow-vla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "DriveLM-nuScenes",
+        "DriveCoT"
+      ],
+      "framework_name": "ChainFlowVLACompat",
+      "full_head_revision": "bb6159a35891330b038da7b78574f95970a66a7f",
+      "head_revision": "bb6159a35891",
+      "implementation_status": "starvla_compat_framework_registered_from_paper_contract",
+      "license_files": [],
+      "metric_gates": [
+        "nuScenes open-loop",
+        "DriveLM-nuScenes reasoning/VQA"
+      ],
+      "mirror_mode": "",
+      "name": "ChainFlow-VLA",
+      "notes": "Latest world-grounded CoT driving VLA source; current upstream checkout is a public release stub.",
+      "organization": "AFARI Research",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_stub_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/AFARI-Research/ChainFlow-VLA"
+    },
+    {
+      "clone_path": "third_party/drivemoe",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Bench2Drive"
+      ],
+      "framework_name": "DriveMoECompat",
+      "full_head_revision": "617f70eaf1ed67e8d918a964eda79c5883e98f50",
+      "head_revision": "617f70eaf1ed",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "Bench2Drive open-loop",
+        "Bench2Drive closed-loop"
+      ],
+      "mirror_mode": "",
+      "name": "DriveMoE",
+      "notes": "CVPR 2026 Drive-pi0 and mixture-of-experts VLA with Bench2Drive training/eval scripts.",
+      "organization": "Shanghai Jiao Tong University Thinklab",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/Thinklab-SJTU/DriveMoE"
+    },
+    {
+      "clone_path": "third_party/wam-flow",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM"
+      ],
+      "framework_name": "WAMFlowPlanner",
+      "full_head_revision": "2ed9f4dede0d65194fc43264b00b03fe37859cd0",
+      "head_revision": "2ed9f4dede0d",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM PDMS/EPDMS"
+      ],
+      "mirror_mode": "",
+      "name": "WAM-Flow",
+      "notes": "CVPR 2026 world-awareness action model using discrete flow matching for NAVSIM planning.",
+      "organization": "Fudan University Generative Vision",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/fudan-generative-vision/WAM-Flow"
+    },
+    {
+      "clone_path": "third_party/wam-diff",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM"
+      ],
+      "framework_name": "WAMDiffPlanner",
+      "full_head_revision": "e585afe29811de8a0b166273a5840431fea82f95",
+      "head_revision": "e585afe29811",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "NAVSIM PDMS/EPDMS"
+      ],
+      "mirror_mode": "",
+      "name": "WAM-Diff",
+      "notes": "Masked diffusion VLA framework with MoE and online RL; NAVSIM eval code is still partially pending upstream.",
+      "organization": "Fudan University Generative Vision",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/fudan-generative-vision/WAM-Diff"
+    },
+    {
+      "clone_path": "third_party/corevla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Bench2Drive",
+        "CAVE takeover data",
+        "LingoQA"
+      ],
+      "framework_name": "CoReVLACompat",
+      "full_head_revision": "155f493991509ec421caee5b2afe9b40e3851865",
+      "head_revision": "155f49399150",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "Bench2Drive closed-loop",
+        "DPO preference/refinement metrics"
+      ],
+      "mirror_mode": "",
+      "name": "CoReVLA",
+      "notes": "Collect-and-refine long-tail driving VLA with Bench2Drive/CARLA closed-loop evaluation instructions.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/FanGShiYuu/CoReVLA"
+    },
+    {
+      "clone_path": "third_party/simlingo",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Bench2Drive",
+        "CARLA"
+      ],
+      "framework_name": "SimLingoCompat",
+      "full_head_revision": "743b243afd6cf5ff51b9fa1f8cac86f22d569684",
+      "head_revision": "743b243afd6c",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "Bench2Drive closed-loop",
+        "CARLA leaderboard"
+      ],
+      "mirror_mode": "",
+      "name": "SimLingo",
+      "notes": "Language-action alignment driving agent with public training/eval code; StarVLA maps route, language, and action outputs onto the canonical Bench2Drive trajectory contract.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/RenzKa/simlingo"
+    },
+    {
+      "clone_path": "third_party/colavla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes"
+      ],
+      "framework_name": "ColaVLACompat",
+      "full_head_revision": "22be1aec0875b5d2de59c452a107aba0fe9a3759",
+      "head_revision": "22be1aec0875",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "nuScenes open-loop",
+        "nuScenes closed-loop"
+      ],
+      "mirror_mode": "",
+      "name": "ColaVLA",
+      "notes": "CVPR 2026 cognitive latent reasoning VLA with released training/evaluation scripts.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/pqh22/ColaVLA"
+    },
+    {
+      "clone_path": "third_party/openread",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "LingoQA",
+        "OpenREAD"
+      ],
+      "framework_name": "OpenREADCompat",
+      "full_head_revision": "637e91c0b5ab36e680e455c4ab0ea654b89b5f59",
+      "head_revision": "637e91c0b5ab",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "nuScenes STP-3/UniAD trajectory metrics",
+        "Lingo-Judge reasoning metrics"
+      ],
+      "mirror_mode": "",
+      "name": "OpenREAD",
+      "notes": "Open-ended reasoning for E2E driving with public inference/eval assets; training code remains upstream pending.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/wyddmw/OpenREAD"
+    },
+    {
+      "clone_path": "third_party/alphadrive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "DriveBench",
+        "planning reasoning data"
+      ],
+      "framework_name": "AlphaDriveCompat",
+      "full_head_revision": "bb4104c680a3e4d70e7e998e08de90f6e0acf8c5",
+      "head_revision": "bb4104c680a3",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "meta-action planning accuracy",
+        "reasoning evaluation"
+      ],
+      "mirror_mode": "",
+      "name": "AlphaDrive",
+      "notes": "GRPO planning-reasoning VLM/VLA reference with public training and evaluation scripts.",
+      "organization": "HUST-VL",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/hustvl/AlphaDrive"
+    },
+    {
+      "clone_path": "third_party/reflectdrive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM"
+      ],
+      "framework_name": "ReflectDriveCompat",
+      "full_head_revision": "dc49ed8fe0ee7e5d5bde402d15e00ed97694fc16",
+      "head_revision": "dc49ed8fe0ee",
+      "implementation_status": "starvla_compat_framework_registered_from_paper_contract",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM PDMS/EPDMS"
+      ],
+      "mirror_mode": "",
+      "name": "ReflectDrive",
+      "notes": "Reflective discrete diffusion VLA repo currently tracks code/training release as pending.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_stub_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/pixeli99/ReflectDrive"
+    },
+    {
+      "clone_path": "third_party/drivevla-w0",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "nuPlan"
+      ],
+      "framework_name": "DriveVLAW0Compat",
+      "full_head_revision": "a55766ce46ee55d9035b93816e57b8d933166482",
+      "head_revision": "a55766ce46ee",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "NAVSIM PDMS"
+      ],
+      "mirror_mode": "",
+      "name": "DriveVLA-W0",
+      "notes": "World-model pretraining plus flow-matching action expert.",
+      "organization": "BAAI/BraveGroup ecosystem",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/BraveGroup/DriveVLA-W0"
+    },
+    {
+      "clone_path": "third_party/vggdrive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "nuScenes",
+        "DriveLM",
+        "OmniDrive"
+      ],
+      "framework_name": "VGGDriveCompat",
+      "full_head_revision": "e9c45788ae68c9deec75c05b13162b81805c9d5e",
+      "head_revision": "e9c45788ae68",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "NAVSIM PDMS",
+        "nuScenes open-loop"
+      ],
+      "mirror_mode": "",
+      "name": "VGGDrive",
+      "notes": "Cross-view geometric grounding for driving VLA.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/WJ-CV/VGGDrive"
+    },
+    {
+      "clone_path": "third_party/explorevla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM"
+      ],
+      "framework_name": "ExploreVLACompat",
+      "full_head_revision": "f197f80d3c49078823c29549b0e9977d63100bdb",
+      "head_revision": "f197f80d3c49",
+      "implementation_status": "starvla_compat_framework_registered_from_paper_contract",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM PDMS",
+        "exploration reward/uncertainty audit"
+      ],
+      "mirror_mode": "",
+      "name": "ExploreVLA",
+      "notes": "NAVSIM world-model exploration project; current checkout says full code release is coming soon.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_stub_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/zihaosheng/ExploreVLA"
+    },
+    {
+      "clone_path": "third_party/world4drive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes"
+      ],
+      "framework_name": "World4DriveCompat",
+      "full_head_revision": "cffb51adeb1f7d02b49c4b74d7262ded62a33ac8",
+      "head_revision": "cffb51adeb1f",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "nuScenes planning",
+        "latent world-model ablation"
+      ],
+      "mirror_mode": "",
+      "name": "World4Drive",
+      "notes": "Intention-aware physical latent world-model E2E driving stack with nuScenes training/eval scripts.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/ucaszyp/World4Drive"
+    },
+    {
+      "clone_path": "third_party/univla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "robotics",
+        "autonomous driving via DriveVLA-W0"
+      ],
+      "framework_name": null,
+      "full_head_revision": "a91ee5f269d7ad46d46635ee6481d2eb655b4af9",
+      "head_revision": "a91ee5f269d7",
+      "implementation_status": "foundation_reference_only",
+      "license_files": [],
+      "metric_gates": [
+        "DriveVLA-W0 NAVSIM PDMS"
+      ],
+      "mirror_mode": "",
+      "name": "UniVLA",
+      "notes": "General VLA foundation repo; autonomous-driving path is tracked through DriveVLA-W0.",
+      "organization": "BAAI/Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/baaivision/UniVLA"
+    },
+    {
+      "clone_path": "third_party/opentau",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "autonomous driving",
+        "robotics",
+        "LeRobot-compatible datasets"
+      ],
+      "framework_name": null,
+      "full_head_revision": "d2ec901d369a393554e450cb6a77a4431d86cd89",
+      "head_revision": "d2ec901d369a",
+      "implementation_status": "foundation_toolchain_reference_only",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "training reproducibility",
+        "OpenTau diagnostics"
+      ],
+      "mirror_mode": "",
+      "name": "OpenTau",
+      "notes": "Open-source VLA training toolchain that explicitly targets physical AI including autonomous driving; it is tracked as infrastructure reference, not a driving algorithm SOTA candidate.",
+      "organization": "TensorAuto",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/TensorAuto/OpenTau"
+    },
+    {
+      "clone_path": "third_party/drivefine",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "NavHard"
+      ],
+      "framework_name": null,
+      "full_head_revision": "f44f86e5e9e48645acbffef340d9b3df90e60654",
+      "head_revision": "f44f86e5e9e4",
+      "implementation_status": "paper_stub_pending_code",
+      "license_files": [],
+      "metric_gates": [
+        "NAVSIM PDMS/EPDMS",
+        "NavHard robustness"
+      ],
+      "mirror_mode": "",
+      "name": "DriveFine",
+      "notes": "Refining-augmented masked diffusion VLA project repo is public but currently contains only README/images; keep it cloned and pending until training/eval code is released.",
+      "organization": "HUST / Xiaomi EV / AIR Tsinghua",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "cloned_public_stub_repo",
+      "upstream_revision": "",
+      "upstream_url": "https://github.com/MSunDYY/DriveFine"
+    },
+    {
+      "clone_path": "third_party/samoe-vla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "LangAuto"
+      ],
+      "framework_name": "SAMoEVLACompat",
+      "full_head_revision": "1e704fa7f0f672773b825b6354c7e29a26717a89",
+      "head_revision": "1e704fa7f0f6",
+      "implementation_status": "starvla_compat_framework_registered_from_project_contract",
+      "license_files": [],
+      "metric_gates": [
+        "nuScenes open-loop",
+        "LangAuto planning/reasoning"
+      ],
+      "mirror_mode": "archive",
+      "name": "SAMoE-VLA",
+      "notes": "Scene-adaptive MoE driving VLA project repo currently exposes README/assets only; StarVLA tracks the router/action contract without faithful trainability claims.",
+      "organization": "University open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_stub_repo",
+      "upstream_revision": "5436dda80dbeaba691117ded4627edcf082dc33c",
+      "upstream_url": "https://github.com/ZihanYou/SAMoE-VLA"
+    },
+    {
+      "clone_path": "third_party/stylevla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Bench2Drive",
+        "CommonRoad-style driving style demos"
+      ],
+      "framework_name": "StyleVLACompat",
+      "full_head_revision": "1eaa93843c7de84b269fc7fdc5ad1f0f6ad8930b",
+      "head_revision": "1eaa93843c7d",
+      "implementation_status": "starvla_compat_framework_registered_from_project_contract",
+      "license_files": [],
+      "metric_gates": [
+        "Bench2Drive closed-loop",
+        "kinematic/style feasibility"
+      ],
+      "mirror_mode": "filtered-archive",
+      "name": "StyleVLA",
+      "notes": "Project-page repository is dominated by large demo media and exposes no training code; local mirror keeps README/page sources and records upstream revision.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "filtered_public_project_page_mirror",
+      "upstream_revision": "df00b0a90a7ddb2aa383f3ec10eff7630ea5d304",
+      "upstream_url": "https://github.com/anonymous-paper-2026/StyleVLA"
+    },
+    {
+      "clone_path": "third_party/sparseoccvla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "4D occupancy planning"
+      ],
+      "framework_name": "SparseOccVLACompat",
+      "full_head_revision": "66bc52d4280609304eaa09f277bf48bfb519ea72",
+      "head_revision": "66bc52d42806",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "nuScenes planning",
+        "occupancy/world-model metrics"
+      ],
+      "mirror_mode": "archive",
+      "name": "SparseOccVLA",
+      "notes": "Sparse-query occupancy VLA for unified 4D scene understanding and planning.",
+      "organization": "HUST / academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_repo",
+      "upstream_revision": "e41b48ebe35b78635d533500d1f433e8143d9754",
+      "upstream_url": "https://github.com/MSunDYY/SparseOccVLA"
+    },
+    {
+      "clone_path": "third_party/resworld",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "NAVSIM"
+      ],
+      "framework_name": "ResWorldCompat",
+      "full_head_revision": "1c0e8773dca1447fc94097213d8a1f4d8f168747",
+      "head_revision": "1c0e8773dca1",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "nuScenes planning",
+        "NAVSIM PDMS/EPDMS"
+      ],
+      "mirror_mode": "archive",
+      "name": "ResWorld",
+      "notes": "Temporal residual world-model planner; mapped to optional canonical world tokens plus trajectory actions.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_repo",
+      "upstream_revision": "a5ae973001dd6001d95b3389020a9e263d73a56e",
+      "upstream_url": "https://github.com/mengtan00/ResWorld"
+    },
+    {
+      "clone_path": "third_party/vectorworld",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "vector-graph driving world data",
+        "NAVSIM transfer"
+      ],
+      "framework_name": "VectorWorldCompat",
+      "full_head_revision": "6c6b9b4b2a9c4b7d81f5564afc744538a21edce9",
+      "head_revision": "6c6b9b4b2a9c",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [],
+      "metric_gates": [
+        "closed-loop vector rollout",
+        "NAVSIM transfer smoke"
+      ],
+      "mirror_mode": "archive",
+      "name": "VectorWorld",
+      "notes": "Streaming vector-graph world model for autonomous-driving rollout and planning research.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_repo",
+      "upstream_revision": "922559558a2f175562a837c2bfd942ff688c4a71",
+      "upstream_url": "https://github.com/jiangchaokang/VectorWorld"
+    },
+    {
+      "clone_path": "third_party/worlddrive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "nuScenes",
+        "NAVSIM"
+      ],
+      "framework_name": "WorldDriveCompat",
+      "full_head_revision": "4211c1aaca769ca432b397fe99467d95887bec5d",
+      "head_revision": "4211c1aaca76",
+      "implementation_status": "starvla_compat_framework_registered",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "nuScenes planning",
+        "NAVSIM PDMS/EPDMS"
+      ],
+      "mirror_mode": "archive",
+      "name": "WorldDrive",
+      "notes": "Unifies scene generation and planning via a trajectory-aware driving world model.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_repo",
+      "upstream_revision": "11e4ba1d495e33d317309448aa811996329748be",
+      "upstream_url": "https://github.com/TabGuigui/WorldDrive"
+    },
+    {
+      "clone_path": "third_party/sng-vla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "navigation-guidance driving data"
+      ],
+      "framework_name": "SNGVLACompat",
+      "full_head_revision": "ac965de47314a252e427613f85bb97726eb05d46",
+      "head_revision": "ac965de47314",
+      "implementation_status": "starvla_compat_framework_registered_from_project_contract",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM PDMS/EPDMS",
+        "navigation guidance accuracy"
+      ],
+      "mirror_mode": "archive",
+      "name": "SNG-VLA",
+      "notes": "Sequential Navigation Guidance VLA repo currently exposes README/assets and license only.",
+      "organization": "Fudan MAGIC Lab / academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_stub_repo",
+      "upstream_revision": "130e5ef8d9802fe695de916b2afd1aba8d9ba239",
+      "upstream_url": "https://github.com/Zhihua-Hua/SNG-VLA"
+    },
+    {
+      "clone_path": "third_party/elf-vla",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "NAVSIM",
+        "failure feedback driving data"
+      ],
+      "framework_name": "ELFVLACompat",
+      "full_head_revision": "7dbe27dcbba843ff8bea4a2b16fcf0393f54f0fa",
+      "head_revision": "7dbe27dcbba8",
+      "implementation_status": "starvla_compat_framework_registered_from_project_contract",
+      "license_files": [
+        "LICENSE"
+      ],
+      "metric_gates": [
+        "NAVSIM PDMS/EPDMS",
+        "failure feedback ablation"
+      ],
+      "mirror_mode": "archive",
+      "name": "ELF-VLA",
+      "notes": "Explicit-learning-from-failures VLA repo is public but currently contains only README/assets.",
+      "organization": "Academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_stub_repo",
+      "upstream_revision": "5eb04cc7484a435fa4c1e2fcd413a2766c910351",
+      "upstream_url": "https://github.com/luo-yc17/ELF-VLA"
+    },
+    {
+      "clone_path": "third_party/vector-drive",
+      "clone_present": true,
+      "clone_required": false,
+      "datasets": [
+        "Bench2Drive",
+        "VLA trajectory planning"
+      ],
+      "framework_name": "VECTORDriveCompat",
+      "full_head_revision": "2a95e1c70876991a8693660f92e2a2b85e8b16fd",
+      "head_revision": "2a95e1c70876",
+      "implementation_status": "starvla_compat_framework_registered_from_project_contract",
+      "license_files": [],
+      "metric_gates": [
+        "Bench2Drive driving score",
+        "flow-action decoding"
+      ],
+      "mirror_mode": "archive",
+      "name": "VECTOR-Drive",
+      "notes": "Tightly coupled VLA project repo is public with docs/assets; keep as contract skeleton until training and evaluation code are released.",
+      "organization": "InfiniDrive / academic open-source",
+      "remote_branch": "",
+      "remote_head_revision": "",
+      "remote_status": "not_checked",
+      "source_status": "mirrored_public_stub_repo",
+      "upstream_revision": "e2f6732497800dbd3eb59a422708b1fc87036fcc",
+      "upstream_url": "https://github.com/InfiniDrive/VECTOR-Drive"
+    }
+  ],
+  "status": "pass",
+  "summary": {
+    "clones_missing": 0,
+    "clones_present": 77,
+    "freshness_required": false,
+    "open_source_sources": 77,
+    "pending_public_code": 12,
+    "pending_sources": 12,
+    "registered_frameworks": 72,
+    "remote_checked": 0,
+    "remote_not_fresh": 0,
+    "remote_stale": 0,
+    "remote_unknown": 0,
+    "remote_up_to_date": 0
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "agents": {
+    "boxes_xy_yaw_lw": [[8.0, -2.0, 0.0, 4.8, 2.0], [12.0, 3.0, 0.1, 1.0, 0.8]],
+    "classes": ["vehicle", "pedestrian"],
+    "frame": "ego",
+    "track_ids": ["pandaset-car-1", "pandaset-ped-1"],
+    "velocities_xy": [[2.5, 0.0], [0.2, 0.0]]
+  },
+  "cameras": [
+    {
+      "image_path": "images/front.ppm",
+      "metadata": {"camera_model": "front_camera"},
+      "name": "front",
+      "timestamp_ns": 4000000
+    }
+  ],
+  "dataset": "pandaset",
+  "ego": {
+    "acceleration_mps2": 0.1,
+    "frame": "world",
+    "pose_xy_yaw": [2.0, -1.0, 0.0],
+    "timestamp_ns": 4000000,
+    "velocity_mps": 3.5,
+    "yaw_rate_rps": 0.0
+  },
+  "map_context": {
+    "frame": "ego",
+    "route_polyline_xy": [[0.0, 0.0], [4.0, 0.0], [8.0, 0.2]],
+    "traffic_light_states": {}
+  },
+  "metadata": {"source": "public_fixture", "source_adapter": "py123d_fixture", "py123d_dataset": "pandaset"},
+  "navigation_text": "keep lane and yield to nearby agents",
+  "sample_id": "pandaset-sample-1",
+  "scene_id": "pandaset-scene-1",
+  "schema_version": "starvla-driving-window-v1",
+  "split": "mini_train",
+  "target": {
+    "dimensions": ["x", "y", "yaw", "velocity", "acceleration", "valid"],
+    "dt_s": 0.5,
+    "frame": "ego",
+    "mask": [true, true, true],
+    "values": [[1.8, 0.0, 0.0, 3.6, 0.1, 1.0], [3.6, 0.0, 0.0, 3.6, 0.0, 1.0], [5.3, 0.1, 0.02, 3.5, 0.0, 1.0]]
+  },
+  "timestamp_ns": 4000000,
+  "world_targets": {"lidar_available": true, "agent_future_available": false}
+}

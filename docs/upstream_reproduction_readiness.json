@@ -1,0 +1,4164 @@
+{
+  "claim_boundary": "faithful_candidate means the upstream checkout exposes enough recipe/eval/config surfaces to start a reproduction port. It is not a validated reproduction or SOTA claim.",
+  "format": "starvla_upstream_reproduction_readiness_v1",
+  "pending_rows": [
+    {
+      "blockers": [
+        "pending_public_code"
+      ],
+      "framework_name": "VLAWorldCompat",
+      "name": "VLA-World",
+      "organization": "Huawei-associated public project page",
+      "source_status": "project_page_no_public_git_repo_found",
+      "upstream_url": "https://vlaworld.github.io/"
+    },
+    {
+      "blockers": [
+        "pending_public_code"
+      ],
+      "framework_name": null,
+      "name": "XPENG VLA 2.0 / X-World",
+      "organization": "XPENG",
+      "source_status": "technical_report_or_news_no_public_git_repo_found",
+      "upstream_url": "https://www.xpeng.com/"
+    },
+    {
+      "blockers": [
+        "pending_public_code"
+      ],
+      "framework_name": null,
+      "name": "UniDrive-WM",
+      "organization": "Bosch/academic project page",
+      "source_status": "project_page_no_public_git_repo_found",
+      "upstream_url": "https://unidrive-wm.github.io/UniDrive-WM/"
+    },
+    {
+      "blockers": [
+        "pending_public_code"
+      ],
+      "framework_name": null,
+      "name": "DiffVLA",
+      "organization": "Academic project page",
+      "source_status": "project_page_no_public_git_repo_found",
+      "upstream_url": "https://diffvla.github.io/"
+    },
+    {
+      "blockers": [
+        "pending_public_code"
+      ],
+      "framework_name": null,
+      "name": "CriticVLA",
+      "organization": "Academic project/report",
+      "source_status": "paper_or_project_page_no_public_git_repo_found",
+      "upstream_url": "https://github.com/Thinklab-SJTU/Awesome-LLM4AD"
+    },
+    {
+      "blockers": [
+        "pending_public_code"
+      ],
+      "framework_name": null,
+      "name": "ProDrive",
+      "organization": "Academic project/report",
+      "source_status": "paper_or_project_page_no_public_git_repo_found",
+      "upstream_url": "https://arxiv.org/abs/2604.25329"
+    },
+    {
+      "blockers": [
+        "pending_public_code"
+      ],
+      "framework_name": null,
+      "name": "SGDrive",
+      "organization": "Academic project/report",
+      "source_status": "paper_or_project_page_no_public_git_repo_found",
+      "upstream_url": "https://arxiv.org/abs/2601.05640"
+    },
+    {
+      "blockers": [
+        "pending_public_code"
+      ],
+      "framework_name": "LatentVLACompat",
+      "name": "LatentVLA",
+      "organization": "Academic project/report",
+      "source_status": "paper_or_project_page_no_public_git_repo_found",
+      "upstream_url": "https://arxiv.org/abs/2601.05611"
+    },
+    {
+      "blockers": [
+        "pending_public_code"
+      ],
+      "framework_name": null,
+      "name": "DriveVLM-RL",
+      "organization": "University of Wisconsin-Madison / Purdue University",
+      "source_status": "project_page_no_public_git_repo_found",
+      "upstream_url": "https://zilin-huang.github.io/DriveVLM-RL-website/"
+    },
+    {
+      "blockers": [
+        "pending_public_code"
+      ],
+      "framework_name": null,
+      "name": "Sim2Real-AD",
+      "organization": "University of Wisconsin-Madison / Purdue University",
+      "source_status": "project_page_no_public_git_repo_found",
+      "upstream_url": "https://zilin-huang.github.io/Sim2Real-AD-website/"
+    },
+    {
+      "blockers": [
+        "pending_public_code"
+      ],
+      "framework_name": null,
+      "name": "UniDWM",
+      "organization": "Academic project/report",
+      "source_status": "github_url_404_no_public_git_repo_found",
+      "upstream_url": "https://github.com/Say2L/UniDWM"
+    },
+    {
+      "blockers": [
+        "pending_public_code"
+      ],
+      "framework_name": null,
+      "name": "GEM",
+      "organization": "Academic project/report",
+      "source_status": "public_readme_no_open_code",
+      "upstream_url": "https://github.com/wuyang98/GEM"
+    }
+  ],
+  "source_rows": [
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/unidrivevla",
+      "clone_present": true,
+      "config_files": [
+        "Bench2Drive/bench2drive/docs/bench2drive_base_1000.json",
+        "Bench2Drive/bench2drive/docs/bench2drive_full+sup_13638.json",
+        "Bench2Drive/bench2drive/docs/bench2drive_mini_10.json",
+        "Bench2Drive/bench2drive/leaderboard/docs/_config.yml",
+        "Bench2Drive/bench2drive/scenario_runner/.readthedocs.yml",
+        "Bench2Drive/bench2drive/scenario_runner/mkdocs.yml",
+        "Bench2Drive/zero_configs/adam_zero0_bf16.json",
+        "Bench2Drive/zero_configs/adam_zero1_bf16.json",
+        "Bench2Drive/zero_configs/adam_zero1_fp16.json",
+        "Bench2Drive/zero_configs/adam_zero2_bf16.json",
+        "Bench2Drive/zero_configs/adam_zero2_bf16_auto.json",
+        "Bench2Drive/zero_configs/adam_zero2_fp16.json"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "Bench2Drive",
+        "KITTI-360",
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "Bench2Drive/bench2drive/leaderboard/requirements.txt",
+        "Bench2Drive/bench2drive/scenario_runner/requirements.txt",
+        "Bench2Drive/projects/mmdet3d_plugin/ops/setup.py",
+        "nuScenes/projects/mmdet3d_plugin/ops/setup.py",
+        "requirements/requirements_b2d.txt",
+        "requirements/requirements_nusc.txt",
+        "third_party/mmcv-1.7.2/requirements.txt",
+        "third_party/mmcv-1.7.2/setup.cfg"
+      ],
+      "evaluation_entrypoints": [
+        "Bench2Drive/bench2drive/docs/bench2drive_base_1000.json",
+        "Bench2Drive/bench2drive/docs/bench2drive_full+sup_13638.json",
+        "Bench2Drive/bench2drive/docs/bench2drive_mini_10.json",
+        "Bench2Drive/bench2drive/leaderboard/leaderboard/leaderboard_evaluator.py",
+        "Bench2Drive/bench2drive/leaderboard/scripts/run_evaluation.sh",
+        "Bench2Drive/bench2drive/leaderboard/scripts/run_evaluation_multi_unidrivevla.sh",
+        "Bench2Drive/bench2drive/tools/ability_benchmark.py",
+        "Bench2Drive/bench2drive/tools/efficiency_smoothness_benchmark.py",
+        "Bench2Drive/projects/mmdet3d_plugin/core/evaluation/eval_hooks.py",
+        "Bench2Drive/tools/data_converter/bench2drive_converter.py"
+      ],
+      "framework_name": "UniDriveVLACompat",
+      "head_revision": "a93c175af893",
+      "inference_entrypoints": [
+        "nuScenes/tools/analysis_tools/visualize_demo.py",
+        "third_party/mmcv-1.7.2/mmcv/parallel/deepspeed_inference.py",
+        "third_party/mmdetection3d-1.0.0rc6/demo/mono_det_demo.py",
+        "third_party/mmdetection3d-1.0.0rc6/demo/multi_modality_demo.py",
+        "third_party/mmdetection3d-1.0.0rc6/demo/pc_seg_demo.py",
+        "third_party/mmdetection3d-1.0.0rc6/demo/pcd_demo.py",
+        "third_party/mmdetection3d-1.0.0rc6/docs/en/demo.md",
+        "third_party/mmdetection3d-1.0.0rc6/docs/zh_cn/demo.md",
+        "third_party/mmdetection3d-1.0.0rc6/mmdet3d/apis/inference.py",
+        "vqa_evaluation/DriveLM/infer_recogdrive_drivelm.sh"
+      ],
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "name": "UniDriveVLA",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Xiaomi Research",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "Bench2Drive/projects/configs/unidrivevla_b2d_stage1_unified_2b_no_cotraining.py",
+        "Bench2Drive/projects/mmdet3d_plugin/apis/ar_cotrain_hook.py",
+        "Bench2Drive/projects/mmdet3d_plugin/apis/mmdet_train.py",
+        "Bench2Drive/projects/mmdet3d_plugin/apis/train.py",
+        "Bench2Drive/tools/dist_train.sh",
+        "Bench2Drive/tools/train.py",
+        "nuScenes/projects/mmdet3d_plugin/apis/ar_cotrain_hook.py",
+        "nuScenes/tools/dist_train.sh",
+        "nuScenes/tools/dist_train_single.sh",
+        "nuScenes/tools/train.py"
+      ],
+      "upstream_url": "https://github.com/xiaomi-research/unidrivevla"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_training_entrypoint"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/onevl",
+      "clone_present": true,
+      "config_files": [
+        "test_data/navsim_test.json",
+        "test_data/roadwork_test.json",
+        "visual_tokenizer/special_tokens_map.json",
+        "visual_tokenizer/tokenizer.json",
+        "visual_tokenizer/tokenizer_config.json",
+        "visual_tokenizer/vocab.json"
+      ],
+      "dataset_signals": [
+        "NAVSIM/OpenScene"
+      ],
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "eval_results.py",
+        "scripts/infer_navsim.sh",
+        "scripts/infer_navsim_mlp.sh",
+        "test_data/navsim_test.json"
+      ],
+      "framework_name": "OneVLCompat",
+      "head_revision": "1d12e09614ce",
+      "inference_entrypoints": [
+        "infer_onevl.py",
+        "run_infer.sh",
+        "scripts/emu35_image_tokenize_demo.py",
+        "scripts/infer_ar1.sh",
+        "scripts/infer_ar1_explain.sh",
+        "scripts/infer_impromptu.sh",
+        "scripts/infer_navsim.sh",
+        "scripts/infer_navsim_mlp.sh",
+        "scripts/infer_roadwork.sh",
+        "scripts/visualize_predict_image_tokens.py"
+      ],
+      "license_files": [],
+      "name": "OneVL",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Xiaomi Research",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/xiaomi-research/onevl"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/recogdrive",
+      "clone_present": true,
+      "config_files": [
+        "environment.yml",
+        "internvl_chat/pyproject.toml",
+        "internvl_chat/shell/data_info/recogdrive_pretrain.json",
+        "internvl_chat/zero_stage1_config.json",
+        "internvl_chat/zero_stage2_config.json",
+        "internvl_chat/zero_stage3_config.json",
+        "internvl_chat/zero_stage3_config_100b.json",
+        "internvl_chat/zero_stage3_config_100b_1e7_offload.json",
+        "internvl_chat/zero_stage3_config_100b_1e8.json",
+        "internvl_chat/zero_stage3_config_34b.json",
+        "internvl_chat/zero_stage3_config_70b.json",
+        "navsim/planning/script/config/common/default_common.yaml"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "Bench2Drive",
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "environment.yml",
+        "internvl_chat/pyproject.toml",
+        "requirements.txt",
+        "setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "docs/Train_Eval.md",
+        "navsim/planning/scenario_builder/navsim_scenario.py",
+        "navsim/planning/scenario_builder/navsim_scenario_utils.py",
+        "navsim/planning/script/config/common/default_evaluation.yaml",
+        "scripts/evaluation/run_cv_pdm_score_evaluation.sh",
+        "scripts/evaluation/run_ego_mlp_agent_pdm_score_evaluation.sh",
+        "scripts/evaluation/run_human_agent_pdm_score_evaluation.sh",
+        "vqa_evaluation/DriveBench/evaluate/eval.py",
+        "vqa_evaluation/DriveLM/recogdrive_eval_drivelm.py",
+        "vqa_evaluation/LingoQA/evaluate.py"
+      ],
+      "framework_name": "ReCogDriveCompat",
+      "head_revision": "8a200077601e",
+      "inference_entrypoints": [
+        "vqa_evaluation/DriveLM/infer_recogdrive_drivelm.sh",
+        "vqa_evaluation/LingoQA/demo.py",
+        "vqa_evaluation/LingoQA/infer_recogdrive.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "ReCogDrive",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Xiaomi Research",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "docs/Train_Eval.md",
+        "download/download_navtrain.sh",
+        "download/download_trainval.sh",
+        "navsim/planning/script/config/training/default_train_val_test_log_split.yaml",
+        "navsim/planning/script/config/training/default_training.yaml",
+        "navsim/planning/script/run_training.py",
+        "navsim/planning/script/run_training_recogdrive.py",
+        "navsim/planning/script/run_training_recogdrive_ema.py",
+        "navsim/planning/script/run_training_recogdrive_rl.py",
+        "scripts/cache_dataset/run_metric_caching_train.sh"
+      ],
+      "upstream_url": "https://github.com/xiaomi-research/recogdrive"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/minddrive",
+      "clone_present": true,
+      "config_files": [
+        "assets/results/minddrive.json",
+        "assets/results/minddrive_3B.json",
+        "rl_projects/scenario_runner/.readthedocs.yml",
+        "rl_projects/scenario_runner/mkdocs.yml"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "Bench2Drive",
+        "KITTI-360",
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "requirements.txt",
+        "rl_projects/scenario_runner/Docs/requirements.txt",
+        "rl_projects/scenario_runner/requirements.txt",
+        "rl_projects/scenario_runner/srunner/examples/catalogs/EnvironmentCatalog.xosc",
+        "setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "adzoo/minddrive/uniad_dist_eval_cloudml.sh",
+        "docs/EVAL_IN_CARLA.md",
+        "docs/TRAIN_EVAL.md",
+        "mmcv/core/evaluation/eval_hooks.py",
+        "mmcv/core/evaluation/indoor_eval.py",
+        "mmcv/core/evaluation/lyft_eval.py",
+        "mmcv/core/evaluation/seg_eval.py",
+        "mmcv/core/evaluation/waymo_utils/prediction_kitti_to_waymo.py",
+        "rl_projects/leaderboard/leaderboard_evaluator.py",
+        "rl_projects/scenario_runner/Docs/agent_evaluation.md"
+      ],
+      "framework_name": "MindDriveCompat",
+      "head_revision": "207c167bf7cd",
+      "inference_entrypoints": [
+        "adzoo/minddrive/configs/minddrive_qwen25_3B_infer.py",
+        "adzoo/minddrive/configs/minddrive_qwen2_05B_infer.py",
+        "mmcv/core/evaluation/waymo_utils/prediction_kitti_to_waymo.py",
+        "mmcv/models/utils/normed_predictor.py",
+        "mmcv/models/utils/state_prediction.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "MindDrive",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Xiaomi MLab",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "adzoo/minddrive/apis/mmdet_train.py",
+        "adzoo/minddrive/apis/train.py",
+        "adzoo/minddrive/configs/minddrive_qwen25_3B_train_stage1.py",
+        "adzoo/minddrive/configs/minddrive_qwen25_3B_train_stage2.py",
+        "adzoo/minddrive/configs/minddrive_qwen25_3B_train_stage3.py",
+        "adzoo/minddrive/configs/minddrive_qwen2_05b_train_stage1.py",
+        "adzoo/minddrive/configs/minddrive_qwen2_05b_train_stage2.py",
+        "adzoo/minddrive/minddrive_run_mutil_train_ppo.sh",
+        "adzoo/minddrive/minddrive_train_cloudml.sh",
+        "adzoo/minddrive/train.py"
+      ],
+      "upstream_url": "https://github.com/xiaomi-mlab/MindDrive"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/orion",
+      "clone_present": true,
+      "config_files": [
+        "assets/results/ORION.json",
+        "assets/results/UniAD-Base.json",
+        "assets/results/UniAD-Tiny.json",
+        "assets/results/VAD.json"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "KITTI-360",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "requirements.txt",
+        "setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "adzoo/orion/orion_dist_eval.sh",
+        "adzoo/orion/orion_dist_eval_cloud.sh",
+        "mmcv/core/bbox/structures/nuscenes_box.py",
+        "mmcv/core/evaluation/eval_hooks.py",
+        "mmcv/core/evaluation/indoor_eval.py",
+        "mmcv/core/evaluation/kitti_utils/eval.py",
+        "mmcv/core/evaluation/seg_eval.py",
+        "mmcv/core/evaluation/waymo_utils/prediction_kitti_to_waymo.py",
+        "mmcv/runner/hooks/evaluation.py"
+      ],
+      "framework_name": "OrionCompat",
+      "head_revision": "b08a9ec5398f",
+      "inference_entrypoints": [
+        "adzoo/orion/configs/orion_stage3_infer.py",
+        "mmcv/core/evaluation/waymo_utils/prediction_kitti_to_waymo.py",
+        "mmcv/models/utils/normed_predictor.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "ORION",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Xiaomi MLab / HUST",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "adzoo/orion/apis/mmdet_train.py",
+        "adzoo/orion/apis/train.py",
+        "adzoo/orion/configs/orion_stage1_train.py",
+        "adzoo/orion/configs/orion_stage2_train.py",
+        "adzoo/orion/configs/orion_stage3_train.py",
+        "adzoo/orion/orion_dist_train.sh",
+        "adzoo/orion/train.py"
+      ],
+      "upstream_url": "https://github.com/xiaomi-mlab/Orion"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/xiaomi-drivelaw",
+      "clone_present": true,
+      "config_files": [
+        "DriveLaW-Act/environment.yml",
+        "DriveLaW-Video/Infer/diffusers/_typos.toml",
+        "DriveLaW-Video/Infer/diffusers/pyproject.toml",
+        "DriveLaW-Video/Train/configs/drivelaw_video.yaml",
+        "DriveLaW-Video/Train/pyproject.toml"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "Bench2Drive",
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "DriveLaW-Act/environment.yml",
+        "DriveLaW-Act/requirements.txt",
+        "DriveLaW-Act/setup.py",
+        "DriveLaW-Video/Infer/diffusers/benchmarks/requirements.txt",
+        "DriveLaW-Video/Infer/diffusers/examples/advanced_diffusion_training/requirements.txt",
+        "DriveLaW-Video/Infer/diffusers/examples/cogvideo/requirements.txt",
+        "DriveLaW-Video/Infer/diffusers/examples/cogview4-control/requirements.txt",
+        "DriveLaW-Video/Infer/diffusers/examples/consistency_distillation/requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "DriveLaW-Act/navsim/planning/scenario_builder/navsim_scenario.py",
+        "DriveLaW-Act/navsim/planning/scenario_builder/navsim_scenario_utils.py",
+        "DriveLaW-Act/scripts/evaluation/run_cv_pdm_score_evaluation.sh",
+        "DriveLaW-Act/scripts/evaluation/run_ego_mlp_agent_pdm_score_evaluation.sh",
+        "DriveLaW-Act/scripts/evaluation/run_human_agent_pdm_score_evaluation.sh",
+        "DriveLaW-Act/scripts/evaluation/run_videodrive_agent_pdm_score_evaluation.sh",
+        "DriveLaW-Video/Infer/diffusers/benchmarks/benchmarking_flux.py",
+        "DriveLaW-Video/Infer/diffusers/benchmarks/benchmarking_ltx.py",
+        "DriveLaW-Video/Infer/diffusers/benchmarks/benchmarking_sdxl.py",
+        "DriveLaW-Video/Infer/diffusers/utils/notify_benchmarking_status.py"
+      ],
+      "framework_name": "DriveLaWCompat",
+      "head_revision": "90ee6aa13a96",
+      "inference_entrypoints": [
+        "DriveLaW-Act/navsim/agents/videodrive/runner/ge_inferencer.py",
+        "DriveLaW-Video/Infer/diffusers/examples/community/pipeline_demofusion_sdxl.py",
+        "DriveLaW-Video/Infer/infer.py",
+        "DriveLaW-Video/Infer/infer.sh"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "DriveLaW",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Xiaomi Research",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "DriveLaW-Act/navsim/agents/videodrive/run_training_videodrive.py",
+        "DriveLaW-Act/navsim/agents/videodrive/run_training_videodrive_diffusiondrive.py",
+        "DriveLaW-Act/navsim/agents/videodrive/runner/ge_trainer.py",
+        "DriveLaW-Act/navsim/planning/script/run_training.py",
+        "DriveLaW-Act/navsim/planning/script/run_training_recogdrive.py",
+        "DriveLaW-Act/navsim/planning/script/run_training_videodrive.py",
+        "DriveLaW-Act/scripts/training/run_ego_mlp_agent_training.sh",
+        "DriveLaW-Act/scripts/training/run_transfuser_training.sh",
+        "DriveLaW-Act/scripts/training/run_videodrive_train.sh",
+        "DriveLaW-Video/Train/train.sh"
+      ],
+      "upstream_url": "https://github.com/xiaomi-research/drivelaw"
+    },
+    {
+      "blockers": [
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/xiaomi-drivemrp",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "Argoverse 2",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "DriveMRPCompat",
+      "head_revision": "7eb1e0fe0c5b",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "DriveMRP",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Xiaomi Research",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/xiaomi-research/drivemrp"
+    },
+    {
+      "blockers": [
+        "missing_evaluation_entrypoint"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/xiaomi-worldsplat",
+      "clone_present": true,
+      "config_files": [
+        "configs/diffusion_4d_aware.yaml",
+        "configs/diffusion_enhanced.yaml"
+      ],
+      "dataset_signals": [
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "requirements.txt",
+        "setup.py"
+      ],
+      "evaluation_entrypoints": [],
+      "framework_name": "WorldSplatCompat",
+      "head_revision": "023be9f449fe",
+      "inference_entrypoints": [
+        "scripts/inference.sh",
+        "tools/inference.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "WorldSplat",
+      "next_action": "bind upstream training/config surface to StarVLA official eval adapter",
+      "organization": "Xiaomi Research",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [
+        "scripts/train_gs_decoder.sh",
+        "scripts/train_stage1.sh",
+        "scripts/train_stage2.sh",
+        "tools/train_diffusion.py",
+        "tools/train_gs_decoder.py"
+      ],
+      "upstream_url": "https://github.com/xiaomi-research/worldsplat"
+    },
+    {
+      "blockers": [
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/xiaomi-genesis",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "GenesisWorldModelCompat",
+      "head_revision": "5f8d769a5926",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "Genesis",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Xiaomi EV / HUST",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/xiaomi-research/genesis"
+    },
+    {
+      "blockers": [
+        "missing_config_surface"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/xiaomi-dggt",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "Argoverse 2",
+        "KITTI-360",
+        "PandaSet",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "requirements.txt",
+        "requirements_data.txt",
+        "third_party/pointops2/setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "third_party/difix/src/eval_difix.py",
+        "third_party/difix/src/eval_ref_difix.py"
+      ],
+      "framework_name": "DGGTCompat",
+      "head_revision": "6d9b28ca145b",
+      "inference_entrypoints": [
+        "dggt/heads/track_modules/base_track_predictor.py",
+        "dggt/splatformer/feature_predictor.py",
+        "inference.py",
+        "third_party/TAPIP3D/inference.py",
+        "third_party/difix/infer.py",
+        "third_party/difix/src/inference_dggt.py",
+        "third_party/difix/src/inference_difix.py",
+        "third_party/difix/src/inference_difix3d+.py",
+        "third_party/megasam/cvd_opt/cvd_opt_demo.sh",
+        "third_party/megasam/inference.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "DGGT",
+      "next_action": "write explicit StarVLA config mapping before training",
+      "organization": "Xiaomi EV / AIR Tsinghua / HKU / BAAI",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [
+        "third_party/difix/src/train_difix.py",
+        "train.py"
+      ],
+      "upstream_url": "https://github.com/xiaomi-research/dggt"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/drivepi",
+      "clone_present": true,
+      "config_files": [
+        "emova/eval/whisper_asr/normalizers/english.json",
+        "pyproject.toml",
+        "scripts/zero2.json",
+        "scripts/zero3.json"
+      ],
+      "dataset_signals": [
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "pyproject.toml",
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "emova/eval/eval_end2end.py",
+        "emova/eval/eval_tts.py",
+        "emova/eval/eval_wer_cer.py",
+        "emova/eval/gpt_eval_speech.py",
+        "emova/eval/gpt_eval_speech_cls.py",
+        "emova/eval/gpt_eval_speech_no_punc.py",
+        "evaluate_plan.py",
+        "occ_evaluation/eval.py",
+        "scripts/eval_nuscenes_qa.py",
+        "scripts/eval_occ.py"
+      ],
+      "framework_name": "DrivePICompat",
+      "head_revision": "8eb580803444",
+      "inference_entrypoints": [
+        "scripts/emova_batch_inference_occ_with_action.py"
+      ],
+      "license_files": [],
+      "name": "DrivePI",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "The University of Hong Kong / Yinwang Intelligent Technology / Tianjin University / HUST",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "configs/example/emova/llama3_1_internvit_anyres_70b/0.pretrain.py",
+        "configs/example/emova/qwen2_5_qwen2vit_nativeAnyres_3b/0.pretrain.py",
+        "configs/example/emova/qwen2_5_qwen2vit_nativeAnyres_3b/2.finetune.py",
+        "docs/BEV_Feature_Training.md",
+        "emova/eval/model_speech_sft.py",
+        "emova/eval/model_speech_sft_img.py",
+        "emova/model/run_example_train.py",
+        "emova/train/emova_trainer.py",
+        "emova/train/train.py",
+        "run_train_occ_action_llm_8_gpus_final.sh"
+      ],
+      "upstream_url": "https://github.com/happinesslz/DrivePI"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/geniedrive",
+      "clone_present": true,
+      "config_files": [
+        "occ_gen/vae/configs/dataset.yaml",
+        "occ_rasterizer/diff-gaussian-rasterization/third_party/glm/.appveyor.yml",
+        "occ_rasterizer/diff-gaussian-rasterization/third_party/glm/.travis.yml",
+        "occ_render/ckpts/config.json",
+        "occ_render/config/wan2.1/wan_civitai.yaml",
+        "occ_render/config/zero_stage2_config.json",
+        "occ_render/config/zero_stage3_config.json",
+        "occ_render/config/zero_stage3_config_cpu_offload.json",
+        "occ_render/pyproject.toml"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "Bench2Drive",
+        "KITTI-360",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "occ_gen/requirements.txt",
+        "occ_gen/setup.py",
+        "occ_rasterizer/diff-gaussian-rasterization/setup.py",
+        "occ_render/pyproject.toml",
+        "occ_render/requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "occ_gen/mmdet3d/core/evaluation/indoor_eval.py",
+        "occ_gen/mmdet3d/core/evaluation/instance_seg_eval.py",
+        "occ_gen/mmdet3d/core/evaluation/kitti_utils/eval.py",
+        "occ_gen/mmdet3d/core/evaluation/scannet_utils/evaluate_semantic_instance.py",
+        "occ_gen/mmdet3d/core/evaluation/seg_eval.py",
+        "occ_gen/mmdet3d/core/evaluation/waymo_utils/prediction_kitti_to_waymo.py",
+        "occ_gen/tools/data_converter/nuscenes_converter.py",
+        "occ_gen/vae/eval.py",
+        "occ_gen/vae/eval.sh",
+        "occ_render/data_processing/process_eval_cond.py"
+      ],
+      "framework_name": "GenieDriveCompat",
+      "head_revision": "da48a529ffbe",
+      "inference_entrypoints": [
+        "occ_gen/mmdet3d/apis/inference.py",
+        "occ_gen/mmdet3d/core/evaluation/waymo_utils/prediction_kitti_to_waymo.py",
+        "occ_render/examples/wan2.1_fun/predict_v2v_control_ref.py",
+        "occ_render/videox_fun/reward/improved_aesthetic_predictor.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "GenieDrive",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "The University of Hong Kong / Huawei Noah's Ark Lab / HUST",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "occ_gen/mmdet3d/apis/train.py",
+        "occ_gen/tools/dist_train.sh",
+        "occ_gen/tools/train.py",
+        "occ_gen/vae/train.py",
+        "occ_gen/vae/train.sh",
+        "occ_gen/vae/trainer.py",
+        "occ_render/data_processing/process_training_data.py",
+        "occ_render/scripts/wan2.1_fun/README_TRAIN_CONTROL.md",
+        "occ_render/scripts/wan2.1_fun/train_control.py",
+        "occ_render/train.sh"
+      ],
+      "upstream_url": "https://github.com/Huster-YZY/GenieDrive"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/deepsight",
+      "clone_present": true,
+      "config_files": [
+        "bench2drive/scenario_runner/mkdocs.yml",
+        "docker/docker-cuda/docker-compose.yml",
+        "docker/docker-npu/docker-compose.yml",
+        "docker/docker-rocm/docker-compose.yml",
+        "evaluation/ceval/mapping.json",
+        "evaluation/cmmlu/mapping.json",
+        "evaluation/mmlu/mapping.json",
+        "examples/accelerate/fsdp_config.yaml",
+        "examples/accelerate/fsdp_config_offload.yaml",
+        "examples/deepspeed/ds_z0_config.json",
+        "examples/deepspeed/ds_z2_config.json",
+        "examples/deepspeed/ds_z2_offload_config.json"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "Bench2Drive",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "bench2drive/leaderboard/requirements.txt",
+        "bench2drive/scenario_runner/Docs/requirements.txt",
+        "bench2drive/scenario_runner/requirements.txt",
+        "bench2drive/scenario_runner/srunner/examples/catalogs/EnvironmentCatalog.xosc",
+        "pyproject.toml",
+        "setup.py",
+        "src/dinov3/dinov3/eval/setup.py",
+        "src/dinov3/pyproject.toml"
+      ],
+      "evaluation_entrypoints": [
+        "bench2drive/leaderboard/leaderboard/leaderboard_evaluator.py",
+        "bench2drive/leaderboard/leaderboard/leaderboard_evaluator1.py",
+        "bench2drive/leaderboard/scripts/run_evaluation.sh",
+        "bench2drive/leaderboard/scripts/run_evaluation_debug.sh",
+        "bench2drive/leaderboard/scripts/run_evaluation_multi_admlp.sh",
+        "bench2drive/leaderboard/scripts/run_evaluation_multi_tcp.sh",
+        "bench2drive/leaderboard/scripts/run_evaluation_multi_uniad.sh",
+        "bench2drive/scenario_runner/Docs/agent_evaluation.md",
+        "bench2drive/tools/ability_benchmark.py",
+        "bench2drive/tools/efficiency_smoothness_benchmark.py"
+      ],
+      "framework_name": "DeepSightCompat",
+      "head_revision": "8f95fbc63892",
+      "inference_entrypoints": [
+        "examples/extras/nlg_eval/llama3_lora_predict.yaml",
+        "scripts/vllm_infer.py",
+        "src/dinov3/dinov3/eval/segmentation/inference.py",
+        "src/infer_for_debug.py",
+        "src/llamafactory/webui/components/infer.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "DeepSight",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Academic open-source",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "examples/train_full/llama3_full_sft.yaml",
+        "examples/train_full/qwen2_5vl_full_sft.yaml",
+        "examples/train_lora/gpt_lora_sft.yaml",
+        "examples/train_qlora/llama3_lora_sft_aqlm.yaml",
+        "examples/train_qlora/llama3_lora_sft_awq.yaml",
+        "examples/train_qlora/llama3_lora_sft_bnb_npu.yaml",
+        "examples/train_qlora/llama3_lora_sft_gptq.yaml",
+        "examples/train_qlora/llama3_lora_sft_otfq.yaml",
+        "tests/e2e/test_train.py",
+        "tests/train/test_sft_trainer.py"
+      ],
+      "upstream_url": "https://github.com/hotdogcheesewhite/DeepSight"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/gsdrive",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "GSDriveCompat",
+      "head_revision": "6ddd0b1e90b5",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "GSDrive",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Academic open-source",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/ZionGo6/GSDrive"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_config_surface"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/onedrive",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "KITTI-360",
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "docs/requirements_all.txt",
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "evaluation/eval_planning.py",
+        "evaluation/eval_planning_e2e.py",
+        "projects/mmdet3d_plugin/core/evaluation/eval_hooks.py",
+        "tools/benchmark.py",
+        "tools/visual_nuscenes.py"
+      ],
+      "framework_name": "OneDriveCompat",
+      "head_revision": "5f732fcf47a1",
+      "inference_entrypoints": [
+        "docs/training_inference..md"
+      ],
+      "license_files": [],
+      "name": "OneDrive",
+      "next_action": "write explicit StarVLA config mapping before training",
+      "organization": "Academic open-source",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [
+        "launch_train.sh",
+        "projects/configs/OneDrive/stage1_perception_pretrain.py",
+        "projects/configs/OneDrive/stage3_joint_training.py",
+        "projects/mmdet3d_plugin/core/apis/mmdet_train.py",
+        "projects/mmdet3d_plugin/core/apis/train.py",
+        "tools/dist_train.sh",
+        "tools/multi_dist_train.sh",
+        "tools/slurm_train.sh",
+        "tools/train.py",
+        "work_dirs/stage1_perception_pretrain/stage1_perception_pretrain.py"
+      ],
+      "upstream_url": "https://github.com/Z1zyw/OneDrive"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/autodrive-p3",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "NAVSIM/OpenScene",
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "AutoDriveP3Compat",
+      "head_revision": "37ea7b87a68a",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "AutoDrive-P3",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Academic open-source",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/haha-yuki-haha/AutoDrive-P3"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_training_entrypoint"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/drive-my-way",
+      "clone_present": true,
+      "config_files": [
+        "Bench2Drive/docs/bench2drive_base_1000.json",
+        "Bench2Drive/docs/bench2drive_full+sup_13638.json",
+        "Bench2Drive/docs/bench2drive_mini_10.json",
+        "Bench2Drive/eval.json",
+        "Bench2Drive/leaderboard/docs/_config.yml",
+        "Bench2Drive/leaderboard/team_code/birds_eye_view/endless_all.yaml",
+        "Bench2Drive/pdm_lite_b2d_traj/eval_bench2drive220_0.json",
+        "Bench2Drive/pdm_lite_b2d_traj/eval_bench2drive220_1.json",
+        "Bench2Drive/pdm_lite_b2d_traj/eval_bench2drive220_2.json",
+        "Bench2Drive/pdm_lite_b2d_traj/eval_bench2drive220_3.json",
+        "Bench2Drive/pdm_lite_b2d_traj/merged.json",
+        "Bench2Drive/pdm_lite_b2d_traj/merged_ability.json"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "Bench2Drive/leaderboard/requirements.txt",
+        "Bench2Drive/leaderboard/team_code/requirements.txt",
+        "Bench2Drive/scenario_runner/Docs/requirements.txt",
+        "Bench2Drive/scenario_runner/requirements.txt",
+        "Bench2Drive/scenario_runner/srunner/examples/catalogs/EnvironmentCatalog.xosc",
+        "environment.yaml",
+        "leaderboard/requirements.txt",
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "Bench2Drive/eval.json",
+        "Bench2Drive/leaderboard/leaderboard/leaderboard_evaluator.py",
+        "Bench2Drive/pdm_lite_b2d_traj/eval_bench2drive220_0.json",
+        "Bench2Drive/pdm_lite_b2d_traj/eval_bench2drive220_1.json",
+        "Bench2Drive/pdm_lite_b2d_traj/eval_bench2drive220_2.json",
+        "Bench2Drive/pdm_lite_b2d_traj/eval_bench2drive220_3.json",
+        "Bench2Drive/scenario_runner/Docs/agent_evaluation.md",
+        "Bench2Drive/tools/ability_benchmark.py",
+        "Bench2Drive/tools/efficiency_smoothness_benchmark.py",
+        "scenario_runner/Docs/agent_evaluation.md"
+      ],
+      "framework_name": "DriveMyWayCompat",
+      "head_revision": "b22cf0302c58",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "Drive My Way",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Academic open-source",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/tasl-lab/DMW"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/dynflowdrive",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "NAVSIM/OpenScene",
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "DynFlowDriveCompat",
+      "head_revision": "c665dc577a09",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "DynFlowDrive",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Academic open-source",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/xiaolul2/DynFlowDrive"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/minddriver",
+      "clone_present": true,
+      "config_files": [
+        "LLaMA-Factory/cache/ds_z2_config.json",
+        "LLaMA-Factory/cache/ds_z2_offload_config.json",
+        "LLaMA-Factory/cache/ds_z3_config.json",
+        "LLaMA-Factory/cache/ds_z3_offload_config.json",
+        "LLaMA-Factory/cache/user_config.yaml",
+        "LLaMA-Factory/docker/docker-cuda/docker-compose.yml",
+        "LLaMA-Factory/docker/docker-npu/docker-compose.yml",
+        "LLaMA-Factory/docker/docker-rocm/docker-compose.yml",
+        "LLaMA-Factory/evaluation/ceval/mapping.json",
+        "LLaMA-Factory/evaluation/cmmlu/mapping.json",
+        "LLaMA-Factory/evaluation/mmlu/mapping.json",
+        "LLaMA-Factory/examples/accelerate/fsdp_config.yaml"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "LLaMA-Factory/pyproject.toml",
+        "LLaMA-Factory/requirements.txt",
+        "LLaMA-Factory/setup.py",
+        "MoVQGAN/requirements.txt",
+        "MoVQGAN/setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "LLaMA-Factory/evaluation/ceval/ceval.py",
+        "LLaMA-Factory/examples/train_lora/llama3_lora_eval.yaml",
+        "LLaMA-Factory/src/llamafactory/eval/evaluator.py",
+        "LLaMA-Factory/src/llamafactory/hparams/evaluation_args.py",
+        "LLaMA-Factory/tests/eval/test_eval_template.py",
+        "tools/evaluation/evaluation.py"
+      ],
+      "framework_name": "MindDriverCompat",
+      "head_revision": "4881b8d15af8",
+      "inference_entrypoints": [
+        "LLaMA-Factory/examples/extras/nlg_eval/llama3_lora_predict.yaml",
+        "LLaMA-Factory/scripts/vllm_infer.py",
+        "create_data/singleinfer.py",
+        "create_data/xingyun/singleinfer.py",
+        "create_data/xingyun/singleinfer1.py",
+        "create_data/xingyun/singleinfer2.py",
+        "create_data/xingyun/singleinfer3.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "MindDriver",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Academic open-source",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "LLaMA-Factory/examples/train_lora/llama3_lora_pretrain.yaml",
+        "LLaMA-Factory/examples/train_lora/llama3_lora_sft.yaml",
+        "LLaMA-Factory/examples/train_lora/llama3_lora_sft_ds3.yaml",
+        "LLaMA-Factory/examples/train_qlora/llama3_lora_sft_aqlm.yaml",
+        "LLaMA-Factory/examples/train_qlora/llama3_lora_sft_awq.yaml",
+        "LLaMA-Factory/examples/train_qlora/llama3_lora_sft_bnb_npu.yaml",
+        "LLaMA-Factory/examples/train_qlora/llama3_lora_sft_gptq.yaml",
+        "LLaMA-Factory/examples/train_qlora/llama3_lora_sft_otfq.yaml",
+        "LLaMA-Factory/tests/e2e/test_train.py",
+        "LLaMA-Factory/tests/train/test_sft_trainer.py"
+      ],
+      "upstream_url": "https://github.com/hotdogcheesewhite/MindDriver"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/meanfuser",
+      "clone_present": true,
+      "config_files": [
+        "navsim/planning/script/config/common/default_common.yaml",
+        "navsim/planning/script/config/common/default_evaluation.yaml",
+        "navsim/planning/script/config/metric_caching/default_metric_caching.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_create_submission_pickle.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_merge_submission_pickles.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_pdm_score.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_pdm_score_from_submission.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_scoring_parameters.yaml",
+        "navsim/planning/script/config/training/default_train_val_test_log_split.yaml",
+        "navsim/planning/script/config/training/default_training.yaml"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "NAVSIM/OpenScene",
+        "nuPlan"
+      ],
+      "dependency_files": [
+        "requirements.txt",
+        "setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "navsim/planning/scenario_builder/navsim_scenario.py",
+        "navsim/planning/scenario_builder/navsim_scenario_utils.py",
+        "navsim/planning/script/config/common/default_evaluation.yaml",
+        "scripts/evaluation/run_meanfuser_evaluation.sh",
+        "scripts/evaluation/run_transfuser_evaluation.sh"
+      ],
+      "framework_name": "MeanFuserCompat",
+      "head_revision": "8de8ba624483",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "MeanFuser",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Academic open-source",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "download/download_navtrain_aws.sh",
+        "download/download_navtrain_hf.sh",
+        "download/download_trainval.sh",
+        "navsim/planning/script/config/training/default_train_val_test_log_split.yaml",
+        "navsim/planning/script/config/training/default_training.yaml",
+        "navsim/planning/script/run_training.py",
+        "scripts/training/run_meanfuser_training.sh",
+        "scripts/training/run_transfuser_training.sh"
+      ],
+      "upstream_url": "https://github.com/wjl2244/MeanFuser"
+    },
+    {
+      "blockers": [
+        "missing_evaluation_entrypoint"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/doscenes-vlm-planning",
+      "clone_present": true,
+      "config_files": [
+        "src/old/YOLO3D/models/hub/anchors.yaml",
+        "src/old/YOLO3D/models/hub/yolov3-spp.yaml",
+        "src/old/YOLO3D/models/hub/yolov3-tiny.yaml",
+        "src/old/YOLO3D/models/hub/yolov3.yaml",
+        "src/old/YOLO3D/models/hub/yolov5-bifpn.yaml",
+        "src/old/YOLO3D/models/hub/yolov5-fpn.yaml",
+        "src/old/YOLO3D/models/hub/yolov5-p2.yaml",
+        "src/old/YOLO3D/models/hub/yolov5-p6.yaml",
+        "src/old/YOLO3D/models/hub/yolov5-p7.yaml",
+        "src/old/YOLO3D/models/hub/yolov5-panet.yaml",
+        "src/old/YOLO3D/models/hub/yolov5l6.yaml",
+        "src/old/YOLO3D/models/hub/yolov5m6.yaml"
+      ],
+      "dataset_signals": [
+        "KITTI-360",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "src/old/YOLO3D/requirements.txt",
+        "src/old/YOLO3D/requirements_emma.txt",
+        "src/openemma/YOLO3D/requirements.txt",
+        "src/openemma/YOLO3D/requirements_emma.txt",
+        "src/requirements.txt"
+      ],
+      "evaluation_entrypoints": [],
+      "framework_name": "DoScenesVLMPlanningCompat",
+      "head_revision": "86c9a5216bcf",
+      "inference_entrypoints": [
+        "src/old/YOLO3D/inference.py",
+        "src/openemma/YOLO3D/inference.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "doScenes-VLM-Planning",
+      "next_action": "bind upstream training/config surface to StarVLA official eval adapter",
+      "organization": "Mi3-Lab",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [
+        "src/llava/train/llava_trainer.py",
+        "src/llava/train/train.py",
+        "src/llava/train/train_mem.py",
+        "src/llava/train/train_xformers.py",
+        "src/old/YOLO3D/train.py",
+        "src/openemma/YOLO3D/train.py"
+      ],
+      "upstream_url": "https://github.com/Mi3-Lab/doScenes-VLM-Planning"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/hermesv2",
+      "clone_present": true,
+      "config_files": [
+        "configs/3dssd/metafile.yml",
+        "configs/centerpoint/metafile.yml",
+        "configs/dynamic_voxelization/metafile.yml",
+        "configs/fcos3d/metafile.yml",
+        "configs/fp16/metafile.yml",
+        "configs/free_anchor/metafile.yml",
+        "configs/groupfree3d/metafile.yml",
+        "configs/h3dnet/metafile.yml",
+        "configs/imvotenet/metafile.yml",
+        "configs/imvoxelnet/metafile.yml",
+        "configs/mvxnet/metafile.yml",
+        "configs/nuimages/metafile.yml"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "KITTI-360",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "docs/Environment.md",
+        "mmcv/requirements.txt",
+        "mmcv/setup.cfg",
+        "mmcv/setup.py",
+        "mmdetection/requirements.txt",
+        "mmdetection/setup.cfg",
+        "mmdetection/setup.py",
+        "projects/mmdet3d_plugin/bevformer/backbones/ops_dcnv3/setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "extra_tools/eval_hermes_results.py",
+        "mmdet3d/core/evaluation/indoor_eval.py",
+        "mmdet3d/core/evaluation/kitti_utils/eval.py",
+        "mmdet3d/core/evaluation/lyft_eval.py",
+        "mmdet3d/core/evaluation/seg_eval.py",
+        "mmdet3d/core/evaluation/waymo_utils/prediction_kitti_to_waymo.py",
+        "projects/mmdet3d_plugin/bevformer/utils/eval_utils.py",
+        "projects/mmdet3d_plugin/dd3d/modeling/nuscenes_dd3d.py",
+        "projects/mmdet3d_plugin/models/internvl_chat/evaluate.sh",
+        "requirements/clip_benchmark.txt"
+      ],
+      "framework_name": "HermesV2Compat",
+      "head_revision": "d339750bcbfe",
+      "inference_entrypoints": [
+        "mmcv/mmcv/parallel/deepspeed_inference.py",
+        "mmdet3d/apis/inference.py",
+        "mmdet3d/core/evaluation/waymo_utils/prediction_kitti_to_waymo.py",
+        "mmdetection/mmdet/apis/inference.py",
+        "mmdetection/mmdet/core/bbox/demodata.py",
+        "mmdetection/mmdet/models/utils/normed_predictor.py",
+        "projects/mmdet3d_plugin/bevformer/utils/e2e_predictor_utils.py",
+        "requirements/streamlit_demo.txt"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "HERMES++",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "HUST / Mach Drive / The University of Hong Kong",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "configs/fcos3d/fcos3d_r101_caffe_fpn_gn-head_dcn_2x8_1x_nus-mono3d_finetune.py",
+        "extra_tools/train.py",
+        "mmdet3d/apis/train.py",
+        "mmdet3d/models/dense_heads/train_mixins.py",
+        "mmdetection/tools/dist_train.sh",
+        "mmdetection/tools/slurm_train.sh",
+        "mmdetection/tools/train.py",
+        "projects/configs/hermes/second_pretrain.py",
+        "projects/mmdet3d_plugin/bevformer/apis/mmdet_train.py",
+        "projects/mmdet3d_plugin/bevformer/apis/train.py"
+      ],
+      "upstream_url": "https://github.com/H-EmbodVis/HERMESV2"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/r3dpa",
+      "clone_present": true,
+      "config_files": [
+        "configs/eval/ablations/r3dpa.yaml",
+        "configs/kitti.yaml",
+        "configs/kitti_logscale.yaml",
+        "configs/l1_lpips_kl_gan.yaml",
+        "environment.yml"
+      ],
+      "dataset_signals": [
+        "KITTI-360",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "environment.yml",
+        "eval/modules/chamfer2D/setup.py",
+        "eval/modules/chamfer3D/setup.py",
+        "eval/modules/emd/setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "eval/eval_utils.py",
+        "evaluate.py"
+      ],
+      "framework_name": "R3DPACompat",
+      "head_revision": "aa08e6df026c",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "R3DPA",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "Valeo.ai",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "scripts/train_e2e.sh",
+        "scripts/train_ldm_only.sh",
+        "scripts/train_vae_align.sh",
+        "train_ae_only.py",
+        "train_ldm_only.py",
+        "train_repae.py"
+      ],
+      "upstream_url": "https://github.com/valeoai/R3DPA"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/simscale",
+      "clone_present": true,
+      "config_files": [
+        ".isort.cfg",
+        ".pre-commit-config.yaml",
+        "environment.yml",
+        "navsim/planning/script/config/common/default_common.yaml",
+        "navsim/planning/script/config/common/default_dataset_paths.yaml",
+        "navsim/planning/script/config/common/default_evaluation.yaml",
+        "navsim/planning/script/config/metric_caching/default_metric_caching.yaml",
+        "navsim/planning/script/config/pdm_scoring/ddp.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_create_submission_pickle.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_merge_submission_pickles.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_pdm_score.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_pdm_score_from_submission.yaml"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "environment.yml",
+        "requirements.txt",
+        "setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "navsim/planning/scenario_builder/navsim_scenario.py",
+        "navsim/planning/scenario_builder/navsim_scenario_utils.py",
+        "navsim/planning/script/config/common/default_evaluation.yaml",
+        "navsim/planning/simulation/observation/navsim_idm/navsim_idm_agent_manager.py",
+        "navsim/planning/simulation/observation/navsim_idm/navsim_idm_agents_builder.py",
+        "navsim/planning/simulation/observation/navsim_idm_agents.py",
+        "navsim/traffic_agents_policies/navsim_IDM_traffic_agents.py",
+        "scripts/evaluation_navhard/run_diffusiondrive_evaluation.sh",
+        "scripts/evaluation_navhard/run_diffusiondrive_evaluation_syn.sh",
+        "scripts/evaluation_navhard/run_gtrs_dense_evaluation.sh"
+      ],
+      "framework_name": "SimScalePlanner",
+      "head_revision": "95ffa577740b",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "SimScale",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "OpenDriveLab / CASIA / HKU / Xiaomi EV",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "download/download_navtrain_aws.sh",
+        "navsim/planning/script/config/training/competition_train_val_test_log_split.yaml",
+        "navsim/planning/script/config/training/competition_training.yaml",
+        "navsim/planning/script/config/training/default_train_val_test_log_split.yaml",
+        "navsim/planning/script/config/training/default_training.yaml",
+        "navsim/planning/script/config/training/tiny_train_val.yaml",
+        "navsim/planning/script/config/training/tiny_training.yaml",
+        "navsim/planning/script/run_training_dense.py",
+        "navsim/planning/script/run_training_diffusiondrive.py",
+        "navsim/planning/script/run_training_transfuser.py"
+      ],
+      "upstream_url": "https://github.com/OpenDriveLab/SimScale"
+    },
+    {
+      "blockers": [
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/rad",
+      "clone_present": true,
+      "config_files": [
+        "assets/test.yaml"
+      ],
+      "dataset_signals": [
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "RAD2Compat",
+      "head_revision": "fa2b52fe3b40",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "RAD-2",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "HUST / Horizon Robotics",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/hustvl/RAD"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/dvgt",
+      "clone_present": true,
+      "config_files": [
+        "configs/_base_/default_dataset.yaml",
+        "configs/_base_/default_log.yaml",
+        "configs/_base_/default_runtime.yaml",
+        "configs/eval/cut3r/geometry.yaml",
+        "configs/eval/dvgt1/geometry.yaml",
+        "configs/eval/dvgt1/geometry_demo_data.yaml",
+        "configs/eval/dvgt2/closed_loop_default.yaml",
+        "configs/eval/dvgt2/closed_loop_default_finetune_navtrain.yaml",
+        "configs/eval/dvgt2/closed_loop_default_mlp_head.yaml",
+        "configs/eval/dvgt2/closed_loop_test_gt.yaml",
+        "configs/eval/dvgt2/geometry_default.yaml",
+        "configs/eval/dvgt2/geometry_default_mlp_head.yaml"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "Bench2Drive",
+        "KITTI-360",
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "requirements.txt",
+        "third_party/CUT3R/requirements.txt",
+        "third_party/MoGe/pyproject.toml",
+        "third_party/MoGe/requirements.txt",
+        "third_party/navsim_v1_1/environment.yml",
+        "third_party/navsim_v1_1/requirements.txt",
+        "third_party/navsim_v1_1/setup.py",
+        "third_party/navsim_v2_2/environment.yml"
+      ],
+      "evaluation_entrypoints": [
+        "docs/eval.md",
+        "third_party/MoGe/configs/eval/all_benchmarks.json",
+        "third_party/MoGe/moge/scripts/eval_baseline.py",
+        "third_party/navsim_v1_1/navsim/planning/scenario_builder/navsim_scenario.py",
+        "third_party/navsim_v1_1/navsim/planning/scenario_builder/navsim_scenario_utils.py",
+        "tools/data_process/dataloaders/navsim_loader.py",
+        "tools/data_process/dataloaders/waymo_loader.py",
+        "tools/data_process/filter_data/evaluate.py",
+        "tools/data_process/preprocess/waymo.py",
+        "tools/eval.py"
+      ],
+      "framework_name": "DVGT2Compat",
+      "head_revision": "a75fb3cdc727",
+      "inference_entrypoints": [
+        "demo_viser.py",
+        "third_party/CUT3R/demo.py",
+        "third_party/CUT3R/demo_ga.py",
+        "third_party/CUT3R/src/dust3r/inference.py",
+        "third_party/MoGe/moge/scripts/infer.py",
+        "third_party/MoGe/moge/scripts/infer_baseline.py",
+        "third_party/MoGe/moge/scripts/infer_panorama.py",
+        "third_party/vggt/dependency/track_modules/base_track_predictor.py",
+        "third_party/vggt/dependency/track_predict.py",
+        "third_party/vggt/heads/track_modules/base_track_predictor.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "DVGT-2",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Academic open-source",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "docs/train.md",
+        "third_party/CUT3R/src/train.py",
+        "third_party/MoGe/moge/scripts/train.py",
+        "third_party/navsim_v1_1/download/download_navtrain.sh",
+        "third_party/navsim_v1_1/download/download_trainval.sh",
+        "third_party/navsim_v1_1/navsim/planning/script/run_training.py",
+        "third_party/navsim_v1_1/scripts/training/run_ego_mlp_agent_training.sh",
+        "third_party/navsim_v1_1/scripts/training/run_transfuser_training.sh",
+        "tools/data_process/postprocess/openscene_concat_train_data.py",
+        "tools/train.py"
+      ],
+      "upstream_url": "https://github.com/wzzheng/DVGT"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/alpamayo",
+      "clone_present": true,
+      "config_files": [
+        "finetune/rl/hydra_configs/alpamayo1_5_rvla_rl_pai.yaml",
+        "finetune/rl/hydra_configs/alpamayo1_rvla_rl_pai.yaml",
+        "finetune/rl/toml/alpamayo_rvla_rl_local_test.toml",
+        "finetune/sft/configs/deepspeed/zero2.json",
+        "finetune/sft/configs/models/ar1_base.yaml",
+        "finetune/sft/configs/models/ar1_expert.yaml",
+        "finetune/sft/configs/sft_base.yaml",
+        "finetune/sft/configs/sft_stage1.yaml",
+        "finetune/sft/configs/sft_stage2.yaml",
+        "finetune/sft/configs/vla_processor.yaml",
+        "finetune/sft/configs/wandb/default.yaml",
+        "pyproject.toml"
+      ],
+      "dataset_signals": [
+        "Waymo E2E/WOD-E2E"
+      ],
+      "dependency_files": [
+        "pyproject.toml"
+      ],
+      "evaluation_entrypoints": [
+        "finetune/sft/evaluate_hf.py"
+      ],
+      "framework_name": "AlpamayoReasoningCompat",
+      "head_revision": "1cba38cabffb",
+      "inference_entrypoints": [
+        "src/alpamayo_r1/test_inference.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "Alpamayo 1",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "NVIDIA",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "docs/FINETUNE_SFT.md",
+        "finetune/rl/base_trainer.py",
+        "finetune/rl/models/reasoning_vla/alpamayo_cosmos_rl_post_training_entry.py",
+        "finetune/sft/configs/sft_base.yaml",
+        "finetune/sft/configs/sft_stage1.yaml",
+        "finetune/sft/configs/sft_stage2.yaml",
+        "finetune/sft/models/sft_alpamayo_r1.py",
+        "finetune/sft/models/sft_base_model.py",
+        "finetune/sft/train_hf.py",
+        "finetune/sft/trainer.py"
+      ],
+      "upstream_url": "https://github.com/NVlabs/alpamayo"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/lightvla",
+      "clone_present": true,
+      "config_files": [
+        "pyproject.toml"
+      ],
+      "dataset_signals": [
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "pyproject.toml"
+      ],
+      "evaluation_entrypoints": [
+        "eval_libero.sh",
+        "experiments/robot/libero/run_libero_eval.py"
+      ],
+      "framework_name": "LightVLACompat",
+      "head_revision": "a4680fda5ffe",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE",
+        "LICENSE_OpenVLA-OFT"
+      ],
+      "name": "LightVLA",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Li Auto AD",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "prismatic/training/train_utils.py",
+        "train_libero.sh",
+        "vla-scripts/finetune.py",
+        "vla-scripts/train.py"
+      ],
+      "upstream_url": "https://github.com/LiAutoAD/LightVLA"
+    },
+    {
+      "blockers": [
+        "no_starvla_framework_mapping",
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/li-dive",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "Argoverse 2",
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": null,
+      "head_revision": "a904d38d2331",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "DIVE",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Li Auto AD / HIT Shenzhen / Tsinghua / Westlake / NUS",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/LiAutoAD/DIVE"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/statetransformer",
+      "clone_present": true,
+      "config_files": [
+        "LiAuto/lidata_example.json",
+        "nuplan_simulation/metric_aggregator/closed_loop_nonreactive_agents_weighted_average.yaml",
+        "nuplan_simulation/metric_aggregator/closed_loop_reactive_agents_weighted_average.yaml",
+        "nuplan_simulation/metric_aggregator/default_weighted_average.yaml",
+        "nuplan_simulation/metric_aggregator/open_loop_boxes_weighted_average.yaml",
+        "nuplan_simulation/test14_hard.yaml",
+        "nuplan_simulation/test_all_scenario.yaml",
+        "nuplan_simulation/test_all_scenario_10000.yaml",
+        "nuplan_simulation/test_split_200.yaml",
+        "nuplan_simulation/test_split_4.yaml",
+        "nuplan_simulation/train150k_split.yaml",
+        "nuplan_simulation/val14_split.yaml"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "accuracy/requirements.txt",
+        "f1/requirements.txt",
+        "precision/requirements.txt",
+        "recall/requirements.txt",
+        "requirements.txt",
+        "setup.py",
+        "visualization/requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "dataset_gen/DataLoaderWaymo.py",
+        "split_scenario_waymo.py",
+        "transformer4planning/models/encoder/waymo_vector_encoder.py",
+        "transformer4planning/preprocess/waymo_vectorize.py",
+        "transformer4planning/utils/waymo_utils.py",
+        "waymo_generation.py"
+      ],
+      "framework_name": "StateTransformerPlanner",
+      "head_revision": "51e068b41626",
+      "inference_entrypoints": [
+        "tuplan_garage/planning/training/modeling/metrics/prediction_metrics.py"
+      ],
+      "license_files": [],
+      "name": "StateTransformer-2",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "Tsinghua MARS Lab / Li Auto AD",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "nuplan_simulation/train150k_split.yaml",
+        "transformer4planning/trainer.py",
+        "tuplan_garage/planning/script/experiments/training/training_gc_pgp_model.yaml",
+        "tuplan_garage/planning/script/experiments/training/training_pdm_offset_model.yaml",
+        "tuplan_garage/planning/script/experiments/training/training_pdm_offset_origin_model.yaml",
+        "tuplan_garage/planning/script/experiments/training/training_pdm_open_model.yaml",
+        "tuplan_garage/planning/script/experiments/training/training_pdm_ref_offset_model.yaml",
+        "tuplan_garage/scripts/run_training.sh",
+        "tuplan_garage/scripts/run_training_origin.sh",
+        "tuplan_garage/scripts/run_training_ref.sh"
+      ],
+      "upstream_url": "https://github.com/Tsinghua-MARS-Lab/StateTransformer"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/cowvla",
+      "clone_present": true,
+      "config_files": [
+        "configs/moe_fast_video.json",
+        "configs/moe_fast_video_pretrain.json",
+        "configs/normalizer_bridge/norm_stats.json",
+        "configs/normalizer_libero/norm_stats.json",
+        "pretrain/fast/processor_config.json",
+        "pretrain/fast/special_tokens_map.json",
+        "pretrain/fast/tokenizer.json",
+        "pretrain/fast/tokenizer_config.json",
+        "pretrain/fast_bridge_t5_s50/processor_config.json",
+        "pretrain/fast_bridge_t5_s50/special_tokens_map.json",
+        "pretrain/fast_bridge_t5_s50/tokenizer.json",
+        "pretrain/fast_bridge_t5_s50/tokenizer_config.json"
+      ],
+      "dataset_signals": [],
+      "dependency_files": [
+        "reference/Emu3/requirements.txt",
+        "reference/RoboVLMs/SimplerEnv/ManiSkill2_real2sim/pyproject.toml",
+        "reference/RoboVLMs/SimplerEnv/ManiSkill2_real2sim/requirements.txt",
+        "reference/RoboVLMs/SimplerEnv/ManiSkill2_real2sim/setup.py",
+        "reference/RoboVLMs/SimplerEnv/pyproject.toml",
+        "reference/RoboVLMs/SimplerEnv/requirements_full_install.txt",
+        "reference/RoboVLMs/SimplerEnv/setup.py",
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "third_party/RoboVLMs/eval/calvin/eval_ckpts.py",
+        "third_party/RoboVLMs/eval/calvin/eval_ckpts_test.py",
+        "third_party/RoboVLMs/eval/calvin/eval_utils.py",
+        "third_party/RoboVLMs/eval/calvin/evaluate_ddp-v2.py",
+        "third_party/RoboVLMs/eval/simpler/eval_ckpts_bridge.py",
+        "third_party/RoboVLMs/eval/simpler/eval_ckpts_google_robot.py",
+        "third_party/RoboVLMs/eval/simpler/maniskill2_evaluator.py",
+        "third_party/RoboVLMs/robovlms/utils/eval_utils.py",
+        "third_party/RoboVLMs/scripts/run_eval_raw_ddp_torchrun.sh",
+        "third_party/RoboVLMs/scripts/run_eval_raw_ddp_torchrun_test.sh"
+      ],
+      "framework_name": "CoWVLACompat",
+      "head_revision": "3c7e07f883b7",
+      "inference_entrypoints": [
+        "reference/Emu3/gradio_demo.py",
+        "reference/Emu3/replicate_demo/predict_chat.py",
+        "reference/Emu3/replicate_demo/predict_gen.py",
+        "reference/RoboVLMs/SimplerEnv/simpler_env/main_inference.py",
+        "reference/RoboVLMs/SimplerEnv/simpler_env/simple_inference_visual_matching_prepackaged_envs.py",
+        "reference/RoboVLMs/eval/simpler/main_inference_emu.py",
+        "third_party/RoboVLMs/eval/simpler/main_inference.py",
+        "vidtwin/scripts/inference_reconstruct.py"
+      ],
+      "license_files": [],
+      "name": "CoWVLA",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "CVPR 2026 open-source",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "third_party/RoboVLMs/configs/calvin_finetune/finetune_flamingo_mpt_3b_ws-8_act-10_lstm_calvin.json",
+        "third_party/RoboVLMs/configs/calvin_finetune/finetune_kosmos_cont-lstm-post_full-ft_text_vision_wd-0_use-hand_ws-16_act-10.json",
+        "third_party/RoboVLMs/configs/calvin_finetune/finetune_kosmos_cont-lstm-post_full-ft_text_vision_wd-0_ws-8_act-10.json",
+        "third_party/RoboVLMs/configs/calvin_finetune/finetune_llava-mpt-7b_cont-lstm-post_ful_ft_wd=0_hist-8_act-10.json",
+        "third_party/RoboVLMs/configs/calvin_finetune/finetune_moondream_cont-all-lstm-post_full-ft_text_vision_wd=0_ws-8_act-10.json",
+        "third_party/RoboVLMs/robovlms/train/base_trainer.py",
+        "third_party/RoboVLMs/robovlms/train/train_utils.py",
+        "third_party/RoboVLMs/robovlms/utils/dist_train.py",
+        "tools/pickle_gen/world_model_pretrain.py",
+        "tools/pickle_gen/world_model_pretrain_multi.py"
+      ],
+      "upstream_url": "https://github.com/fx-hit/CoWVLA"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/li-drivevlm",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "LiDriveVLMCompat",
+      "head_revision": "f5dcc1891b84",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "DriveVLM",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Li Auto AD",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/LiAutoAD/DriveVLM"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_training_entrypoint"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/li-recondreamer",
+      "clone_present": true,
+      "config_files": [
+        "configs/recondreamer.yaml",
+        "configs/street_gaussians.yaml",
+        "submodules/diff-gaussian-rasterization/third_party/glm/.appveyor.yml",
+        "submodules/diff-gaussian-rasterization/third_party/glm/.travis.yml"
+      ],
+      "dataset_signals": [
+        "KITTI-360",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "requirements.txt",
+        "submodules/diff-gaussian-rasterization/setup.py",
+        "submodules/simple-knn/setup.py",
+        "submodules/simple-waymo-open-dataset-reader/examples/requirements.txt",
+        "submodules/simple-waymo-open-dataset-reader/setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "lib/utils/waymo_utils.py"
+      ],
+      "framework_name": "LiReconDreamerCompat",
+      "head_revision": "022ef18f242b",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "ReconDreamer",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Li Auto AD",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/LiAutoAD/ReconDreamer"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/li-drivedreamer4d",
+      "clone_present": true,
+      "config_files": [
+        "configs/pvg_example/pvg_change_lane.yaml",
+        "exp/pvg_example/005/config.yaml",
+        "submodules/nvdiffrast/docker/10_nvidia.json",
+        "submodules/smplx/config_files/smpl2smplh.yaml",
+        "submodules/smplx/config_files/smpl2smplx.yaml",
+        "submodules/smplx/config_files/smplh2smpl.yaml",
+        "submodules/smplx/config_files/smplh2smplx.yaml",
+        "submodules/smplx/config_files/smplh2smplx_as.yaml",
+        "submodules/smplx/config_files/smplh2smplx_onepose.yaml",
+        "submodules/smplx/config_files/smplx2smpl.yaml",
+        "submodules/smplx/config_files/smplx2smplh.yaml"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "KITTI-360",
+        "PandaSet",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "requirements.txt",
+        "submodules/gsplat-1.3.0/docs/requirements.txt",
+        "submodules/gsplat-1.3.0/examples/requirements.txt",
+        "submodules/gsplat-1.3.0/setup.py",
+        "submodules/nvdiffrast/setup.py",
+        "submodules/smplx/requirements.txt",
+        "submodules/smplx/setup.py",
+        "submodules/smplx/transfer_model/requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "submodules/gsplat-1.3.0/docs/source/tests/eval.rst",
+        "tools/eval.py",
+        "utils/metrics/NTL-IoU/IOUEval.py"
+      ],
+      "framework_name": "LiDriveDreamer4DCompat",
+      "head_revision": "81c37ca31274",
+      "inference_entrypoints": [
+        "submodules/smplx/examples/demo.py",
+        "submodules/smplx/examples/demo_layers.py"
+      ],
+      "license_files": [],
+      "name": "DriveDreamer4D",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "Li Auto AD",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "submodules/gsplat-1.3.0/examples/simple_trainer.py"
+      ],
+      "upstream_url": "https://github.com/LiAutoAD/DriveDreamer4D"
+    },
+    {
+      "blockers": [
+        "no_starvla_framework_mapping",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/drivedreamer-policy",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": null,
+      "head_revision": "6c1609bc6b17",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "DriveDreamer-Policy",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Li Auto / academic open-source",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/youngzhou1999/DriveDreamer-Policy"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/li-gaussianad",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "LiGaussianADCompat",
+      "head_revision": "2ae318cbe1cd",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "GaussianAD",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Li Auto AD",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/LiAutoAD/GaussianAD"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/li-geodrive",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "LiGeoDriveCompat",
+      "head_revision": "9254cbac7c45",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "GeoDrive",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Li Auto AD / Peking University / UC Berkeley",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/LiAutoAD/GeoDrive"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/evolvedrivevla",
+      "clone_present": true,
+      "config_files": [
+        "environment.yml"
+      ],
+      "dataset_signals": [
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "environment.yml"
+      ],
+      "evaluation_entrypoints": [
+        "eval_planning/evaluation/evaluation.py"
+      ],
+      "framework_name": "EvoDriveVLACompat",
+      "head_revision": "23d3018f42f4",
+      "inference_entrypoints": [
+        "inference_scripts/infer_multi.py"
+      ],
+      "license_files": [],
+      "name": "EvoDriveVLA",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "Peking University / XPENG",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "model/qwen-vl-finetune/scripts/sft.sh",
+        "model/qwen-vl-finetune/scripts/sft_32b.sh",
+        "model/qwen-vl-finetune/scripts/sft_7b.sh",
+        "qwenvl/train/train_qwen_kd.py",
+        "qwenvl/train/trainer.py"
+      ],
+      "upstream_url": "https://github.com/hey-cjj/EvoDriveVLA"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/autodrive-r2",
+      "clone_present": true,
+      "config_files": [
+        "AData/nuscenes_test.json",
+        "AData/rl.json",
+        "AData/sft.json",
+        "AData/sft_cot.json",
+        "AData/waymo_test.json",
+        "src/qwen-vl-utils/pyproject.toml",
+        "src/r1-v/configs/ddp.yaml",
+        "src/r1-v/configs/qwen2vl_sft_config.yaml",
+        "src/r1-v/configs/zero2.yaml",
+        "src/r1-v/configs/zero3.yaml",
+        "src/r1-v/eval_results/empty.json",
+        "src/r1-v/local_scripts/zero1_no_optimizer.json"
+      ],
+      "dataset_signals": [
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "requirements.txt",
+        "src/qwen-vl-utils/pyproject.toml",
+        "src/qwen-vl-utils/requirements-dev.lock",
+        "src/qwen-vl-utils/requirements.lock",
+        "src/r1-v/setup.cfg",
+        "src/r1-v/setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "AData/nuscenes_test.json",
+        "AData/waymo_test.json",
+        "AScripts/eval_nuscene.py",
+        "AScripts/eval_waymo.py",
+        "src/r1-v/local_scripts/lmms_eval_qwen2vl.sh",
+        "src/r1-v/src/open_r1/evaluate.py"
+      ],
+      "framework_name": "AutoDriveR2Compat",
+      "head_revision": "928d951abd31",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "AutoDrive-R2",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "AMAP-ML / Alibaba / XJTU",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "AData/sft.json",
+        "AData/sft_cot.json",
+        "src/r1-v/configs/qwen2vl_sft_config.yaml",
+        "src/r1-v/local_scripts/train_aria_moe.sh",
+        "src/r1-v/local_scripts/train_qwen2_vl.sh",
+        "src/r1-v/src/open_r1/sft_video_final.py",
+        "src/r1-v/src/open_r1/trainer/grpo_trainer.py",
+        "src/r1-v/src/open_r1/trainer/vllm_grpo_trainer_modified.py",
+        "src/scripts/run_sft_video_7B_6k.sh"
+      ],
+      "upstream_url": "https://github.com/AMAP-ML/AutoDrive-R2"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/fsdrive",
+      "clone_present": true,
+      "config_files": [
+        "LLaMA-Factory/.pre-commit-config.yaml",
+        "LLaMA-Factory/docker/docker-cuda/docker-compose.yml",
+        "LLaMA-Factory/docker/docker-npu/docker-compose.yml",
+        "LLaMA-Factory/docker/docker-rocm/docker-compose.yml",
+        "LLaMA-Factory/evaluation/ceval/mapping.json",
+        "LLaMA-Factory/evaluation/cmmlu/mapping.json",
+        "LLaMA-Factory/evaluation/mmlu/mapping.json",
+        "LLaMA-Factory/examples/accelerate/fsdp_config.yaml",
+        "LLaMA-Factory/examples/deepspeed/ds_z0_config.json",
+        "LLaMA-Factory/examples/deepspeed/ds_z2_config.json",
+        "LLaMA-Factory/examples/deepspeed/ds_z2_offload_config.json",
+        "LLaMA-Factory/examples/deepspeed/ds_z3_config.json"
+      ],
+      "dataset_signals": [
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "LLaMA-Factory/pyproject.toml",
+        "LLaMA-Factory/requirements.txt",
+        "LLaMA-Factory/setup.py",
+        "MoVQGAN/requirements.txt",
+        "MoVQGAN/setup.py",
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "LLaMA-Factory/evaluation/ceval/ceval.py",
+        "LLaMA-Factory/examples/train_lora/llama3_lora_eval.yaml",
+        "LLaMA-Factory/src/llamafactory/eval/evaluator.py",
+        "LLaMA-Factory/src/llamafactory/hparams/evaluation_args.py",
+        "LLaMA-Factory/src/llamafactory/webui/components/eval.py",
+        "LLaMA-Factory/tests/eval/test_eval_template.py",
+        "tools/evaluation/evaluation.py"
+      ],
+      "framework_name": "FSDriveCompat",
+      "head_revision": "7e95702d0bc8",
+      "inference_entrypoints": [
+        "LLaMA-Factory/examples/extras/nlg_eval/llama3_lora_predict.yaml",
+        "LLaMA-Factory/scripts/vllm_infer.py",
+        "LLaMA-Factory/src/llamafactory/webui/components/infer.py"
+      ],
+      "license_files": [],
+      "name": "FSDrive",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "XJTU / AMAP / Alibaba DAMO",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "LLaMA-Factory/examples/train_lora/llama3_lora_pretrain.yaml",
+        "LLaMA-Factory/examples/train_lora/llama3_lora_sft.yaml",
+        "LLaMA-Factory/examples/train_lora/llama3_lora_sft_ds3.yaml",
+        "LLaMA-Factory/examples/train_qlora/llama3_lora_sft_aqlm.yaml",
+        "LLaMA-Factory/examples/train_qlora/llama3_lora_sft_awq.yaml",
+        "LLaMA-Factory/examples/train_qlora/llama3_lora_sft_bnb_npu.yaml",
+        "LLaMA-Factory/examples/train_qlora/llama3_lora_sft_gptq.yaml",
+        "LLaMA-Factory/examples/train_qlora/llama3_lora_sft_otfq.yaml",
+        "LLaMA-Factory/tests/e2e/test_train.py",
+        "LLaMA-Factory/tests/train/test_sft_trainer.py"
+      ],
+      "upstream_url": "https://github.com/MIV-XJTU/FSDrive"
+    },
+    {
+      "blockers": [
+        "missing_dependency_manifest",
+        "missing_training_entrypoint"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/knowval",
+      "clone_present": true,
+      "config_files": [
+        "knowval_retrieval/examples/perception_case_crosswalk.json",
+        "knowval_retrieval/examples/traffic_law_sample_kg.json"
+      ],
+      "dataset_signals": [],
+      "dependency_files": [],
+      "evaluation_entrypoints": [
+        "docs/RETRIEVAL.md",
+        "scripts/evaluate_public_release.py",
+        "scripts/test_knowval_retrieval.py"
+      ],
+      "framework_name": "KnowValCompat",
+      "head_revision": "c78c1003967f",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "KnowVal",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Peking University VDIG",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/VDIGPKU/KnowVal"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/senna",
+      "clone_present": true,
+      "config_files": [
+        "llava/zero2.json",
+        "llava/zero3.json",
+        "llava_next/pyproject.toml"
+      ],
+      "dataset_signals": [
+        "KITTI-360",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "llava_next/pyproject.toml",
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "eval_tools/senna_plan_cmd_eval_multi_img.py",
+        "eval_tools/senna_plan_cmd_eval_multi_img.sh",
+        "llava_next/scripts/video/eval/activitynet_eval.sh",
+        "llava_next/scripts/video/eval/video_chatgpt_benchmark_eval_shard.sh",
+        "llava_next/scripts/video/eval/video_detail_description_eval_only.sh",
+        "llava_next/scripts/video/eval/video_detail_description_eval_shard.sh"
+      ],
+      "framework_name": "SennaCompat",
+      "head_revision": "cddce26164ca",
+      "inference_entrypoints": [
+        "llava_next/playground/demo/video_demo.py",
+        "llava_next/scripts/video/demo/video_demo.sh"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "Senna",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "HUST / Horizon Robotics",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "llava/llava_trainer.py",
+        "llava/senna/senna_llava_trainer.py",
+        "llava/senna/train_senna_llava_laion_pretrain.py",
+        "llava/senna/train_senna_llava_multi_img.py",
+        "llava/train.py",
+        "train_tools/pretrain_senna_llava.sh",
+        "train_tools/train_senna_llava.sh",
+        "train_tools/train_senna_llava_lora.sh"
+      ],
+      "upstream_url": "https://github.com/hustvl/Senna"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/wisead",
+      "clone_present": true,
+      "config_files": [
+        "scripts/deepspeed/zero2.json",
+        "scripts/deepspeed/zero3.json"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "Waymo E2E/WOD-E2E"
+      ],
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "eval/LingoQA/benchmark/evaluate.py",
+        "eval/LingoQA/eval_lingoqa.sh",
+        "eval/LingoQA/eval_metric.py"
+      ],
+      "framework_name": "WiseADCompat",
+      "head_revision": "4e4a8560057c",
+      "inference_entrypoints": [
+        "eval/LingoQA/benchmark/demo.py",
+        "eval/LingoQA/run_inference.py",
+        "run_infer.py",
+        "run_inference.py",
+        "scripts/inference.py"
+      ],
+      "license_files": [],
+      "name": "WiseAD",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "Nanyang Technological University / Zhejiang University",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "mobilevlm/train/train.py",
+        "mobilevlm/train/train_mem.py",
+        "mobilevlm/train/trainer.py",
+        "train.sh"
+      ],
+      "upstream_url": "https://github.com/wyddmw/WiseAD"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/drive-jepa",
+      "clone_present": true,
+      "config_files": [
+        "navsim_v1/vjepa2/configs/eval/vitg-384/coin.yaml",
+        "navsim_v1/vjepa2/configs/eval/vitg-384/diving48.yaml",
+        "navsim_v1/vjepa2/configs/eval/vitg-384/ek100.yaml",
+        "navsim_v1/vjepa2/configs/eval/vitg-384/in1k.yaml",
+        "navsim_v1/vjepa2/configs/eval/vitg-384/jester.yaml",
+        "navsim_v1/vjepa2/configs/eval/vitg-384/k400.yaml",
+        "navsim_v1/vjepa2/configs/eval/vitg-384/ssv2.yaml",
+        "navsim_v1/vjepa2/configs/eval/vitl/coin.yaml",
+        "navsim_v1/vjepa2/configs/eval/vitl/diving48.yaml",
+        "navsim_v1/vjepa2/configs/eval/vitl/ek100.yaml",
+        "navsim_v1/vjepa2/configs/eval/vitl/in1k.yaml",
+        "navsim_v1/vjepa2/configs/eval/vitl/jester.yaml"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "NAVSIM/OpenScene",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "navsim_v1/setup.py",
+        "navsim_v1/vjepa2/pyproject.toml",
+        "navsim_v1/vjepa2/requirements-test.txt",
+        "navsim_v1/vjepa2/requirements.txt",
+        "navsim_v1/vjepa2/setup.py",
+        "navsim_v2/setup.py",
+        "navsim_v2/vjepa2/pyproject.toml",
+        "navsim_v2/vjepa2/requirements-test.txt"
+      ],
+      "evaluation_entrypoints": [
+        "navsim_v1/navsim/agents/drive_jepa_perception_based/score_module/compute_navsim_score.py",
+        "navsim_v1/navsim/agents/pad/navsim_config.py",
+        "navsim_v1/navsim/agents/pad/score_module/compute_navsim_score.py",
+        "navsim_v1/navsim/planning/scenario_builder/navsim_scenario.py",
+        "navsim_v1/navsim/planning/scenario_builder/navsim_scenario_utils.py",
+        "navsim_v1/scripts/evaluation/eval_drive_jepa_perception_based.sh",
+        "navsim_v1/scripts/evaluation/eval_drive_jepa_perception_free.sh",
+        "navsim_v1/vjepa2/evals/action_anticipation_frozen/eval.py",
+        "navsim_v1/vjepa2/evals/image_classification_frozen/eval.py",
+        "navsim_v1/vjepa2/evals/video_classification_frozen/eval.py"
+      ],
+      "framework_name": "DriveJEPAPlanner",
+      "head_revision": "e21f47410b4d",
+      "inference_entrypoints": [
+        "navsim_v1/vjepa2/evals/action_anticipation_frozen/modelcustom/vit_encoder_predictor_concat_ar.py",
+        "navsim_v1/vjepa2/notebooks/vjepa2_demo.py",
+        "navsim_v1/vjepa2/src/models/ac_predictor.py",
+        "navsim_v1/vjepa2/src/models/predictor.py",
+        "navsim_v1/vjepa2/tests/models/test_predictor.py",
+        "navsim_v2/vjepa2/evals/action_anticipation_frozen/modelcustom/vit_encoder_predictor_concat_ar.py",
+        "navsim_v2/vjepa2/notebooks/vjepa2_demo.py",
+        "navsim_v2/vjepa2/src/models/ac_predictor.py",
+        "navsim_v2/vjepa2/src/models/predictor.py",
+        "navsim_v2/vjepa2/tests/models/test_predictor.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "Drive-JEPA",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "academic open-source",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "navsim_v1/navsim/agents/drive_jepa_perception_based/score_module/train_pdm_scorer.py",
+        "navsim_v1/navsim/agents/pad/score_module/train_pdm_scorer.py",
+        "navsim_v1/navsim/planning/metric_caching/train_cache_processor.py",
+        "navsim_v1/navsim/planning/metric_caching/train_caching.py",
+        "navsim_v1/navsim/planning/metric_caching/train_metric_chache.py",
+        "navsim_v1/navsim/planning/script/run_b2d_training.py",
+        "navsim_v1/navsim/planning/script/run_train_metric_caching.py",
+        "navsim_v1/navsim/planning/script/run_training.py",
+        "navsim_v1/navsim/planning/script/run_training_no_log.py",
+        "navsim_v1/vjepa2/app/vjepa_droid/train.py"
+      ],
+      "upstream_url": "https://github.com/linhanwang/Drive-JEPA"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/opendrivevla",
+      "clone_present": true,
+      "config_files": [
+        "llava/model/multimodal_encoder/eva_clip/model_configs/EVA-CLIP-18B.json",
+        "llava/model/multimodal_encoder/eva_clip/model_configs/EVA-CLIP-8B-plus.json",
+        "llava/model/multimodal_encoder/eva_clip/model_configs/EVA-CLIP-8B.json",
+        "llava/model/multimodal_encoder/eva_clip/model_configs/EVA01-CLIP-B-16.json",
+        "llava/model/multimodal_encoder/eva_clip/model_configs/EVA01-CLIP-g-14-plus.json",
+        "llava/model/multimodal_encoder/eva_clip/model_configs/EVA01-CLIP-g-14.json",
+        "llava/model/multimodal_encoder/eva_clip/model_configs/EVA02-CLIP-B-16.json",
+        "llava/model/multimodal_encoder/eva_clip/model_configs/EVA02-CLIP-L-14-336.json",
+        "llava/model/multimodal_encoder/eva_clip/model_configs/EVA02-CLIP-L-14.json",
+        "llava/model/multimodal_encoder/eva_clip/model_configs/EVA02-CLIP-bigE-14-plus.json",
+        "llava/model/multimodal_encoder/eva_clip/model_configs/EVA02-CLIP-bigE-14.json",
+        "llava/model/multimodal_encoder/eva_clip/model_configs/Internal-EVA02-CLIP-10B-14-448.json"
+      ],
+      "dataset_signals": [
+        "KITTI-360",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "pyproject.toml",
+        "third_party/mmcv_1_7_2/requirements.txt",
+        "third_party/mmcv_1_7_2/setup.cfg",
+        "third_party/mmcv_1_7_2/setup.py",
+        "third_party/mmdetection3d_1_0_0rc6/requirements.txt",
+        "third_party/mmdetection3d_1_0_0rc6/setup.cfg",
+        "third_party/mmdetection3d_1_0_0rc6/setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "docs/3_EVAL.md",
+        "drivevla/data_utils/nuscenes_llava_datacollector.py",
+        "drivevla/data_utils/nuscenes_llava_dataset.py",
+        "drivevla/data_utils/nuscenes_llava_distributed_sampler.py",
+        "drivevla/eval_drivevla.py",
+        "drivevla/eval_share/evaluation.py",
+        "projects/mmdet3d_plugin/core/evaluation/eval_hooks.py",
+        "third_party/mmcv_1_7_2/mmcv/runner/hooks/evaluation.py",
+        "third_party/mmcv_1_7_2/tests/test_runner/test_eval_hook.py",
+        "third_party/mmdetection3d_1_0_0rc6/tools/analysis_tools/benchmark.py"
+      ],
+      "framework_name": "OpenDriveVLACompat",
+      "head_revision": "10e8095bc618",
+      "inference_entrypoints": [
+        "drivevla/inference_drivevla.py",
+        "third_party/mmdetection3d_1_0_0rc6/demo/mono_det_demo.py",
+        "third_party/mmdetection3d_1_0_0rc6/demo/multi_modality_demo.py",
+        "third_party/mmdetection3d_1_0_0rc6/demo/pc_seg_demo.py",
+        "third_party/mmdetection3d_1_0_0rc6/demo/pcd_demo.py",
+        "third_party/mmdetection3d_1_0_0rc6/docs/en/demo.md",
+        "third_party/mmdetection3d_1_0_0rc6/docs/zh_cn/demo.md",
+        "third_party/mmdetection3d_1_0_0rc6/mmdet3d/apis/inference.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "OpenDriveVLA",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "DriveVLA",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "projects/mmdet3d_plugin/uniad/apis/mmdet_train.py",
+        "projects/mmdet3d_plugin/uniad/apis/train.py",
+        "third_party/mmcv_1_7_2/examples/train.py",
+        "third_party/mmdetection3d_1_0_0rc6/configs/fcos3d/fcos3d_r101_caffe_fpn_gn-head_dcn_2x8_1x_nus-mono3d_finetune.py",
+        "third_party/mmdetection3d_1_0_0rc6/configs/pgd/pgd_r101_caffe_fpn_gn-head_2x16_1x_nus-mono3d_finetune.py",
+        "third_party/mmdetection3d_1_0_0rc6/mmdet3d/apis/train.py",
+        "third_party/mmdetection3d_1_0_0rc6/mmdet3d/models/dense_heads/train_mixins.py",
+        "third_party/mmdetection3d_1_0_0rc6/tools/dist_train.sh",
+        "third_party/mmdetection3d_1_0_0rc6/tools/slurm_train.sh",
+        "third_party/mmdetection3d_1_0_0rc6/tools/train.py"
+      ],
+      "upstream_url": "https://github.com/DriveVLA/OpenDriveVLA"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/autovla",
+      "clone_present": true,
+      "config_files": [
+        "config/eval/qwen2.5-vl-3B-nusc-sft-eval.yaml",
+        "config/training/qwen2.5-vl-3B-mix-sft.yaml",
+        "config/training/qwen2.5-vl-3B-nuplan-grpo-cot.yaml",
+        "environment.yml",
+        "environment_nusc_preprocess.yml",
+        "navsim/environment.yml"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "environment.yml",
+        "environment_nusc_preprocess.yml",
+        "navsim/environment.yml",
+        "navsim/requirements.txt",
+        "navsim/setup.py",
+        "requirements.txt",
+        "setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "navsim/navsim/planning/scenario_builder/navsim_scenario.py",
+        "navsim/navsim/planning/scenario_builder/navsim_scenario_utils.py",
+        "navsim/scripts/evaluation/run_autovla_agent_pdm_score_evaluation.sh",
+        "navsim/scripts/evaluation/run_cv_pdm_score_evaluation.sh",
+        "navsim/scripts/evaluation/run_ego_mlp_agent_pdm_score_evaluation.sh",
+        "navsim/scripts/evaluation/run_human_agent_pdm_score_evaluation.sh",
+        "tools/eval/nusc_eval.py",
+        "tools/preprocessing/waymo_e2e_image_extraction.py",
+        "tools/visualization/waymo_e2e_traj_project_visualization.py",
+        "tools/visualization/waymo_e2e_visualization.py"
+      ],
+      "framework_name": "AutoVLACompat",
+      "head_revision": "c9c66f330c60",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "AutoVLA",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "UCLA Mobility Lab",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "config/eval/qwen2.5-vl-3B-nusc-sft-eval.yaml",
+        "config/training/qwen2.5-vl-3B-mix-sft.yaml",
+        "dataset_utils/sft_dataset.py",
+        "navsim/download/download_navtrain.sh",
+        "navsim/download/download_trainval.sh",
+        "navsim/navsim/planning/script/run_training.py",
+        "navsim/scripts/training/run_ego_mlp_agent_training.sh",
+        "navsim/scripts/training/run_transfuser_training.sh",
+        "scripts/run_sft.sh",
+        "tools/run_sft.py"
+      ],
+      "upstream_url": "https://github.com/ucla-mobility/AutoVLA"
+    },
+    {
+      "blockers": [
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/last-vla",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "NAVSIM/OpenScene"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "LaSTVLACompat",
+      "head_revision": "20e749bf0988",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "LaST-VLA",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Academic open-source",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/luo-yc17/LaST-VLA"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/uniworldvla",
+      "clone_present": true,
+      "config_files": [
+        "accelerate_configs/1_gpus_deepspeed_zero2.yaml",
+        "accelerate_configs/2_gpus_deepspeed_zero2.yaml",
+        "accelerate_configs/8_gpus_deepspeed_zero2.yaml",
+        "accelerate_configs/auto_gpus_deepspeed_zero2.yaml",
+        "accelerate_configs/multi_nodes/8_gpus_node_0.yaml",
+        "accelerate_configs/multi_nodes/8_gpus_node_1.yaml",
+        "accelerate_configs/multi_nodes/8_gpus_node_2.yaml",
+        "accelerate_configs/multi_nodes/8_gpus_node_3.yaml",
+        "accelerate_configs/multi_nodes/8_gpus_node_4.yaml",
+        "accelerate_configs/multi_nodes/8_gpus_node_5.yaml",
+        "configs/sft_navsim/navsim.yaml",
+        "data_utils/mini_val_annos.json"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "environment.yaml",
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "configs/sft_navsim/navsim.yaml",
+        "models/navsim_token_gen.py",
+        "navsim/planning/scenario_builder/navsim_scenario.py",
+        "navsim/planning/scenario_builder/navsim_scenario_utils.py",
+        "navsim/planning/script/config/common/default_evaluation.yaml",
+        "navsim/traffic_agents_policies/navsim_IDM_traffic_agents.py",
+        "nuscenes_kit/Trj_eval.py",
+        "nuscenes_kit/eval.py",
+        "training/fine-tune_navsim.py",
+        "training/visualization_and_evaluation.py"
+      ],
+      "framework_name": "UniWorldVLACompat",
+      "head_revision": "5963229636a1",
+      "inference_entrypoints": [
+        "nuplan/database/nuplan_db_orm/prediction_construction.py",
+        "nuplan/database/nuplan_db_orm/tests/test_prediction_construction.py",
+        "nuplan/planning/simulation/predictor/abstract_predictor.py",
+        "nuplan/planning/simulation/predictor/log_future_predictor.py",
+        "nuplan/planning/simulation/predictor/predictor_report.py",
+        "nuplan/planning/simulation/predictor/test/mock_abstract_predictor.py",
+        "nuplan/planning/simulation/predictor/test/test_abstract_predictor.py",
+        "nuplan/planning/simulation/predictor/test/test_log_future_predictor.py",
+        "nuplan/planning/simulation/trajectory/predicted_trajectory.py"
+      ],
+      "license_files": [],
+      "name": "UniWorldVLA",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "Logos Robotics Group / Li Auto-associated",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "models/training_utils.py",
+        "navsim/planning/script/config/training/default_train_val_test_log_split.yaml",
+        "navsim/planning/script/config/training/default_training.yaml",
+        "navsim/planning/script/run_training.py",
+        "scripts/finetune/navsim/run_sft_navsim_baseline.sh",
+        "scripts/finetune/navsim/run_sft_navsim_baseline8.sh",
+        "scripts/finetune/navsim/run_sft_navsim_baseline8_local.sh",
+        "scripts/finetune/navsim/run_sft_navsim_baseline8_local_test.sh",
+        "scripts/finetune/navsim/run_sft_navsim_baseline8_local_test_baseline.sh",
+        "training/staged_training_manager.py"
+      ],
+      "upstream_url": "https://github.com/LogosRoboticsGroup/UniWorldVLA"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_dependency_manifest"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/driveworld-vla",
+      "clone_present": true,
+      "config_files": [
+        "navsim/planning/script/config/common/default_common.yaml",
+        "navsim/planning/script/config/common/default_evaluation.yaml",
+        "navsim/planning/script/config/metric_caching/default_metric_caching.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_create_submission_pickle.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_pdm_score.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_pdm_score_from_submission.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_scoring_parameters.yaml",
+        "navsim/planning/script/config/training/default_train_val_test_log_split.yaml",
+        "navsim/planning/script/config/training/default_training.yaml",
+        "navsim/planning/script/config/training/mini.yaml"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [
+        "navsim/planning/scenario_builder/navsim_scenario.py",
+        "navsim/planning/scenario_builder/navsim_scenario_utils.py",
+        "navsim/planning/script/config/common/default_evaluation.yaml",
+        "scripts/evaluation/eval_driveworld_vla.sh",
+        "scripts/evaluation/eval_wote_multinode.sh",
+        "scripts/evaluation/run_cv_pdm_score_evaluation.sh",
+        "scripts/evaluation/run_ego_mlp_agent_pdm_score_evaluation.sh",
+        "scripts/evaluation/run_human_agent_pdm_score_evaluation.sh"
+      ],
+      "framework_name": "DriveWorldVLACompat",
+      "head_revision": "95c387b50dd6",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "DriveWorld-VLA",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "Academic open-source",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "download/download_navtrain.sh",
+        "download/download_trainval.sh",
+        "navsim/planning/script/config/training/default_train_val_test_log_split.yaml",
+        "navsim/planning/script/config/training/default_training.yaml",
+        "navsim/planning/script/run_training.py",
+        "navsim/planning/script/run_training_1.py",
+        "scripts/training/run_ego_mlp_agent_training.sh",
+        "scripts/training/run_transfuser_training.sh"
+      ],
+      "upstream_url": "https://github.com/liulin815/DriveWorld-VLA"
+    },
+    {
+      "blockers": [
+        "missing_training_entrypoint"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/coworld-vla",
+      "clone_present": true,
+      "config_files": [
+        "configs/coworld_inference.yaml",
+        "pyproject.toml"
+      ],
+      "dataset_signals": [
+        "NAVSIM/OpenScene",
+        "nuPlan"
+      ],
+      "dependency_files": [
+        "pyproject.toml",
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "eval/eval_navsim_pdm.py",
+        "eval/navsim_agent.py",
+        "scripts/evaluation/merge_pdm_eval_chunks.py",
+        "scripts/evaluation/run_coworld_navsim_pdm.sh",
+        "scripts/evaluation/run_eval_navsim_pdm_multigpu.sh"
+      ],
+      "framework_name": "CoWorldVLACompat",
+      "head_revision": "9405bee4596a",
+      "inference_entrypoints": [
+        "configs/coworld_inference.yaml",
+        "models/vggt/vggt/dependency/track_modules/base_track_predictor.py",
+        "models/vggt/vggt/dependency/track_predict.py",
+        "models/vggt/vggt/heads/track_modules/base_track_predictor.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "CoWorld-VLA",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "AFARI Research / UESTC",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/AFARI-Research/CoWorld-VLA"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/impromptu-vla",
+      "clone_present": true,
+      "config_files": [
+        "data_raw/waymo_processed_code/waymo/env_backup.yml",
+        "environment.yaml",
+        "neuroncap_evaluation/neurad-studio.yaml",
+        "neuroncap_evaluation/neuro-ncap.yaml",
+        "nuscenes_test.json",
+        "nuscenes_train.json",
+        "train/Qwen2_5-VL/example/3B_full_QA_train_bs8_b2.yaml",
+        "train/utils/deepspeed/ds_z2_config.json",
+        "train/utils/deepspeed/ds_z3_config.json"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "KITTI-360",
+        "NAVSIM/OpenScene",
+        "PandaSet",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "data_qa_generate/dataset_generation/mmdet3d_plugin/ops/setup.py",
+        "data_raw/waymo_processed_code/waymo/requirements.txt",
+        "environment.yaml"
+      ],
+      "evaluation_entrypoints": [
+        "data_qa_generate/nuScenes_qa.py",
+        "data_raw/waymo_processed_code/waymo/download_waymo.sh",
+        "data_raw/waymo_processed_code/waymo/download_waymo_v2.sh",
+        "data_raw/waymo_processed_code/waymo/train_and_eval_multiple.py",
+        "data_raw/waymo_processed_code/waymo/train_multi_and_eval_multiple.py",
+        "data_raw/waymo_processed_code/waymo/waymo_dataset.py",
+        "data_raw/waymo_processed_code/waymo/waymo_filereader.py",
+        "data_raw/waymo_processed_code/waymo_parse_tfrecord_main.py",
+        "nuscenes_test.json",
+        "nuscenes_train.json"
+      ],
+      "framework_name": "ImpromptuVLACompat",
+      "head_revision": "84f0f8516ea7",
+      "inference_entrypoints": [
+        "data_qa_generate/dataset_generation/prompt_stages/prompt_predict_obj.py",
+        "data_raw/waymo_processed_code/waymo/filter_demo.py",
+        "train/inference_scripts/sglang_infer.py",
+        "train/inference_scripts/vllm_infer.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "Impromptu-VLA",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Academic open-source",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "data_qa_generate/dataset_generation/mmdet3d_plugin/apis/mmdet_train.py",
+        "data_qa_generate/dataset_generation/mmdet3d_plugin/apis/train.py",
+        "data_raw/waymo_processed_code/waymo/train.txt",
+        "data_raw/waymo_processed_code/waymo/train_and_eval_multiple.py",
+        "data_raw/waymo_processed_code/waymo/train_multi_and_eval_multiple.py",
+        "nuscenes_train.json",
+        "train/Qwen2_5-VL/example/3B_full_QA_train_bs8_b2.yaml"
+      ],
+      "upstream_url": "https://github.com/ahydchh/Impromptu-VLA"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/chainflow-vla",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "ChainFlowVLACompat",
+      "head_revision": "bb6159a35891",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "ChainFlow-VLA",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "AFARI Research",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/AFARI-Research/ChainFlow-VLA"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/drivemoe",
+      "clone_present": true,
+      "config_files": [
+        "config/eval/DriveMoE/closed_loop.yaml",
+        "config/eval/DriveMoE/open_loop.yaml",
+        "config/eval/DrivePi0/closed_loop.yaml",
+        "config/eval/DrivePi0/open_loop.yaml",
+        "config/statistics/b2d_statistics.json",
+        "config/train/DriveMoE/stage1_closed_loop.yaml",
+        "config/train/DriveMoE/stage2_closed_loop.yaml",
+        "config/train/DrivePi0/closed_loop.yaml.yaml",
+        "docs/drivemoe_base_bf16_seed1.json",
+        "docs/drivemoe_base_bf16_seed2.json",
+        "docs/drivepi_base_bf16.json",
+        "docs/drivepi_base_fp32.json"
+      ],
+      "dataset_signals": [
+        "Bench2Drive"
+      ],
+      "dependency_files": [
+        "pyproject.toml",
+        "script/evaluation/requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "docs/evaluation.md",
+        "src/agent/drivemoe/eval.py",
+        "src/agent/drivepi0/eval.py"
+      ],
+      "framework_name": "DriveMoECompat",
+      "head_revision": "617f70eaf1ed",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "DriveMoE",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "Shanghai Jiao Tong University Thinklab",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "script/training/train_drivemoe_stage1_closed_loop.sh",
+        "script/training/train_drivemoe_stage1_open_loop.sh",
+        "script/training/train_drivemoe_stage2_closed_loop.sh",
+        "script/training/train_drivemoe_stage2_open_loop.sh",
+        "script/training/train_drivepi0_closed_loop.sh",
+        "script/training/train_drivepi0_open_loop.sh",
+        "script/training/train_multinode.sh",
+        "src/agent/drivemoe/train.py",
+        "src/agent/drivepi0/train.py"
+      ],
+      "upstream_url": "https://github.com/Thinklab-SJTU/DriveMoE"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/wam-flow",
+      "clone_present": true,
+      "config_files": [
+        "config/accelerate_config_ds2.yaml",
+        "config/debug.yaml",
+        "config/pretrain.yaml",
+        "config/sft_navsim.yaml",
+        "config/sft_nuscenes.yaml",
+        "navsim/planning/script/config/common/default_common.yaml",
+        "navsim/planning/script/config/common/default_evaluation.yaml",
+        "navsim/planning/script/config/metric_caching/default_metric_caching.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_create_submission_pickle.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_merge_submission_pickles.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_pdm_score.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_pdm_score_from_submission.yaml"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "nuplan-devkit/docs/requirements.in",
+        "nuplan-devkit/docs/requirements.txt",
+        "nuplan-devkit/environment.yml",
+        "nuplan-devkit/environment_submission.yml",
+        "nuplan-devkit/requirements.txt",
+        "nuplan-devkit/requirements_lock.txt",
+        "nuplan-devkit/requirements_submission.txt",
+        "nuplan-devkit/requirements_torch.txt"
+      ],
+      "evaluation_entrypoints": [
+        "config/sft_navsim.yaml",
+        "config/sft_nuscenes.yaml",
+        "fudoki/eval_loop.py",
+        "navsim/planning/scenario_builder/navsim_scenario.py",
+        "navsim/planning/scenario_builder/navsim_scenario_utils.py",
+        "navsim/planning/script/config/common/default_evaluation.yaml",
+        "nuplan-devkit/nuplan/submission/evalai/evalai_interface.py",
+        "nuplan-devkit/nuplan/submission/evalai/test/test_evalai_interface.py",
+        "scripts/evaluation/run_cv_pdm_score_evaluation.sh",
+        "scripts/sft_navsim.sh"
+      ],
+      "framework_name": "WAMFlowPlanner",
+      "head_revision": "2ed9f4dede0d",
+      "inference_entrypoints": [
+        "infer.py",
+        "nuplan-devkit/nuplan/database/nuplan_db_orm/prediction_construction.py",
+        "nuplan-devkit/nuplan/database/nuplan_db_orm/tests/test_prediction_construction.py",
+        "nuplan-devkit/nuplan/planning/simulation/predictor/abstract_predictor.py",
+        "nuplan-devkit/nuplan/planning/simulation/predictor/log_future_predictor.py",
+        "nuplan-devkit/nuplan/planning/simulation/predictor/predictor_report.py",
+        "nuplan-devkit/nuplan/planning/simulation/trajectory/predicted_trajectory.py",
+        "scripts/infer.sh"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "WAM-Flow",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Fudan University Generative Vision",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "config/pretrain.yaml",
+        "config/sft_navsim.yaml",
+        "config/sft_nuscenes.yaml",
+        "navsim/planning/script/config/training/default_train_val_test_log_split.yaml",
+        "navsim/planning/script/config/training/default_training.yaml",
+        "navsim/planning/script/run_training.py",
+        "nuplan-devkit/nuplan/planning/script/run_training.py",
+        "nuplan-devkit/nuplan/planning/script/test/skeleton_test_train.py",
+        "nuplan-devkit/nuplan/planning/training/experiments/training.py",
+        "train.py"
+      ],
+      "upstream_url": "https://github.com/fudan-generative-vision/WAM-Flow"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/wam-diff",
+      "clone_present": true,
+      "config_files": [
+        "envs.yml",
+        "pyproject.toml",
+        "train/pyproject.toml",
+        "train/scripts/zero2.json",
+        "train/scripts/zero2_fused_adamw.json",
+        "train/scripts/zero2_offload.json",
+        "train/scripts/zero3.json",
+        "train/scripts/zero3_offload.json",
+        "train/scripts/zero3pp.json"
+      ],
+      "dataset_signals": [
+        "NAVSIM/OpenScene",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "pyproject.toml",
+        "requirements.txt",
+        "train/pyproject.toml"
+      ],
+      "evaluation_entrypoints": [
+        "train/generate_demo_navsim_moe.py",
+        "train/llava/train/llava_trainer_eval.py"
+      ],
+      "framework_name": "WAMDiffPlanner",
+      "head_revision": "e585afe29811",
+      "inference_entrypoints": [
+        "train/generate_demo_navsim_moe.py"
+      ],
+      "license_files": [],
+      "name": "WAM-Diff",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "Fudan University Generative Vision",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "train/llava/train/llava_trainer.py",
+        "train/llava/train/llava_trainer_eval.py",
+        "train/llava/train/train.py",
+        "train/scripts/llada_v_finetune.sh",
+        "train/trl/trainer/ddpo_trainer.py",
+        "train/trl/trainer/dpo_trainer.py",
+        "train/trl/trainer/iterative_sft_trainer.py",
+        "train/trl/trainer/ppo_trainer.py",
+        "train/trl/trainer/reward_trainer.py",
+        "train/trl/trainer/sft_trainer.py"
+      ],
+      "upstream_url": "https://github.com/fudan-generative-vision/WAM-Diff"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_evaluation_entrypoint"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/corevla",
+      "clone_present": true,
+      "config_files": [
+        "bench2drive_files/Qwen2.5-VL-7B-multiGPU-250712-all.yaml",
+        "bench2drive_files/dpo_part1.json",
+        "bench2drive_files/vlm_config_all.json",
+        "checkpoint/adapter_config.json",
+        "checkpoint/added_tokens.json",
+        "checkpoint/all_results.json",
+        "checkpoint/chat_template.json",
+        "checkpoint/preprocessor_config.json",
+        "checkpoint/special_tokens_map.json",
+        "checkpoint/swanlab_public_config.json",
+        "checkpoint/tokenizer.json",
+        "checkpoint/tokenizer_config.json"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "CoReVLACompat",
+      "head_revision": "155f49399150",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "CoReVLA",
+      "next_action": "bind upstream training/config surface to StarVLA official eval adapter",
+      "organization": "Academic open-source",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [
+        "checkpoint/train_results.json",
+        "checkpoint/trainer_state.json"
+      ],
+      "upstream_url": "https://github.com/FanGShiYuu/CoReVLA"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/simlingo",
+      "clone_present": true,
+      "config_files": [
+        "Bench2Drive/docs/bench2drive_base_1000.json",
+        "Bench2Drive/docs/bench2drive_full+sup_13638.json",
+        "Bench2Drive/docs/bench2drive_mini_10.json",
+        "Bench2Drive/eval.json",
+        "Bench2Drive/leaderboard/docs/_config.yml",
+        "Bench2Drive/leaderboard/team_code/birds_eye_view/endless_all.yaml",
+        "Bench2Drive/pdm_lite_b2d_traj/eval_bench2drive220_0.json",
+        "Bench2Drive/pdm_lite_b2d_traj/eval_bench2drive220_1.json",
+        "Bench2Drive/pdm_lite_b2d_traj/eval_bench2drive220_2.json",
+        "Bench2Drive/pdm_lite_b2d_traj/eval_bench2drive220_3.json",
+        "Bench2Drive/pdm_lite_b2d_traj/merged.json",
+        "Bench2Drive/pdm_lite_b2d_traj/merged_ability.json"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "Bench2Drive/leaderboard/requirements.txt",
+        "Bench2Drive/leaderboard/team_code/requirements.txt",
+        "Bench2Drive/scenario_runner/Docs/requirements.txt",
+        "Bench2Drive/scenario_runner/requirements.txt",
+        "Bench2Drive/scenario_runner/srunner/examples/catalogs/EnvironmentCatalog.xosc",
+        "environment.yaml",
+        "leaderboard/requirements.txt",
+        "leaderboard_autopilot/requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "Bench2Drive/eval.json",
+        "Bench2Drive/pdm_lite_b2d_traj/eval_bench2drive220_0.json",
+        "Bench2Drive/scenario_runner/Docs/agent_evaluation.md",
+        "Bench2Drive/tools/ability_benchmark.py",
+        "Bench2Drive/tools/efficiency_smoothness_benchmark.py",
+        "leaderboard_autopilot/leaderboard/leaderboard_evaluator.py",
+        "leaderboard_autopilot/leaderboard/leaderboard_evaluator_local.py",
+        "scenario_runner/Docs/agent_evaluation.md",
+        "scenario_runner_autopilot/Docs/agent_evaluation.md",
+        "start_eval_simlingo.py"
+      ],
+      "framework_name": "SimLingoCompat",
+      "head_revision": "743b243afd6c",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "SimLingo",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Academic open-source",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "simlingo_base_training/train.py",
+        "simlingo_training/train.py",
+        "train_simlingo_seed1.sh"
+      ],
+      "upstream_url": "https://github.com/RenzKa/simlingo"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/colavla",
+      "clone_present": true,
+      "config_files": [
+        "docs/environment.yml"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "KITTI-360",
+        "PandaSet",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "docs/environment.yml",
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "evaluation/eval_planning_pkl.py",
+        "projects/mmdet3d_plugin/core/evaluation/eval_hooks.py",
+        "tools/data_converter/nuscenes_converter.py",
+        "tools/visual_nuscenes.py"
+      ],
+      "framework_name": "ColaVLACompat",
+      "head_revision": "22be1aec0875",
+      "inference_entrypoints": [
+        "docs/train_infer.md",
+        "inference_closed_loop/configs/inference_vla.py",
+        "inference_closed_loop/configs/inference_vlm.py",
+        "tools/merge_prediction_results.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "ColaVLA",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Academic open-source",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "docs/train_infer.md",
+        "launch_train.sh",
+        "projects/configs/colavla_epoch10_msarplv2_ms6_seqformer_wckpt_fullcontext_regw80_pretraintraj_globalreason_top3pred.py",
+        "projects/mmdet3d_plugin/core/apis/mmdet_train.py",
+        "projects/mmdet3d_plugin/core/apis/train.py",
+        "tools/dist_train.sh",
+        "tools/multi_dist_train.sh",
+        "tools/train.py"
+      ],
+      "upstream_url": "https://github.com/pqh22/ColaVLA"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/openread",
+      "clone_present": true,
+      "config_files": [
+        "docs/source/.readthedocs.yaml",
+        "docs/source_en/.readthedocs.yaml",
+        "examples/train/multi-gpu/fsdp_qlora/fsdp_offload.json",
+        "examples/train/multi-node/accelerate/multi_node.yaml",
+        "examples/train/rft/math.json",
+        "scripts/benchmark/config/tuner.json",
+        "setup.cfg",
+        "swift/llm/ds_config/zero0.json",
+        "swift/llm/ds_config/zero1.json",
+        "swift/llm/ds_config/zero2.json",
+        "swift/llm/ds_config/zero2_offload.json",
+        "swift/llm/ds_config/zero3.json"
+      ],
+      "dataset_signals": [
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "requirements.txt",
+        "setup.cfg",
+        "setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "docs/source_en/Instruction/Evaluation.md",
+        "examples/eval/vlm/eval.sh",
+        "requirements/eval.txt",
+        "swift/cli/eval.py",
+        "swift/llm/argument/eval_args.py",
+        "swift/llm/eval/eval.py",
+        "swift/ui/llm_eval/eval.py",
+        "swift/ui/llm_eval/llm_eval.py",
+        "tests/eval/test_eval.py",
+        "tests/train/test_train_eval.py"
+      ],
+      "framework_name": "OpenREADCompat",
+      "head_revision": "637e91c0b5ab",
+      "inference_entrypoints": [
+        "docs/source_en/Instruction/Inference-and-deployment.md",
+        "examples/app/base_url/demo.py",
+        "swift/cli/infer.py",
+        "swift/llm/argument/infer_args.py",
+        "swift/llm/infer/infer.py",
+        "swift/llm/infer/infer_engine/infer_client.py",
+        "swift/llm/infer/infer_engine/infer_engine.py",
+        "swift/ui/llm_infer/llm_infer.py",
+        "tests/infer/test_infer.py",
+        "tests/llm/config/infer.json"
+      ],
+      "license_files": [],
+      "name": "OpenREAD",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "Academic open-source",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "docs/source_en/BestPractices/GRPO-Code-Training.md",
+        "docs/source_en/BestPractices/GRPO-Multi-Modal-Training.md",
+        "docs/source_en/BestPractices/Rapidly-Training-VL-model.md",
+        "docs/source_en/Instruction/Pre-training-and-Fine-tuning.md",
+        "docs/source_en/Megatron-SWIFT/LoRA-Training.md",
+        "swift/ui/llm_train/llm_train.py",
+        "tests/llm/config/sft.json",
+        "tests/megatron/test_train.py",
+        "tests/train/test_sft.py",
+        "tests/train/test_train_eval.py"
+      ],
+      "upstream_url": "https://github.com/wyddmw/OpenREAD"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/alphadrive",
+      "clone_present": true,
+      "config_files": [
+        "data_tools/example.json",
+        "src/eval/logs/counting_results_superclevr_200_qwen2vl_2b_instruct_grpo100_legacy.json",
+        "src/eval/logs/counting_results_superclevr_200_qwen2vl_2b_instruct_legacy.json",
+        "src/eval/logs/geoqa_test_qwen2vl_7b_grpo_2epochs_legacy.json",
+        "src/eval/logs/geoqa_test_qwen2vl_7b_instruct_legacy.json",
+        "src/r1-v/configs/ddp.yaml",
+        "src/r1-v/configs/qwen2vl_sft_config.yaml",
+        "src/r1-v/configs/zero2.yaml",
+        "src/r1-v/configs/zero3.yaml",
+        "src/r1-v/local_scripts/zero2.json",
+        "src/r1-v/local_scripts/zero3.json",
+        "src/r1-v/local_scripts/zero3.yaml"
+      ],
+      "dataset_signals": [],
+      "dependency_files": [
+        "src/r1-v/setup.cfg",
+        "src/r1-v/setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "eval_tools/qwen2vl_plan_cmd_eval.sh",
+        "eval_tools/qwen2vl_plan_cmd_eval_grpo.py",
+        "eval_tools/qwen2vl_plan_cmd_eval_sft.py",
+        "src/r1-v/local_scripts/lmms_eval_qwen2vl.sh",
+        "src/r1-v/src/open_r1/evaluate.py"
+      ],
+      "framework_name": "AlphaDriveCompat",
+      "head_revision": "bb4104c680a3",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "AlphaDrive",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "HUST-VL",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "eval_tools/qwen2vl_plan_cmd_eval_sft.py",
+        "src/r1-v/configs/qwen2vl_sft_config.yaml",
+        "src/r1-v/local_scripts/train_aria_moe.sh",
+        "src/r1-v/local_scripts/train_qwen2_vl.sh",
+        "src/r1-v/src/open_r1/sft.py",
+        "src/r1-v/src/open_r1/trainer/grpo_trainer.py",
+        "src/r1-v/src/open_r1/trainer/vllm_grpo_trainer.py",
+        "src/scripts/run_sft_clevr.sh",
+        "train_tools/run_train_grpo.sh",
+        "train_tools/run_train_sft.sh"
+      ],
+      "upstream_url": "https://github.com/hustvl/AlphaDrive"
+    },
+    {
+      "blockers": [
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/reflectdrive",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "NAVSIM/OpenScene"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "ReflectDriveCompat",
+      "head_revision": "dc49ed8fe0ee",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "ReflectDrive",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Academic open-source",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/pixeli99/ReflectDrive"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/drivevla-w0",
+      "clone_present": true,
+      "config_files": [
+        "configs/fast/processor_config.json",
+        "configs/fast/special_tokens_map.json",
+        "configs/fast/tokenizer.json",
+        "configs/fast/tokenizer_config.json",
+        "configs/moe_fast_video.json",
+        "configs/moe_fast_video_pretrain.json",
+        "configs/normalizer_navsim_test/norm_stats.json",
+        "configs/normalizer_navsim_trainval/norm_stats.json",
+        "configs/normalizer_nuplan/norm_stats.json",
+        "environment.yaml",
+        "inference/navsim/navsim/environment.yml",
+        "reference/Emu3/replicate_demo/cog.yaml"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "Bench2Drive",
+        "KITTI-360",
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "environment.yaml",
+        "inference/navsim/navsim/environment.yml",
+        "inference/navsim/navsim/requirements.txt",
+        "inference/navsim/navsim/setup.py",
+        "reference/Emu3/requirements.txt",
+        "reference/Qwen2.5-VL/qwen-vl-utils/pyproject.toml",
+        "reference/Qwen2.5-VL/qwen-vl-utils/requirements-dev.lock",
+        "reference/Qwen2.5-VL/qwen-vl-utils/requirements.lock"
+      ],
+      "evaluation_entrypoints": [
+        "models/tokenizer/emu3_tokenizer_navsim.py",
+        "models/tokenizer/extract_vq_emu3_navsim.sh",
+        "scripts/scripts_train/train_navsim_ar.sh",
+        "scripts/scripts_train/train_navsim_flow_matching.sh",
+        "scripts/tokenizer/extract_vq_emu3_navsim.sh",
+        "tools/pickle_gen/navsim_coor.py",
+        "tools/pickle_gen/nuplan_pickle_gen/analyze_navsim_20m_distance_based.py",
+        "tools/pickle_gen/nuplan_pickle_gen/check_navsim_command_mapping.py",
+        "tools/pickle_gen/nuplan_pickle_gen/compare_navsim_nuplan_absolute_error.py",
+        "tools/pickle_gen/pickle_generation_navsim_pre_1s.py"
+      ],
+      "framework_name": "DriveVLAW0Compat",
+      "head_revision": "a55766ce46ee",
+      "inference_entrypoints": [
+        "inference/navsim/navsim/get_json_for_drivinggpt_inference.py",
+        "inference/qwen/inference_2va.sh",
+        "inference/qwen/inference_action_navsim_vava.py",
+        "inference/vla/infer_navsim_flow_matching_PDMS_87.2.sh",
+        "inference/vla/infer_navsim_query_based_with_anchor_PDMS_90.2.sh",
+        "inference/vla/inference_action_navsim_ar_vava.py",
+        "inference/vla/inference_action_navsim_flow_matching_vava.py",
+        "inference/vla/inference_action_navsim_query_based_vava.py",
+        "inference/vla/inference_action_navsim_with_previous_action_last_VAVA.py",
+        "reference/Qwen2.5-VL/requirements_web_demo.txt"
+      ],
+      "license_files": [],
+      "name": "DriveVLA-W0",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "BAAI/BraveGroup ecosystem",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "Training.md",
+        "configs/moe_fast_video_pretrain.json",
+        "scripts/misc/download_emu3_pretrain.sh",
+        "scripts/scripts_train/train_base_ar_withou_moe.sh",
+        "utils/train.py",
+        "utils/train_ar.py",
+        "utils/train_moe.py",
+        "utils/train_pi0.py",
+        "utils/train_qformer.py",
+        "utils/train_qwen_vla.py"
+      ],
+      "upstream_url": "https://github.com/BraveGroup/DriveVLA-W0"
+    },
+    {
+      "blockers": [
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/vggdrive",
+      "clone_present": true,
+      "config_files": [
+        "local_scripts/zero2.json",
+        "local_scripts/zero3.json",
+        "local_scripts/zero3.yaml",
+        "local_scripts/zero3_offload.json",
+        "vggt/training/config/default.yaml",
+        "vggt/training/config/default_dataset.yaml"
+      ],
+      "dataset_signals": [
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "open_r1/dataloader/navsim.py",
+        "open_r1/dataloader/nuscenes_omnidrive.py",
+        "open_r1/dataloader/nuscenes_planning.py",
+        "open_r1/dataloader/nuscenes_planning_grpo.py",
+        "open_r1/eval/nuscenes.py",
+        "open_r1/evaluate.py",
+        "open_r1/utils/evaluation.py",
+        "open_r1/utils/pycocotools/cocoeval.py",
+        "run_scripts/inference_navsim.sh"
+      ],
+      "framework_name": "VGGDriveCompat",
+      "head_revision": "e9c45788ae68",
+      "inference_entrypoints": [
+        "open_r1/recipes/inference_rank_save.py",
+        "open_r1/recipes/inference_rank_save_cam_fusion.py",
+        "run_scripts/inference_navsim.sh",
+        "vggt/dependency/track_modules/base_track_predictor.py",
+        "vggt/dependency/track_predict.py",
+        "vggt/heads/track_modules/base_track_predictor.py"
+      ],
+      "license_files": [],
+      "name": "VGGDrive",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "Academic open-source",
+      "readiness_status": "faithful_candidate_needs_artifacts",
+      "training_entrypoints": [
+        "open_r1/dataloader/prompts/html_r1_cls_sft.txt",
+        "open_r1/dataloader/prompts/html_r1_cls_sft_wo_control.txt",
+        "open_r1/trainer/grpo_trainer.py",
+        "open_r1/trainer/vllm_grpo_trainer.py",
+        "vggt/training/trainer.py"
+      ],
+      "upstream_url": "https://github.com/WJ-CV/VGGDrive"
+    },
+    {
+      "blockers": [
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/explorevla",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "NAVSIM/OpenScene"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "ExploreVLACompat",
+      "head_revision": "f197f80d3c49",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "ExploreVLA",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Academic open-source",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/zihaosheng/ExploreVLA"
+    },
+    {
+      "blockers": [
+        "missing_config_surface"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/world4drive",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "KITTI-360",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "custom_mmdet3d/core/evaluation/indoor_eval.py",
+        "custom_mmdet3d/core/evaluation/lyft_eval.py",
+        "docs/train_eval.md",
+        "projects/configs/_base_/models/hv_pointpillars_secfpn_waymo.py",
+        "projects/configs/_base_/models/hv_second_secfpn_waymo.py",
+        "projects/mmdet3d_plugin/core/bbox/structures/nuscenes_box.py",
+        "projects/mmdet3d_plugin/core/evaluation/eval_hooks.py",
+        "projects/mmdet3d_plugin/core/evaluation/kitti2waymo.py",
+        "tools/data_converter/vad_nuscenes_converter.py",
+        "tools/data_converter/vad_nuscenes_converter_withyaw.py"
+      ],
+      "framework_name": "World4DriveCompat",
+      "head_revision": "cffb51adeb1f",
+      "inference_entrypoints": [
+        "custom_mmdet3d/core/evaluation/waymo_utils/prediction_kitti_to_waymo.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "World4Drive",
+      "next_action": "write explicit StarVLA config mapping before training",
+      "organization": "Academic open-source",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [
+        "projects/mmdet3d_plugin/VAD/apis/mmdet_train.py",
+        "projects/mmdet3d_plugin/VAD/apis/mmdet_train_stream.py",
+        "projects/mmdet3d_plugin/VAD/apis/train.py",
+        "projects/mmdet3d_plugin/bevformer/apis/mmdet_train.py",
+        "projects/mmdet3d_plugin/bevformer/apis/train.py",
+        "tools/dist_train.sh",
+        "tools/nusc_my_train.sh",
+        "tools/train.py",
+        "train.py",
+        "train.sh"
+      ],
+      "upstream_url": "https://github.com/ucaszyp/World4Drive"
+    },
+    {
+      "blockers": [
+        "no_starvla_framework_mapping",
+        "missing_license_file"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/univla",
+      "clone_present": true,
+      "config_files": [
+        "configs/moe_fast_video.json",
+        "configs/moe_fast_video_pretrain.json",
+        "configs/normalizer_bridge/norm_stats.json",
+        "configs/normalizer_calvin/norm_stats.json",
+        "configs/normalizer_libero/norm_stats.json",
+        "pretrain/fast/processor_config.json",
+        "pretrain/fast/special_tokens_map.json",
+        "pretrain/fast/tokenizer.json",
+        "pretrain/fast/tokenizer_config.json",
+        "pretrain/fast_bridge_t5_s50/processor_config.json",
+        "pretrain/fast_bridge_t5_s50/special_tokens_map.json",
+        "pretrain/fast_bridge_t5_s50/tokenizer.json"
+      ],
+      "dataset_signals": [],
+      "dependency_files": [
+        "reference/Emu3/requirements.txt",
+        "reference/RoboVLMs/SimplerEnv/ManiSkill2_real2sim/pyproject.toml",
+        "reference/RoboVLMs/SimplerEnv/ManiSkill2_real2sim/requirements.txt",
+        "reference/RoboVLMs/SimplerEnv/ManiSkill2_real2sim/setup.py",
+        "reference/RoboVLMs/SimplerEnv/pyproject.toml",
+        "reference/RoboVLMs/SimplerEnv/requirements_full_install.txt",
+        "reference/RoboVLMs/SimplerEnv/setup.py",
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "reference/RoboVLMs/SimplerEnv/simpler_env/evaluation/maniskill2_evaluator.py",
+        "reference/RoboVLMs/SimplerEnv/tools/calc_metrics_evaluation_videos.py",
+        "reference/RoboVLMs/eval/calvin/eval_utils.py",
+        "reference/RoboVLMs/eval/calvin/evaluate_ddp-emu.py",
+        "reference/RoboVLMs/eval/libero/evaluate_libero_emu.py",
+        "reference/RoboVLMs/eval/simpler/maniskill2_evaluator.py",
+        "reference/RoboVLMs/scripts/run_eval_calvin_univla.sh",
+        "reference/RoboVLMs/scripts/run_eval_libero_univla.sh"
+      ],
+      "framework_name": null,
+      "head_revision": "a91ee5f269d7",
+      "inference_entrypoints": [
+        "models/inference/inference_action.py",
+        "models/inference/inference_vision.py",
+        "reference/Emu3/gradio_demo.py",
+        "reference/Emu3/replicate_demo/predict_chat.py",
+        "reference/Emu3/replicate_demo/predict_gen.py",
+        "reference/RoboVLMs/SimplerEnv/simpler_env/main_inference.py",
+        "reference/RoboVLMs/SimplerEnv/simpler_env/simple_inference_visual_matching_prepackaged_envs.py",
+        "reference/RoboVLMs/eval/simpler/main_inference_emu.py"
+      ],
+      "license_files": [],
+      "name": "UniVLA",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "BAAI/Academic open-source",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [
+        "configs/moe_fast_video_pretrain.json",
+        "reference/Emu3/emu3/train/train.py",
+        "reference/Emu3/scripts/t2i_sft.sh",
+        "scripts/pretrain/train_video_1node.sh",
+        "scripts/real_aloha/train_real_aloha_chunknorm.sh",
+        "scripts/simulator/calvin/train_calvin_abcd_video.sh",
+        "scripts/simulator/libero/train_libero_video.sh",
+        "scripts/simulator/simplerenv/train_simplerenv_bridge_video.sh",
+        "tools/pickle_gen/world_model_pretrain.py",
+        "train/train_moe.py"
+      ],
+      "upstream_url": "https://github.com/baaivision/UniVLA"
+    },
+    {
+      "blockers": [
+        "no_starvla_framework_mapping"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/opentau",
+      "clone_present": true,
+      "config_files": [
+        ".pre-commit-config.yaml",
+        ".readthedocs.yaml",
+        "configs/dev/ci_config.json",
+        "configs/dev/dev_config.json",
+        "configs/examples/accelerate_ddp_config.yaml",
+        "configs/examples/accelerate_deepspeed_config.yaml",
+        "configs/examples/accelerate_deepspeed_zero3_config.yaml",
+        "configs/examples/accelerate_fsdp2_config.yaml",
+        "configs/examples/accelerate_fsdp_config.yaml",
+        "configs/examples/add_subtask_response.json",
+        "configs/examples/advantage_config.json",
+        "configs/examples/annotate_mistakes_example.json"
+      ],
+      "dataset_signals": [
+        "Waymo E2E/WOD-E2E"
+      ],
+      "dependency_files": [
+        "pyproject.toml"
+      ],
+      "evaluation_entrypoints": [
+        "configs/examples/pi05_libero_eval_config.json",
+        "docs/source/tutorials/benchmarking.rst",
+        "docs/source/tutorials/evaluation.rst",
+        "src/opentau/scripts/download_libero_benchmarks.py",
+        "src/opentau/scripts/eval.py",
+        "src/opentau/utils/benchmark.py",
+        "tests/scripts/test_eval.py",
+        "tests/utils/test_utils_benchmark.py"
+      ],
+      "framework_name": null,
+      "head_revision": "d2ec901d369a",
+      "inference_entrypoints": [
+        "configs/examples/pi05_inference_config.json",
+        "docs/source/tutorials/human_demo.rst",
+        "docs/source/tutorials/inference.rst",
+        "src/opentau/scripts/grpc/robot_inference_pb2.py",
+        "src/opentau/scripts/grpc/robot_inference_pb2_grpc.py",
+        "src/opentau/scripts/high_level_planner_inference.py",
+        "src/opentau/scripts/inference.py",
+        "src/opentau/scripts/nav_high_level_planner_inference.py",
+        "src/opentau/scripts/onnx_inference.py",
+        "src/opentau/scripts/tensorrt_inference.py"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "OpenTau",
+      "next_action": "collect missing license/checkpoint/eval artifacts before claim review",
+      "organization": "TensorAuto",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [
+        "configs/examples/pi05_continuous_state_training_config.json",
+        "configs/examples/pi05_mem_training_config.json",
+        "configs/examples/pi05_training_config.json",
+        "configs/examples/pi06_training_config.json",
+        "configs/examples/train_mixture_config.json",
+        "docs/source/tutorials/training.rst",
+        "tests/artifacts/configs/train_config.json",
+        "tests/configs/test_train.py",
+        "tests/scripts/test_train.py",
+        "tests/utils/test_train_utils.py"
+      ],
+      "upstream_url": "https://github.com/TensorAuto/OpenTau"
+    },
+    {
+      "blockers": [
+        "no_starvla_framework_mapping",
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/drivefine",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "NAVSIM/OpenScene"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": null,
+      "head_revision": "f44f86e5e9e4",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "DriveFine",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "HUST / Xiaomi EV / AIR Tsinghua",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/MSunDYY/DriveFine"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/samoe-vla",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "SAMoEVLACompat",
+      "head_revision": "1e704fa7f0f6",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "SAMoE-VLA",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "University open-source",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/ZihanYou/SAMoE-VLA"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/stylevla",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "Bench2Drive"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "StyleVLACompat",
+      "head_revision": "1eaa93843c7d",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "StyleVLA",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Academic open-source",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/anonymous-paper-2026/StyleVLA"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/sparseoccvla",
+      "clone_present": true,
+      "config_files": [
+        "projects/mmdet3d_plugin/models/internvl_chat/pyproject.toml",
+        "projects/mmdet3d_plugin/models/internvl_chat/zero_stage1_config.json",
+        "projects/mmdet3d_plugin/models/internvl_chat/zero_stage2_config.json",
+        "projects/mmdet3d_plugin/models/internvl_chat/zero_stage3_config.json",
+        "projects/mmdet3d_plugin/models/internvl_chat/zero_stage3_config_100b.json",
+        "projects/mmdet3d_plugin/models/internvl_chat/zero_stage3_config_34b.json",
+        "projects/mmdet3d_plugin/models/internvl_chat/zero_stage3_config_70b.json"
+      ],
+      "dataset_signals": [
+        "Argoverse 2",
+        "KITTI-360",
+        "NAVSIM/OpenScene",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "projects/mmdet3d_plugin/models/internvl_chat/pyproject.toml",
+        "projects/mmdet3d_plugin/models/utils/csrc/setup.py",
+        "requirements.txt"
+      ],
+      "evaluation_entrypoints": [
+        "evaluation/eval_language.py",
+        "evaluation/eval_planning.py",
+        "evaluation/eval_qa.py",
+        "projects/configs/SparseOccVLA/sparseoccvla_stage1_3d_600q_lidar_navsim.py",
+        "projects/mmdet3d_plugin/core/evaluation/eval_hooks.py",
+        "projects/mmdet3d_plugin/models/internvl_chat/evaluate.sh",
+        "tools/benchmark.py",
+        "tools/data_converter/nuscenes_converter.py",
+        "tools/visual_nuscenes.py"
+      ],
+      "framework_name": "SparseOccVLACompat",
+      "head_revision": "66bc52d42806",
+      "inference_entrypoints": [
+        "docs/training_inference..md"
+      ],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "SparseOccVLA",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "HUST / academic open-source",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "docs/training_inference..md",
+        "projects/mmdet3d_plugin/core/apis/mmdet_train.py",
+        "projects/mmdet3d_plugin/core/apis/train.py",
+        "tools/dist_train.sh",
+        "tools/multi_dist_train.sh",
+        "tools/slurm_train.sh",
+        "tools/train.py"
+      ],
+      "upstream_url": "https://github.com/MSunDYY/SparseOccVLA"
+    },
+    {
+      "blockers": [
+        "missing_dependency_manifest",
+        "missing_config_surface"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/resworld",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "KITTI-360",
+        "Waymo E2E/WOD-E2E",
+        "nuScenes"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [
+        "projects/configs/_base_/models/hv_pointpillars_secfpn_waymo.py",
+        "projects/configs/_base_/models/hv_second_secfpn_waymo.py",
+        "projects/mmdet3d_plugin/core/bbox/structures/nuscenes_box.py",
+        "projects/mmdet3d_plugin/core/evaluation/eval_hooks.py",
+        "projects/mmdet3d_plugin/core/evaluation/kitti2waymo.py",
+        "tools/analysis_tools/benchmark.py",
+        "tools/data_converter/vad_nuscenes_converter.py"
+      ],
+      "framework_name": "ResWorldCompat",
+      "head_revision": "1c0e8773dca1",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "ResWorld",
+      "next_action": "write explicit StarVLA config mapping before training",
+      "organization": "Academic open-source",
+      "readiness_status": "partial_reproduction_candidate",
+      "training_entrypoints": [
+        "projects/mmdet3d_plugin/resworld/apis/mmdet_train.py",
+        "projects/mmdet3d_plugin/resworld/apis/train.py",
+        "tools/dist_train.sh",
+        "tools/train.py"
+      ],
+      "upstream_url": "https://github.com/mengtan00/ResWorld"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/vectorworld",
+      "clone_present": true,
+      "config_files": [
+        "project-page/package-lock.json",
+        "project-page/package.json",
+        "project-page/public/web_sim_envs/index.json",
+        "project-page/public/web_sim_envs/scenes/0_0/scene.json",
+        "project-page/public/web_sim_envs/scenes/0_1/scene.json",
+        "project-page/public/web_sim_envs/scenes/12_0/scene.json",
+        "project-page/public/web_sim_envs/scenes/12_7/scene.json",
+        "project-page/public/web_sim_envs/scenes/13_2/scene.json",
+        "project-page/public/web_sim_envs/scenes/13_3/scene.json",
+        "project-page/public/web_sim_envs/scenes/13_4/scene.json",
+        "project-page/public/web_sim_envs/scenes/13_7/scene.json",
+        "project-page/public/web_sim_envs/scenes/2_3/scene.json"
+      ],
+      "dataset_signals": [
+        "Waymo E2E/WOD-E2E",
+        "nuPlan"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "VectorWorldCompat",
+      "head_revision": "6c6b9b4b2a9c",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "VectorWorld",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Academic open-source",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/jiangchaokang/VectorWorld"
+    },
+    {
+      "blockers": [],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/worlddrive",
+      "clone_present": true,
+      "config_files": [
+        "environment.yml",
+        "navsim/planning/script/config/common/default_common.yaml",
+        "navsim/planning/script/config/common/default_evaluation.yaml",
+        "navsim/planning/script/config/metric_caching/default_metric_caching.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_create_submission_pickle.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_merge_submission_pickles.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_pdm_score.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_run_pdm_score_from_submission.yaml",
+        "navsim/planning/script/config/pdm_scoring/default_scoring_parameters.yaml",
+        "navsim/planning/script/config/training/default_train_val_test_log_split.yaml",
+        "navsim/planning/script/config/training/default_training.yaml"
+      ],
+      "dataset_signals": [
+        "Bench2Drive",
+        "NAVSIM/OpenScene",
+        "Waymo E2E/WOD-E2E",
+        "nuPlan",
+        "nuScenes"
+      ],
+      "dependency_files": [
+        "environment.yml",
+        "requirements.txt",
+        "setup.py"
+      ],
+      "evaluation_entrypoints": [
+        "docs/Train_Eval.md",
+        "navsim/planning/scenario_builder/navsim_scenario.py",
+        "navsim/planning/scenario_builder/navsim_scenario_utils.py",
+        "navsim/planning/script/config/common/default_evaluation.yaml",
+        "scripts/cache/run_caching_worlddrive_eval.sh",
+        "scripts/evaluation/run_cv_pdm_score_evaluation.sh",
+        "scripts/training_wm/train_deepspeed_cogvideox_nuplan_ft_navsim.py",
+        "scripts/training_wm/train_deepspeed_cogvideox_nuplan_ft_navsim_onlyfut.py",
+        "ta_dwm/config/ta_dwm_navsim.py",
+        "ta_dwm/models/traj_enc_navsim.py"
+      ],
+      "framework_name": "WorldDriveCompat",
+      "head_revision": "4211c1aaca76",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "WorldDrive",
+      "next_action": "draft StarVLA recipe override and run official metric gate",
+      "organization": "Academic open-source",
+      "readiness_status": "faithful_candidate",
+      "training_entrypoints": [
+        "docs/Train_Eval.md",
+        "download/download_navtrain.sh",
+        "download/download_trainval.sh",
+        "navsim/planning/script/config/training/default_train_val_test_log_split.yaml",
+        "navsim/planning/script/config/training/default_training.yaml",
+        "navsim/planning/script/run_training.py",
+        "navsim/planning/script/run_training_worlddrive.py",
+        "navsim/planning/script/run_training_worldtraj_refiner.py",
+        "scripts/training_wm/tadwm_training.sh",
+        "scripts/training_wm/train_deepspeed_cogvideox_nuplan_ft_navsim.py"
+      ],
+      "upstream_url": "https://github.com/TabGuigui/WorldDrive"
+    },
+    {
+      "blockers": [
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/sng-vla",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "Bench2Drive",
+        "NAVSIM/OpenScene"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "SNGVLACompat",
+      "head_revision": "ac965de47314",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "SNG-VLA",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Fudan MAGIC Lab / academic open-source",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/Zhihua-Hua/SNG-VLA"
+    },
+    {
+      "blockers": [
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface"
+      ],
+      "checkpoint_signal": "present",
+      "clone_path": "third_party/elf-vla",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "NAVSIM/OpenScene"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "ELFVLACompat",
+      "head_revision": "7dbe27dcbba8",
+      "inference_entrypoints": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "name": "ELF-VLA",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "Academic open-source",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/luo-yc17/ELF-VLA"
+    },
+    {
+      "blockers": [
+        "missing_license_file",
+        "missing_dependency_manifest",
+        "missing_training_entrypoint",
+        "missing_evaluation_entrypoint",
+        "missing_config_surface",
+        "missing_checkpoint_or_weight_signal"
+      ],
+      "checkpoint_signal": "missing",
+      "clone_path": "third_party/vector-drive",
+      "clone_present": true,
+      "config_files": [],
+      "dataset_signals": [
+        "Bench2Drive"
+      ],
+      "dependency_files": [],
+      "evaluation_entrypoints": [],
+      "framework_name": "VECTORDriveCompat",
+      "head_revision": "2a95e1c70876",
+      "inference_entrypoints": [],
+      "license_files": [],
+      "name": "VECTOR-Drive",
+      "next_action": "port available inference/eval code first, then wait for or reconstruct training recipe",
+      "organization": "InfiniDrive / academic open-source",
+      "readiness_status": "source_reference_only",
+      "training_entrypoints": [],
+      "upstream_url": "https://github.com/InfiniDrive/VECTOR-Drive"
+    }
+  ],
+  "status": "pass",
+  "summary": {
+    "cloned_sources": 77,
+    "faithful_candidates": 25,
+    "faithful_candidates_needing_artifacts": 16,
+    "missing_clones": 0,
+    "open_source_sources": 77,
+    "partial_candidates": 14,
+    "pending_public_code": 12,
+    "registered_frameworks": 72,
+    "source_reference_only": 22
+  }
+}

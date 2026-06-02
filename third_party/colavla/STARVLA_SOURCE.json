@@ -1,0 +1,7 @@
+{
+  "algorithm": "colavla",
+  "license": "MIT",
+  "source_export_policy": "code_only_no_data_no_checkpoints",
+  "upstream_repo_url": "https://github.com/pqh22/ColaVLA",
+  "upstream_revision": "22be1aec0875b5d2de59c452a107aba0fe9a3759"
+}

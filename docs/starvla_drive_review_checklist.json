@@ -1,0 +1,181 @@
+{
+  "approval_files": [
+    "docs/starvla_drive_review_decisions.md",
+    "docs/starvla_drive_review_handoff.md",
+    "docs/starvla_drive_review_plan.md",
+    "docs/starvla_drive_review_packet.md",
+    "docs/starvla_drive_execution_runbook.md"
+  ],
+  "counts": {
+    "dwc_real_trainable_frameworks": 81,
+    "dwc_real_trainable_total": 82,
+    "dwc_trajectory_blocked_datasets": 2,
+    "dwc_trajectory_ready_datasets": 6,
+    "faithful_sota_claims": 0,
+    "pending_no_public_code_rows": 12,
+    "planned_frameworks": 82,
+    "public_dataset_fixture_families": 8,
+    "public_source_rows": 77,
+    "ready_algorithm_rows": 82
+  },
+  "decision_locks": [
+    {
+      "alternatives": [
+        "waymo_first",
+        "bench2drive_first"
+      ],
+      "change_cost": "Promoting Waymo or Bench2Drive first moves work onto semantic proto conversion or CARLA closed-loop setup before the simpler NAVSIM score gate is proven.",
+      "implementation_effect": "Sets the first official metric artifact required before public reproduction claims. NAVSIM first keeps the shortest path to an official planning score.",
+      "key": "official_metric_order",
+      "recommended_value": "navsim_first"
+    },
+    {
+      "alternatives": [
+        "gemma",
+        "cosmos_reason"
+      ],
+      "change_cost": "Gemma or CosmosReason first requires additional wrapper/checkpoint import work before the direct trajectory head is proved on real data.",
+      "implementation_effect": "Chooses which direct-VLA backbone receives the first real-data training recipe. Qwen matches existing StarVLA wrappers and keeps the first gate small.",
+      "key": "first_heavy_direct_vla_backbone",
+      "recommended_value": "qwen"
+    },
+    {
+      "alternatives": [
+        "both_first_class",
+        "both_backlog"
+      ],
+      "change_cost": "Adding both now broadens implementation before P0/P1 dataset gates are green; keeping both backlog delays direct-VLA coverage beyond QwenDrivingTrajectory.",
+      "implementation_effect": "Determines whether OpenDriveVLA and AutoVLA become immediate framework entries or remain tracked compatibility work.",
+      "key": "opendrivevla_autovla_scope",
+      "recommended_value": "opendrive_first_auto_backlog"
+    },
+    {
+      "alternatives": [
+        "bench2drive_first",
+        "parallel_if_capacity_allows"
+      ],
+      "change_cost": "Bench2Drive first prioritizes route/CARLA readiness but delays Waymo diffusion/export evidence; parallel work increases PPU/storage coordination overhead.",
+      "implementation_effect": "Chooses the next real-data conversion gate after nuScenes. Waymo first unlocks diffusion and export/RFS work earlier.",
+      "key": "post_nuscenes_dwc_gate_order",
+      "recommended_value": "waymo_first"
+    },
+    {
+      "alternatives": [
+        "promote_mindvla_u1",
+        "promote_samoe_or_automot",
+        "promote_lvdrive_latent_style"
+      ],
+      "change_cost": "Promoting emerging methods adds new framework/config/test obligations before official dataset gates and metric boundaries are stable.",
+      "implementation_effect": "Sets whether newly tracked 2026 methods are first-class now or stay as planned coverage until P0/P1 evidence is stable.",
+      "key": "emerging_2026_algorithm_scope",
+      "recommended_value": "tracked_backlog"
+    },
+    {
+      "alternatives": [
+        "add_av2_builder",
+        "add_nuplan_builder",
+        "add_av2_and_nuplan_builders"
+      ],
+      "change_cost": "Adding AV2 or nuPlan raw builders increases dataset-specific maintenance before the native P0/P1 contract and public docs are locked.",
+      "implementation_effect": "Sets whether P2 datasets stay fixture/py123d-row based for the first public release or get native raw builders now.",
+      "key": "p2_py123d_scope",
+      "recommended_value": "fixture_only"
+    }
+  ],
+  "format": "starvla_drive_review_checklist_v1",
+  "non_claims": [
+    "Public fixture trainability is not DWC real-data trainability.",
+    "DWC finite-loss trainability is not an official benchmark metric.",
+    "Cloned third_party source is not faithful reproduction.",
+    "Faithful SOTA claims require upstream recipe, checkpoint/config mapping, license note, and official metrics."
+  ],
+  "remaining_blockers": [
+    "R3DPACompat needs a fresh DWC/PPU real-data trainability row",
+    "Waymo RFS/export artifact is required before Waymo benchmark comparability",
+    "Bench2Drive CARLA closed-loop score is required before Bench2Drive benchmark comparability",
+    "Faithful SOTA claims require upstream recipe, checkpoint/config mapping, license note, and official metrics"
+  ],
+  "review_items": [
+    {
+      "boundary": "Reject if new runtime code routes driving through `domains/` or `starVLA/driving/`.",
+      "evidence": [
+        "docs/starvla_drive_review_plan.md",
+        "docs/starvla_drive_review_packet.md",
+        "starVLA/native_layout_plan.py"
+      ],
+      "key": "native_layout",
+      "prompt": "Approve native autonomous-driving layout under `starVLA/` without a `domains/` wrapper."
+    },
+    {
+      "boundary": "Approve with visible blockers: AV2 and KITTI-360 still need standard trajectory-action roots.",
+      "evidence": [
+        "docs/starvla_drive_training_launch_matrix.md",
+        "docs/starvla_drive_current_review_state.md",
+        "starVLA/dataset_plan.py",
+        "starVLA/tools/run_trainability_smoke.py"
+      ],
+      "key": "dataset_trainability",
+      "prompt": "Approve the dataset trainability plan for NAVSIM, nuScenes, Waymo E2E, Bench2Drive, AV2, nuPlan, KITTI-360, and PandaSet."
+    },
+    {
+      "boundary": "Public-fixture execution is review smoke only; real DWC evidence still excludes pending blockers.",
+      "evidence": [
+        "docs/dwc_ppu_validation.md",
+        "docs/starvla_drive_execution_runbook.md",
+        "starVLA/tools/run_latest_public_source_dwc_gate.py"
+      ],
+      "key": "latest_source_gate",
+      "prompt": "Approve the 27-row latest public-source DWC gate covering NAVSIM, nuScenes, Bench2Drive, nuPlan, and KITTI-360."
+    },
+    {
+      "boundary": "Compatibility rows are not faithful reproductions until recipes, checkpoints/configs, licenses, and official metrics are reviewed.",
+      "evidence": [
+        "docs/reproduction_matrix.md",
+        "docs/latest_autodrive_vla_source_discovery.md",
+        "docs/upstream_reproduction_readiness.md",
+        "starVLA/reproduction_plan.py",
+        "starVLA/algorithm_execution_plan.py"
+      ],
+      "key": "algorithm_scope",
+      "prompt": "Approve the 82-row VLA/WMA/planner algorithm matrix and source-only treatment for non-executable repos."
+    },
+    {
+      "boundary": "Do not approve SOTA claims while official blockers remain: R3DPACompat needs a fresh DWC/PPU real-data trainability row; Waymo RFS/export artifact is required before Waymo benchmark comparability; Bench2Drive CARLA closed-loop score is required before Bench2Drive benchmark comparability; Faithful SOTA claims require upstream recipe, checkpoint/config mapping, license note, and official metrics",
+      "evidence": [
+        "docs/starvla_drive_review_artifact_index.md",
+        "docs/starvla_drive_plan_completeness.md",
+        "starVLA/eval/official_benchmark_gates.py"
+      ],
+      "key": "official_metrics",
+      "prompt": "Approve the official metric boundary for NAVSIM PDMS/EPDMS, Waymo RFS/export, and Bench2Drive CARLA."
+    },
+    {
+      "boundary": "Reject if generated manifests, downloaded datasets, credentials, or concrete DWC/CPFS paths are committed.",
+      "evidence": [
+        "AGENTS.md",
+        "docs/dataset_adapters.md",
+        "docs/dwc_ppu_validation.md",
+        "docs/third_party_vla_sources.md"
+      ],
+      "key": "public_hygiene",
+      "prompt": "Approve public-source hygiene: no private roots in committed defaults, py123d optional, datasets external."
+    },
+    {
+      "boundary": "Changing a lock is allowed, but the runbook and validation packet must be regenerated afterward.",
+      "evidence": [
+        "docs/starvla_drive_review_decisions.md",
+        "docs/starvla_drive_execution_runbook.md",
+        "docs/starvla_drive_locked_execution_runbook.md"
+      ],
+      "key": "execution_lock",
+      "prompt": "Approve the six decision locks before broad DWC/PPU execution continues."
+    }
+  ],
+  "status": "ready_for_review",
+  "validation_commands": [
+    "python3 -m starVLA.tools.export_review_package",
+    "python3 -m starVLA.tools.validate_review_plan --require-lock",
+    "python3 -m starVLA.tools.resolve_implementation_plan",
+    "KMP_DUPLICATE_LIB_OK=TRUE python3 -m unittest discover tests"
+  ]
+}

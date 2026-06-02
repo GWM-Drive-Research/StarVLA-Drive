@@ -1,0 +1,804 @@
+{
+  "claim_boundary": "This plan only resolves P2 raw-root availability. Fixture trainability remains separate, and no AV2/KITTI-360 real trainability claim is allowed until a standard root is converted to a canonical manifest and passes run_trainability_smoke.",
+  "dataset_rows": [
+    {
+      "audit_blocked_reason": "only_pretraining_or_nonstandard_candidates_found",
+      "audit_candidate_count": 3,
+      "audit_candidate_kinds": [
+        "dataset_container",
+        "empty_root",
+        "vqa_image_archive"
+      ],
+      "audit_non_standard_candidates": 3,
+      "audit_pretraining_only_candidates": 1,
+      "audit_standard_root_found": false,
+      "audit_trajectory_action_ready_candidates": 0,
+      "blockers": [
+        "dwc_audit_missing_dataset:argoverse2",
+        "candidate_summary_blocked_reason:only_pretraining_or_nonstandard_candidates_found",
+        "no_standard_candidate:argoverse2",
+        "empty_candidate_root",
+        "missing_av2_standard_sensor_split",
+        "non_standard_dataset_container",
+        "trajectory_action_labels_missing",
+        "non_standard_av2_vqa_image_archive"
+      ],
+      "blocking_evidence": [
+        "dwc_audit_missing_dataset:argoverse2",
+        "candidate_summary_blocked_reason:only_pretraining_or_nonstandard_candidates_found",
+        "no_standard_candidate:argoverse2",
+        "empty_candidate_root",
+        "missing_av2_standard_sensor_split",
+        "non_standard_dataset_container",
+        "trajectory_action_labels_missing",
+        "non_standard_av2_vqa_image_archive",
+        "empty_root:none:<argoverse2-candidate-1>",
+        "dataset_container:none:<argoverse2-candidate-2>",
+        "vqa_image_archive:pretraining_only:<argoverse2-candidate-3>"
+      ],
+      "candidate_kinds": [
+        "empty_root",
+        "dataset_container",
+        "vqa_image_archive"
+      ],
+      "candidates": [
+        {
+          "candidate_kind": "empty_root",
+          "issues": [
+            "empty_candidate_root",
+            "missing_av2_standard_sensor_split"
+          ],
+          "path": "<argoverse2-candidate-1>",
+          "path_redacted": true,
+          "pretraining_only": false,
+          "probe_commands": [],
+          "sample_entries": [],
+          "status": "candidate_non_standard",
+          "trainability_scope": "none",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "dataset_container",
+          "issues": [
+            "missing_av2_standard_sensor_split",
+            "non_standard_dataset_container",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<argoverse2-candidate-2>",
+          "path_redacted": true,
+          "pretraining_only": false,
+          "probe_commands": [],
+          "sample_entries": [
+            ".cache",
+            ".download_complete",
+            "argoverse"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "none",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "vqa_image_archive",
+          "issues": [
+            "missing_av2_standard_sensor_split",
+            "non_standard_av2_vqa_image_archive",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<argoverse2-candidate-3>",
+          "path_redacted": true,
+          "pretraining_only": true,
+          "probe_commands": [
+            "python3 -m starVLA.tools.probe_archive \"<argoverse2-candidate-3>/argoverse_train_shard_0000.tar\" --limit 80",
+            "python3 -m starVLA.tools.probe_archive \"<argoverse2-candidate-3>/argoverse_train_shard_0001.tar\" --limit 80"
+          ],
+          "sample_entries": [
+            "argoverse_train_shard_0000.tar",
+            "argoverse_train_shard_0001.tar",
+            "argoverse_train_shard_0002.tar",
+            "argoverse_train_shard_0003.tar",
+            "argoverse_train_shard_0004.tar",
+            "argoverse_val_shard_0000.tar",
+            "argoverse_val_shard_0001.tar"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "pretraining_only",
+          "trajectory_action_ready": false
+        }
+      ],
+      "commands": [
+        "python3 -m starVLA.tools.audit_dwc_gate_inputs --av2-root \"$DWC_AV2_ROOT\" --candidate-search-root \"$DWC_AV2_SEARCH_ROOT\" --py123d-python \"$PY123D_PYTHON\" --output \"$STARVLA_DWC_WORKDIR/audits/dwc_gate_inputs_p2_latest.json\"",
+        "python3 -m starVLA.tools.probe_archive \"<argoverse2-candidate-3>/argoverse_train_shard_0000.tar\" --limit 80",
+        "python3 -m starVLA.tools.probe_archive \"<argoverse2-candidate-3>/argoverse_train_shard_0001.tar\" --limit 80",
+        "PYTHONPATH=\"$STARVLA_REPO\" \"$PY123D_PYTHON\" -m starVLA.tools.build_py123d_manifest --dataset argoverse2 --data-root \"$DWC_AV2_ROOT\" --output-dir \"$STARVLA_DWC_WORKDIR/argoverse2-py123d\" --split train --action-horizon 3 --action-dim 6 --limit 2 --overwrite",
+        "python3 -m starVLA.tools.run_trainability_smoke --include-p2 --case argoverse2_fixture --framework DriveWorldVLACompat --device auto --argoverse2-manifest \"$STARVLA_DWC_WORKDIR/argoverse2-py123d/manifest.jsonl\" --argoverse2-root \"$STARVLA_DWC_WORKDIR/argoverse2-py123d\" --output \"$STARVLA_DWC_WORKDIR/argoverse2-py123d/trainability.json\"",
+        "python3 -m starVLA.tools.build_p2_pretraining_manifest --dataset argoverse2 --candidate-root \"${DWC_AV2_PRETRAINING_CANDIDATE_ROOT}\" --candidate-kind \"vqa_image_archive\" --output-dir \"$STARVLA_DWC_WORKDIR/p2-pretraining/argoverse2-vqa\" --limit 1 --overwrite",
+        "python3 -m starVLA.tools.run_trainability_smoke --include-p2-pretraining --case argoverse2_pretraining --framework DrivingPretrainingSmoke --device auto --argoverse2-pretraining-manifest \"$STARVLA_DWC_WORKDIR/p2-pretraining/argoverse2-vqa/manifest.jsonl\" --argoverse2-pretraining-root \"$STARVLA_DWC_WORKDIR/p2-pretraining/argoverse2-vqa\" --output \"$STARVLA_DWC_WORKDIR/p2-pretraining/argoverse2-vqa/trainability.json\"",
+        "# Current pretraining-only candidates must not be counted as trajectory-action trainability.",
+        "# Do not run conversion commands until the root audit reports a standard_root candidate."
+      ],
+      "dataset": "Argoverse 2",
+      "manifest_env": "STARVLA_DWC_ARGOVERSE2_MANIFEST",
+      "next_step": "replace DWC_AV2_ROOT with a standard raw root; current candidates are not trainable",
+      "non_standard_candidate_count": 3,
+      "pretraining_only_candidate_count": 1,
+      "recommended_action": "replace DWC_AV2_ROOT with a standard raw root; current candidates are not trainable",
+      "required_layout": "standard AV2 sensor root with sensor/train, sensor/val, or split dirs train/val/test",
+      "root_env": "DWC_AV2_ROOT",
+      "search_env": "DWC_AV2_SEARCH_ROOT",
+      "slug": "argoverse2",
+      "standard_candidate_count": 0,
+      "status": "blocked_non_standard_candidates",
+      "window_root_env": "STARVLA_DWC_ARGOVERSE2_WINDOW_ROOT"
+    },
+    {
+      "audit_blocked_reason": "only_pretraining_or_nonstandard_candidates_found",
+      "audit_candidate_count": 8,
+      "audit_candidate_kinds": [
+        "dataset_container",
+        "empty_root",
+        "pointcloud_segmentation_pretraining",
+        "preprocessed_world_model_features",
+        "semantic_scene_completion_pretraining",
+        "unknown_non_standard"
+      ],
+      "audit_non_standard_candidates": 8,
+      "audit_pretraining_only_candidates": 5,
+      "audit_standard_root_found": false,
+      "audit_trajectory_action_ready_candidates": 0,
+      "blockers": [
+        "dwc_audit_missing_dataset:kitti360",
+        "candidate_summary_blocked_reason:only_pretraining_or_nonstandard_candidates_found",
+        "no_standard_candidate:kitti360",
+        "missing_kitti360_standard_dir:data_2d_raw",
+        "missing_kitti360_standard_dir:data_3d_raw",
+        "missing_kitti360_standard_dir:data_poses",
+        "missing_kitti360_standard_dir:calibration",
+        "empty_candidate_root",
+        "trajectory_action_labels_missing",
+        "non_standard_kitti360_preprocessed_world_model_features",
+        "non_standard_dataset_container",
+        "non_standard_kitti360_semantic_scene_completion_pretraining",
+        "non_standard_kitti360_fallback_data_dir",
+        "non_standard_kitti360_pointcloud_segmentation_pretraining"
+      ],
+      "blocking_evidence": [
+        "dwc_audit_missing_dataset:kitti360",
+        "candidate_summary_blocked_reason:only_pretraining_or_nonstandard_candidates_found",
+        "no_standard_candidate:kitti360",
+        "missing_kitti360_standard_dir:data_2d_raw",
+        "missing_kitti360_standard_dir:data_3d_raw",
+        "missing_kitti360_standard_dir:data_poses",
+        "missing_kitti360_standard_dir:calibration",
+        "empty_candidate_root",
+        "trajectory_action_labels_missing",
+        "non_standard_kitti360_preprocessed_world_model_features",
+        "non_standard_dataset_container",
+        "non_standard_kitti360_semantic_scene_completion_pretraining",
+        "non_standard_kitti360_fallback_data_dir",
+        "non_standard_kitti360_pointcloud_segmentation_pretraining",
+        "empty_root:none:<kitti360-candidate-1>",
+        "unknown_non_standard:none:<kitti360-candidate-2>",
+        "preprocessed_world_model_features:pretraining_only:<kitti360-candidate-3>",
+        "dataset_container:none:<kitti360-candidate-4>",
+        "semantic_scene_completion_pretraining:pretraining_only:<kitti360-candidate-5>",
+        "preprocessed_world_model_features:pretraining_only:<kitti360-candidate-6>",
+        "pointcloud_segmentation_pretraining:pretraining_only:<kitti360-candidate-7>",
+        "preprocessed_world_model_features:pretraining_only:<kitti360-candidate-8>"
+      ],
+      "candidate_kinds": [
+        "empty_root",
+        "unknown_non_standard",
+        "preprocessed_world_model_features",
+        "dataset_container",
+        "semantic_scene_completion_pretraining",
+        "pointcloud_segmentation_pretraining"
+      ],
+      "candidates": [
+        {
+          "candidate_kind": "empty_root",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "empty_candidate_root"
+          ],
+          "path": "<kitti360-candidate-1>",
+          "path_redacted": true,
+          "pretraining_only": false,
+          "probe_commands": [],
+          "sample_entries": [],
+          "status": "candidate_non_standard",
+          "trainability_scope": "none",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "unknown_non_standard",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-2>",
+          "path_redacted": true,
+          "pretraining_only": false,
+          "probe_commands": [],
+          "sample_entries": [
+            "_test"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "none",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "preprocessed_world_model_features",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "non_standard_kitti360_preprocessed_world_model_features",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-3>",
+          "path_redacted": true,
+          "pretraining_only": true,
+          "probe_commands": [],
+          "sample_entries": [
+            "SSCBench-KITTI360",
+            "kitti360_chunk_mini_val_set_suite",
+            "kitti360_sample",
+            "kitti_360_subset_chunk_gs_preprocessed"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "pretraining_only",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "dataset_container",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "non_standard_dataset_container",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-4>",
+          "path_redacted": true,
+          "pretraining_only": false,
+          "probe_commands": [],
+          "sample_entries": [
+            ".cache"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "none",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "semantic_scene_completion_pretraining",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "non_standard_kitti360_semantic_scene_completion_pretraining",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-5>",
+          "path_redacted": true,
+          "pretraining_only": true,
+          "probe_commands": [],
+          "sample_entries": [
+            ".cache",
+            ".gitattributes"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "pretraining_only",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "preprocessed_world_model_features",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "non_standard_kitti360_preprocessed_world_model_features",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-6>",
+          "path_redacted": true,
+          "pretraining_only": true,
+          "probe_commands": [],
+          "sample_entries": [
+            ".cache",
+            "2013_05_28_drive_0000_sync"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "pretraining_only",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "pointcloud_segmentation_pretraining",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "non_standard_kitti360_fallback_data_dir",
+            "non_standard_kitti360_pointcloud_segmentation_pretraining",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-7>",
+          "path_redacted": true,
+          "pretraining_only": true,
+          "probe_commands": [],
+          "sample_entries": [
+            ".cache",
+            ".gitattributes",
+            "README.md",
+            "data"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "pretraining_only",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "preprocessed_world_model_features",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "non_standard_kitti360_preprocessed_world_model_features",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-8>",
+          "path_redacted": true,
+          "pretraining_only": true,
+          "probe_commands": [],
+          "sample_entries": [
+            ".cache",
+            ".gitattributes",
+            "test"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "pretraining_only",
+          "trajectory_action_ready": false
+        }
+      ],
+      "commands": [
+        "python3 -m starVLA.tools.audit_dwc_gate_inputs --kitti360-root \"$DWC_KITTI360_ROOT\" --candidate-search-root \"$DWC_KITTI360_SEARCH_ROOT\" --py123d-python \"$PY123D_PYTHON\" --output \"$STARVLA_DWC_WORKDIR/audits/dwc_gate_inputs_p2_latest.json\"",
+        "# Export KITTI-360 py123d rows to $STARVLA_DWC_WORKDIR/kitti360-py123d/records.jsonl using a py123d KITTI-360 parser in $PY123D_PYTHON.",
+        "python3 -m starVLA.tools.build_manifest_from_records --dataset kitti360 --input-jsonl \"$STARVLA_DWC_WORKDIR/kitti360-py123d/records.jsonl\" --output-dir \"$STARVLA_DWC_WORKDIR/kitti360-py123d\" --split train --action-horizon 3 --action-dim 6 --limit 2 --overwrite",
+        "python3 -m starVLA.tools.run_trainability_smoke --include-p2 --case kitti360_fixture --framework DriveWorldVLACompat --device auto --kitti360-manifest \"$STARVLA_DWC_WORKDIR/kitti360-py123d/manifest.jsonl\" --kitti360-root \"$STARVLA_DWC_WORKDIR/kitti360-py123d\" --output \"$STARVLA_DWC_WORKDIR/kitti360-py123d/trainability.json\"",
+        "python3 -m starVLA.tools.build_p2_pretraining_manifest --dataset kitti360 --candidate-root \"${DWC_KITTI360_PRETRAINING_CANDIDATE_ROOT}\" --candidate-kind \"preprocessed_world_model_features\" --output-dir \"$STARVLA_DWC_WORKDIR/p2-pretraining/kitti360-world-features\" --limit 1 --overwrite",
+        "python3 -m starVLA.tools.run_trainability_smoke --include-p2-pretraining --case kitti360_pretraining --framework DrivingPretrainingSmoke --device auto --kitti360-pretraining-manifest \"$STARVLA_DWC_WORKDIR/p2-pretraining/kitti360-world-features/manifest.jsonl\" --kitti360-pretraining-root \"$STARVLA_DWC_WORKDIR/p2-pretraining/kitti360-world-features\" --output \"$STARVLA_DWC_WORKDIR/p2-pretraining/kitti360-world-features/trainability.json\"",
+        "# Current pretraining-only candidates must not be counted as trajectory-action trainability.",
+        "# Do not run conversion commands until the root audit reports a standard_root candidate."
+      ],
+      "dataset": "KITTI-360",
+      "manifest_env": "STARVLA_DWC_KITTI360_MANIFEST",
+      "next_step": "replace DWC_KITTI360_ROOT with a standard raw root; current candidates are not trainable",
+      "non_standard_candidate_count": 8,
+      "pretraining_only_candidate_count": 5,
+      "recommended_action": "replace DWC_KITTI360_ROOT with a standard raw root; current candidates are not trainable",
+      "required_layout": "standard KITTI-360 raw root with data_2d_raw, data_3d_raw, data_poses, and calibration",
+      "root_env": "DWC_KITTI360_ROOT",
+      "search_env": "DWC_KITTI360_SEARCH_ROOT",
+      "slug": "kitti360",
+      "standard_candidate_count": 0,
+      "status": "blocked_non_standard_candidates",
+      "window_root_env": "STARVLA_DWC_KITTI360_WINDOW_ROOT"
+    }
+  ],
+  "format": "starvla_p2_dataset_remediation_plan_v1",
+  "public_safe": true,
+  "rows": [
+    {
+      "audit_blocked_reason": "only_pretraining_or_nonstandard_candidates_found",
+      "audit_candidate_count": 3,
+      "audit_candidate_kinds": [
+        "dataset_container",
+        "empty_root",
+        "vqa_image_archive"
+      ],
+      "audit_non_standard_candidates": 3,
+      "audit_pretraining_only_candidates": 1,
+      "audit_standard_root_found": false,
+      "audit_trajectory_action_ready_candidates": 0,
+      "blockers": [
+        "dwc_audit_missing_dataset:argoverse2",
+        "candidate_summary_blocked_reason:only_pretraining_or_nonstandard_candidates_found",
+        "no_standard_candidate:argoverse2",
+        "empty_candidate_root",
+        "missing_av2_standard_sensor_split",
+        "non_standard_dataset_container",
+        "trajectory_action_labels_missing",
+        "non_standard_av2_vqa_image_archive"
+      ],
+      "blocking_evidence": [
+        "dwc_audit_missing_dataset:argoverse2",
+        "candidate_summary_blocked_reason:only_pretraining_or_nonstandard_candidates_found",
+        "no_standard_candidate:argoverse2",
+        "empty_candidate_root",
+        "missing_av2_standard_sensor_split",
+        "non_standard_dataset_container",
+        "trajectory_action_labels_missing",
+        "non_standard_av2_vqa_image_archive",
+        "empty_root:none:<argoverse2-candidate-1>",
+        "dataset_container:none:<argoverse2-candidate-2>",
+        "vqa_image_archive:pretraining_only:<argoverse2-candidate-3>"
+      ],
+      "candidate_kinds": [
+        "empty_root",
+        "dataset_container",
+        "vqa_image_archive"
+      ],
+      "candidates": [
+        {
+          "candidate_kind": "empty_root",
+          "issues": [
+            "empty_candidate_root",
+            "missing_av2_standard_sensor_split"
+          ],
+          "path": "<argoverse2-candidate-1>",
+          "path_redacted": true,
+          "pretraining_only": false,
+          "probe_commands": [],
+          "sample_entries": [],
+          "status": "candidate_non_standard",
+          "trainability_scope": "none",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "dataset_container",
+          "issues": [
+            "missing_av2_standard_sensor_split",
+            "non_standard_dataset_container",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<argoverse2-candidate-2>",
+          "path_redacted": true,
+          "pretraining_only": false,
+          "probe_commands": [],
+          "sample_entries": [
+            ".cache",
+            ".download_complete",
+            "argoverse"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "none",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "vqa_image_archive",
+          "issues": [
+            "missing_av2_standard_sensor_split",
+            "non_standard_av2_vqa_image_archive",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<argoverse2-candidate-3>",
+          "path_redacted": true,
+          "pretraining_only": true,
+          "probe_commands": [
+            "python3 -m starVLA.tools.probe_archive \"<argoverse2-candidate-3>/argoverse_train_shard_0000.tar\" --limit 80",
+            "python3 -m starVLA.tools.probe_archive \"<argoverse2-candidate-3>/argoverse_train_shard_0001.tar\" --limit 80"
+          ],
+          "sample_entries": [
+            "argoverse_train_shard_0000.tar",
+            "argoverse_train_shard_0001.tar",
+            "argoverse_train_shard_0002.tar",
+            "argoverse_train_shard_0003.tar",
+            "argoverse_train_shard_0004.tar",
+            "argoverse_val_shard_0000.tar",
+            "argoverse_val_shard_0001.tar"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "pretraining_only",
+          "trajectory_action_ready": false
+        }
+      ],
+      "commands": [
+        "python3 -m starVLA.tools.audit_dwc_gate_inputs --av2-root \"$DWC_AV2_ROOT\" --candidate-search-root \"$DWC_AV2_SEARCH_ROOT\" --py123d-python \"$PY123D_PYTHON\" --output \"$STARVLA_DWC_WORKDIR/audits/dwc_gate_inputs_p2_latest.json\"",
+        "python3 -m starVLA.tools.probe_archive \"<argoverse2-candidate-3>/argoverse_train_shard_0000.tar\" --limit 80",
+        "python3 -m starVLA.tools.probe_archive \"<argoverse2-candidate-3>/argoverse_train_shard_0001.tar\" --limit 80",
+        "PYTHONPATH=\"$STARVLA_REPO\" \"$PY123D_PYTHON\" -m starVLA.tools.build_py123d_manifest --dataset argoverse2 --data-root \"$DWC_AV2_ROOT\" --output-dir \"$STARVLA_DWC_WORKDIR/argoverse2-py123d\" --split train --action-horizon 3 --action-dim 6 --limit 2 --overwrite",
+        "python3 -m starVLA.tools.run_trainability_smoke --include-p2 --case argoverse2_fixture --framework DriveWorldVLACompat --device auto --argoverse2-manifest \"$STARVLA_DWC_WORKDIR/argoverse2-py123d/manifest.jsonl\" --argoverse2-root \"$STARVLA_DWC_WORKDIR/argoverse2-py123d\" --output \"$STARVLA_DWC_WORKDIR/argoverse2-py123d/trainability.json\"",
+        "python3 -m starVLA.tools.build_p2_pretraining_manifest --dataset argoverse2 --candidate-root \"${DWC_AV2_PRETRAINING_CANDIDATE_ROOT}\" --candidate-kind \"vqa_image_archive\" --output-dir \"$STARVLA_DWC_WORKDIR/p2-pretraining/argoverse2-vqa\" --limit 1 --overwrite",
+        "python3 -m starVLA.tools.run_trainability_smoke --include-p2-pretraining --case argoverse2_pretraining --framework DrivingPretrainingSmoke --device auto --argoverse2-pretraining-manifest \"$STARVLA_DWC_WORKDIR/p2-pretraining/argoverse2-vqa/manifest.jsonl\" --argoverse2-pretraining-root \"$STARVLA_DWC_WORKDIR/p2-pretraining/argoverse2-vqa\" --output \"$STARVLA_DWC_WORKDIR/p2-pretraining/argoverse2-vqa/trainability.json\"",
+        "# Current pretraining-only candidates must not be counted as trajectory-action trainability.",
+        "# Do not run conversion commands until the root audit reports a standard_root candidate."
+      ],
+      "dataset": "Argoverse 2",
+      "manifest_env": "STARVLA_DWC_ARGOVERSE2_MANIFEST",
+      "next_step": "replace DWC_AV2_ROOT with a standard raw root; current candidates are not trainable",
+      "non_standard_candidate_count": 3,
+      "pretraining_only_candidate_count": 1,
+      "recommended_action": "replace DWC_AV2_ROOT with a standard raw root; current candidates are not trainable",
+      "required_layout": "standard AV2 sensor root with sensor/train, sensor/val, or split dirs train/val/test",
+      "root_env": "DWC_AV2_ROOT",
+      "search_env": "DWC_AV2_SEARCH_ROOT",
+      "slug": "argoverse2",
+      "standard_candidate_count": 0,
+      "status": "blocked_non_standard_candidates",
+      "window_root_env": "STARVLA_DWC_ARGOVERSE2_WINDOW_ROOT"
+    },
+    {
+      "audit_blocked_reason": "only_pretraining_or_nonstandard_candidates_found",
+      "audit_candidate_count": 8,
+      "audit_candidate_kinds": [
+        "dataset_container",
+        "empty_root",
+        "pointcloud_segmentation_pretraining",
+        "preprocessed_world_model_features",
+        "semantic_scene_completion_pretraining",
+        "unknown_non_standard"
+      ],
+      "audit_non_standard_candidates": 8,
+      "audit_pretraining_only_candidates": 5,
+      "audit_standard_root_found": false,
+      "audit_trajectory_action_ready_candidates": 0,
+      "blockers": [
+        "dwc_audit_missing_dataset:kitti360",
+        "candidate_summary_blocked_reason:only_pretraining_or_nonstandard_candidates_found",
+        "no_standard_candidate:kitti360",
+        "missing_kitti360_standard_dir:data_2d_raw",
+        "missing_kitti360_standard_dir:data_3d_raw",
+        "missing_kitti360_standard_dir:data_poses",
+        "missing_kitti360_standard_dir:calibration",
+        "empty_candidate_root",
+        "trajectory_action_labels_missing",
+        "non_standard_kitti360_preprocessed_world_model_features",
+        "non_standard_dataset_container",
+        "non_standard_kitti360_semantic_scene_completion_pretraining",
+        "non_standard_kitti360_fallback_data_dir",
+        "non_standard_kitti360_pointcloud_segmentation_pretraining"
+      ],
+      "blocking_evidence": [
+        "dwc_audit_missing_dataset:kitti360",
+        "candidate_summary_blocked_reason:only_pretraining_or_nonstandard_candidates_found",
+        "no_standard_candidate:kitti360",
+        "missing_kitti360_standard_dir:data_2d_raw",
+        "missing_kitti360_standard_dir:data_3d_raw",
+        "missing_kitti360_standard_dir:data_poses",
+        "missing_kitti360_standard_dir:calibration",
+        "empty_candidate_root",
+        "trajectory_action_labels_missing",
+        "non_standard_kitti360_preprocessed_world_model_features",
+        "non_standard_dataset_container",
+        "non_standard_kitti360_semantic_scene_completion_pretraining",
+        "non_standard_kitti360_fallback_data_dir",
+        "non_standard_kitti360_pointcloud_segmentation_pretraining",
+        "empty_root:none:<kitti360-candidate-1>",
+        "unknown_non_standard:none:<kitti360-candidate-2>",
+        "preprocessed_world_model_features:pretraining_only:<kitti360-candidate-3>",
+        "dataset_container:none:<kitti360-candidate-4>",
+        "semantic_scene_completion_pretraining:pretraining_only:<kitti360-candidate-5>",
+        "preprocessed_world_model_features:pretraining_only:<kitti360-candidate-6>",
+        "pointcloud_segmentation_pretraining:pretraining_only:<kitti360-candidate-7>",
+        "preprocessed_world_model_features:pretraining_only:<kitti360-candidate-8>"
+      ],
+      "candidate_kinds": [
+        "empty_root",
+        "unknown_non_standard",
+        "preprocessed_world_model_features",
+        "dataset_container",
+        "semantic_scene_completion_pretraining",
+        "pointcloud_segmentation_pretraining"
+      ],
+      "candidates": [
+        {
+          "candidate_kind": "empty_root",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "empty_candidate_root"
+          ],
+          "path": "<kitti360-candidate-1>",
+          "path_redacted": true,
+          "pretraining_only": false,
+          "probe_commands": [],
+          "sample_entries": [],
+          "status": "candidate_non_standard",
+          "trainability_scope": "none",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "unknown_non_standard",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-2>",
+          "path_redacted": true,
+          "pretraining_only": false,
+          "probe_commands": [],
+          "sample_entries": [
+            "_test"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "none",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "preprocessed_world_model_features",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "non_standard_kitti360_preprocessed_world_model_features",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-3>",
+          "path_redacted": true,
+          "pretraining_only": true,
+          "probe_commands": [],
+          "sample_entries": [
+            "SSCBench-KITTI360",
+            "kitti360_chunk_mini_val_set_suite",
+            "kitti360_sample",
+            "kitti_360_subset_chunk_gs_preprocessed"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "pretraining_only",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "dataset_container",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "non_standard_dataset_container",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-4>",
+          "path_redacted": true,
+          "pretraining_only": false,
+          "probe_commands": [],
+          "sample_entries": [
+            ".cache"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "none",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "semantic_scene_completion_pretraining",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "non_standard_kitti360_semantic_scene_completion_pretraining",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-5>",
+          "path_redacted": true,
+          "pretraining_only": true,
+          "probe_commands": [],
+          "sample_entries": [
+            ".cache",
+            ".gitattributes"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "pretraining_only",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "preprocessed_world_model_features",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "non_standard_kitti360_preprocessed_world_model_features",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-6>",
+          "path_redacted": true,
+          "pretraining_only": true,
+          "probe_commands": [],
+          "sample_entries": [
+            ".cache",
+            "2013_05_28_drive_0000_sync"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "pretraining_only",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "pointcloud_segmentation_pretraining",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "non_standard_kitti360_fallback_data_dir",
+            "non_standard_kitti360_pointcloud_segmentation_pretraining",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-7>",
+          "path_redacted": true,
+          "pretraining_only": true,
+          "probe_commands": [],
+          "sample_entries": [
+            ".cache",
+            ".gitattributes",
+            "README.md",
+            "data"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "pretraining_only",
+          "trajectory_action_ready": false
+        },
+        {
+          "candidate_kind": "preprocessed_world_model_features",
+          "issues": [
+            "missing_kitti360_standard_dir:data_2d_raw",
+            "missing_kitti360_standard_dir:data_3d_raw",
+            "missing_kitti360_standard_dir:data_poses",
+            "missing_kitti360_standard_dir:calibration",
+            "non_standard_kitti360_preprocessed_world_model_features",
+            "trajectory_action_labels_missing"
+          ],
+          "path": "<kitti360-candidate-8>",
+          "path_redacted": true,
+          "pretraining_only": true,
+          "probe_commands": [],
+          "sample_entries": [
+            ".cache",
+            ".gitattributes",
+            "test"
+          ],
+          "status": "candidate_non_standard",
+          "trainability_scope": "pretraining_only",
+          "trajectory_action_ready": false
+        }
+      ],
+      "commands": [
+        "python3 -m starVLA.tools.audit_dwc_gate_inputs --kitti360-root \"$DWC_KITTI360_ROOT\" --candidate-search-root \"$DWC_KITTI360_SEARCH_ROOT\" --py123d-python \"$PY123D_PYTHON\" --output \"$STARVLA_DWC_WORKDIR/audits/dwc_gate_inputs_p2_latest.json\"",
+        "# Export KITTI-360 py123d rows to $STARVLA_DWC_WORKDIR/kitti360-py123d/records.jsonl using a py123d KITTI-360 parser in $PY123D_PYTHON.",
+        "python3 -m starVLA.tools.build_manifest_from_records --dataset kitti360 --input-jsonl \"$STARVLA_DWC_WORKDIR/kitti360-py123d/records.jsonl\" --output-dir \"$STARVLA_DWC_WORKDIR/kitti360-py123d\" --split train --action-horizon 3 --action-dim 6 --limit 2 --overwrite",
+        "python3 -m starVLA.tools.run_trainability_smoke --include-p2 --case kitti360_fixture --framework DriveWorldVLACompat --device auto --kitti360-manifest \"$STARVLA_DWC_WORKDIR/kitti360-py123d/manifest.jsonl\" --kitti360-root \"$STARVLA_DWC_WORKDIR/kitti360-py123d\" --output \"$STARVLA_DWC_WORKDIR/kitti360-py123d/trainability.json\"",
+        "python3 -m starVLA.tools.build_p2_pretraining_manifest --dataset kitti360 --candidate-root \"${DWC_KITTI360_PRETRAINING_CANDIDATE_ROOT}\" --candidate-kind \"preprocessed_world_model_features\" --output-dir \"$STARVLA_DWC_WORKDIR/p2-pretraining/kitti360-world-features\" --limit 1 --overwrite",
+        "python3 -m starVLA.tools.run_trainability_smoke --include-p2-pretraining --case kitti360_pretraining --framework DrivingPretrainingSmoke --device auto --kitti360-pretraining-manifest \"$STARVLA_DWC_WORKDIR/p2-pretraining/kitti360-world-features/manifest.jsonl\" --kitti360-pretraining-root \"$STARVLA_DWC_WORKDIR/p2-pretraining/kitti360-world-features\" --output \"$STARVLA_DWC_WORKDIR/p2-pretraining/kitti360-world-features/trainability.json\"",
+        "# Current pretraining-only candidates must not be counted as trajectory-action trainability.",
+        "# Do not run conversion commands until the root audit reports a standard_root candidate."
+      ],
+      "dataset": "KITTI-360",
+      "manifest_env": "STARVLA_DWC_KITTI360_MANIFEST",
+      "next_step": "replace DWC_KITTI360_ROOT with a standard raw root; current candidates are not trainable",
+      "non_standard_candidate_count": 8,
+      "pretraining_only_candidate_count": 5,
+      "recommended_action": "replace DWC_KITTI360_ROOT with a standard raw root; current candidates are not trainable",
+      "required_layout": "standard KITTI-360 raw root with data_2d_raw, data_3d_raw, data_poses, and calibration",
+      "root_env": "DWC_KITTI360_ROOT",
+      "search_env": "DWC_KITTI360_SEARCH_ROOT",
+      "slug": "kitti360",
+      "standard_candidate_count": 0,
+      "status": "blocked_non_standard_candidates",
+      "window_root_env": "STARVLA_DWC_KITTI360_WINDOW_ROOT"
+    }
+  ],
+  "summary": {
+    "blocked": 2,
+    "blocked_by_candidate_summary": 2,
+    "datasets": 2,
+    "non_standard_candidates": 11,
+    "pretraining_only_candidates": 6,
+    "ready": 0,
+    "standard_candidate_found": 0
+  }
+}
